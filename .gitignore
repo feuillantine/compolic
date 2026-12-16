@@ -1,10 +1,10 @@
 # Dependencies
 node_modules/
+.pnpm-store/
 
 # Environment
 .env
 .env.*
-!.env.example
 
 # Logs
 *.log

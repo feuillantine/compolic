@@ -8,8 +8,7 @@
       "artist": "ねうちゃん",
       "isrc": "TCJPZ2469685",
       "releaseDate": "2017-03-31",
-      "spotifyUrl": "https://open.spotify.com/track/76HdEEAISl1B0BUrcjKNkI",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/76HdEEAISl1B0BUrcjKNkI"
     },
     {
       "id": "9482d81a-04eb-4fb8-9edc-5ae6b9f72b9b",
@@ -17,8 +16,7 @@
       "artist": "SOLEIL",
       "isrc": "JPVI01901878",
       "releaseDate": "2019-07-17",
-      "spotifyUrl": "https://open.spotify.com/track/2ETTn6UZ6Ix4dPRdk8xjxa",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2ETTn6UZ6Ix4dPRdk8xjxa"
     },
     {
       "id": "da923cd8-7460-4b15-98b9-8fd98d90d4aa",
@@ -26,8 +24,7 @@
       "artist": "ねうちゃん",
       "isrc": "TCJPZ2469686",
       "releaseDate": "2017-03-31",
-      "spotifyUrl": "https://open.spotify.com/track/1d36aeSubboBBpspeZHjVv",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1d36aeSubboBBpspeZHjVv"
     }
   ]
 }

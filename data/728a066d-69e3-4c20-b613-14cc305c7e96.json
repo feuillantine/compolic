@@ -8,8 +8,7 @@
       "artist": "kamome sano",
       "isrc": "JPM201500821",
       "releaseDate": "2015-10-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0bf46f98-e075-4dd4-9680-c093f33fce02",
@@ -17,8 +16,7 @@
       "artist": "tatsuta recordings",
       "isrc": "",
       "releaseDate": "2017-08-11",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "bf7bf9b8-59de-433d-a5e5-8eb24e453a2c",
@@ -26,8 +24,7 @@
       "artist": "kamome sano",
       "isrc": "JPR562300236",
       "releaseDate": "2023-06-11",
-      "spotifyUrl": "https://open.spotify.com/track/74RJkrxSZKswC57yQSM9yq",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/74RJkrxSZKswC57yQSM9yq"
     },
     {
       "id": "f62369bd-8ed5-43f3-bb7a-0b3c607507d9",
@@ -35,8 +32,7 @@
       "artist": "kamome sano",
       "isrc": "TCJPY2318647",
       "releaseDate": "2024-02-10",
-      "spotifyUrl": "https://open.spotify.com/track/1L2O83CA1EI4gvZdIbvg3x",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1L2O83CA1EI4gvZdIbvg3x"
     },
     {
       "id": "632e992e-028c-4f59-866c-049bbd5e47c3",
@@ -44,8 +40,7 @@
       "artist": "電音部",
       "isrc": "JPR502152976",
       "releaseDate": "2021-11-25",
-      "spotifyUrl": "https://open.spotify.com/track/5g826GdhOj6RDwh0KGQTk5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5g826GdhOj6RDwh0KGQTk5"
     },
     {
       "id": "9e545261-735c-41be-888a-6611507589e2",
@@ -53,8 +48,7 @@
       "artist": "kamome sano",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "4153d7a1-58d4-47a1-9fd7-5f2495ee4bf9",
@@ -62,8 +56,7 @@
       "artist": "Marpril",
       "isrc": "JPR502151384",
       "releaseDate": "2021-07-26",
-      "spotifyUrl": "https://open.spotify.com/track/3crTnxjrHNq3HJa4ZYxdvO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3crTnxjrHNq3HJa4ZYxdvO"
     },
     {
       "id": "5112bb85-53fa-463b-8bf3-1e6f20c07ec2",
@@ -71,8 +64,7 @@
       "artist": "エルセ",
       "isrc": "TCJPR2238558",
       "releaseDate": "2022-03-17",
-      "spotifyUrl": "https://open.spotify.com/track/5F8GyjPXS2YzXQtY6wl4XH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5F8GyjPXS2YzXQtY6wl4XH"
     },
     {
       "id": "6ad1c2a1-5799-4daf-b8c6-db69f2224289",
@@ -80,8 +72,7 @@
       "artist": "夢ノ結唱",
       "isrc": "JPR562300437",
       "releaseDate": "2023-10-20",
-      "spotifyUrl": "https://open.spotify.com/track/2HBLnCvKDxtETzxQNAkniT",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2HBLnCvKDxtETzxQNAkniT"
     },
     {
       "id": "70577f2a-1d61-4215-9a74-c795b7c0b3a1",
@@ -89,8 +80,7 @@
       "artist": "カモメサノエレクトリックオーケストラ",
       "isrc": "QT66K2512827",
       "releaseDate": "2025-10-04",
-      "spotifyUrl": "https://open.spotify.com/track/18eNW9ma7w76XwpvIclcGM",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/18eNW9ma7w76XwpvIclcGM"
     },
     {
       "id": "6c65c997-2d7a-42e5-863d-dbedea9ef72c",
@@ -98,8 +88,7 @@
       "artist": "初星学園",
       "isrc": "JPX832500510",
       "releaseDate": "2025-11-01",
-      "spotifyUrl": "https://open.spotify.com/track/4x32ny8bBGnLZwmKYvkXHX",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4x32ny8bBGnLZwmKYvkXHX"
     }
   ]
 }

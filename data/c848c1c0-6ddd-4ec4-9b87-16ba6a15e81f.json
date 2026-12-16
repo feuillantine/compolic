@@ -8,8 +8,7 @@
       "artist": "麻生夏子",
       "isrc": "JPI101302450",
       "releaseDate": "2013-11-27",
-      "spotifyUrl": "https://open.spotify.com/track/2TajXsbz2YQysJFjvccpcP",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2TajXsbz2YQysJFjvccpcP"
     },
     {
       "id": "b115801c-f1ec-4ebe-9e3d-a441c443b267",
@@ -17,8 +16,7 @@
       "artist": "SUPER☆GiRLS",
       "isrc": "JPB601174407",
       "releaseDate": "2012-02-01",
-      "spotifyUrl": "https://open.spotify.com/track/2lfJUXNasA285tIGahI0QV",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2lfJUXNasA285tIGahI0QV"
     },
     {
       "id": "4aa96a1c-ec4b-4a11-bb28-909f9a659172",
@@ -26,8 +24,7 @@
       "artist": "麻倉もも",
       "isrc": "JPX401800100",
       "releaseDate": "2018-10-03",
-      "spotifyUrl": "https://open.spotify.com/track/5tTX0PHABKw98rFOk2ckZn",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5tTX0PHABKw98rFOk2ckZn"
     },
     {
       "id": "264860ac-6c85-42a6-8640-172180d77033",
@@ -35,8 +32,7 @@
       "artist": "諏訪ななか",
       "isrc": "JPPO02003016",
       "releaseDate": "2020-11-04",
-      "spotifyUrl": "https://open.spotify.com/track/2jkuUksPAO7uyk2jsU0W5d",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2jkuUksPAO7uyk2jsU0W5d"
     },
     {
       "id": "65d11bf2-dcca-4aa1-a014-db2f68daca46",
@@ -44,8 +40,7 @@
       "artist": "吉川友",
       "isrc": "JPPO01148021",
       "releaseDate": "2011-10-05",
-      "spotifyUrl": "https://open.spotify.com/track/2Bohxp0PkGxHEOsCS416ll",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Bohxp0PkGxHEOsCS416ll"
     },
     {
       "id": "2010b17d-f56c-4663-9d91-63b821675940",
@@ -53,8 +48,7 @@
       "artist": "雨宮天",
       "isrc": "JPX401700066",
       "releaseDate": "2017-07-26",
-      "spotifyUrl": "https://open.spotify.com/track/65s2kWaE59toLg2bl9ZmL1",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/65s2kWaE59toLg2bl9ZmL1"
     },
     {
       "id": "2621e0c1-8793-492a-8786-dd56295c571e",
@@ -62,8 +56,7 @@
       "artist": "つばきファクトリー",
       "isrc": "JPA601700022",
       "releaseDate": "2017-02-22",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

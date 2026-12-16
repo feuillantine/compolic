@@ -8,8 +8,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183073",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/6KbGpAe8GxcTKrVsjnnNCz",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6KbGpAe8GxcTKrVsjnnNCz"
     },
     {
       "id": "abaa0cad-9fd4-4bd2-9527-14cf5e03e478",
@@ -17,8 +16,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183071",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/5v4UEiZHAvtAcEtvSViSev",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5v4UEiZHAvtAcEtvSViSev"
     },
     {
       "id": "79202a06-b175-40b0-8896-4aa1f142cf27",
@@ -26,8 +24,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183069",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/1citCMGmObU29CC1SQIBQR",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1citCMGmObU29CC1SQIBQR"
     },
     {
       "id": "a9be33d8-ad2c-4358-a4bf-606fc07fb879",
@@ -35,8 +32,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183072",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/6ghgJXgZSHpmBBKj1JisNS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6ghgJXgZSHpmBBKj1JisNS"
     },
     {
       "id": "4aaa7f4e-40a4-43d8-80d4-6ad7ff77f5cd",
@@ -44,8 +40,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183070",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/1OayrG0yEsGbQNo4cLBDTS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1OayrG0yEsGbQNo4cLBDTS"
     }
   ]
 }

@@ -8,8 +8,7 @@
       "artist": "甲斐田晴",
       "isrc": "JPY252400120",
       "releaseDate": "2024-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/7AztHMjESfoPqRvzDK5yj6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7AztHMjESfoPqRvzDK5yj6"
     },
     {
       "id": "c4c2b332-812f-4eaf-919a-4a5023ee0294",
@@ -17,8 +16,7 @@
       "artist": "棗いつき",
       "isrc": "JPR502509844",
       "releaseDate": "2025-04-27",
-      "spotifyUrl": "https://open.spotify.com/track/4RwxOYBM0Bc5eAlaLkqlSU",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4RwxOYBM0Bc5eAlaLkqlSU"
     },
     {
       "id": "2225362c-7114-4dfc-8e44-33e57b2f71ea",
@@ -26,8 +24,7 @@
       "artist": "角巻わため",
       "isrc": "JPV752511592",
       "releaseDate": "2025-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/2bur5zdPz2xyAltiGeFYtj",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2bur5zdPz2xyAltiGeFYtj"
     },
     {
       "id": "fa9d7ea0-9492-451b-ba66-9e6fba4ae918",
@@ -35,8 +32,7 @@
       "artist": "HAPPY CREATORS",
       "isrc": "",
       "releaseDate": "2025-12-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "17904a7d-e7b7-406d-952e-49e6762fe94b",
@@ -44,8 +40,7 @@
       "artist": "夢限大みゅーたいぷ",
       "isrc": "JPR562500344",
       "releaseDate": "2025-12-24",
-      "spotifyUrl": "https://open.spotify.com/track/39AxmTMwXJldD5se2EJWnH",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/39AxmTMwXJldD5se2EJWnH"
     },
     {
       "id": "364756fb-d534-410b-bc6b-fe49612fa7c0",
@@ -53,8 +48,7 @@
       "artist": "TrySail",
       "isrc": "",
       "releaseDate": "2026-07-09",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

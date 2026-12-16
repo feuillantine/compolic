@@ -8,8 +8,7 @@
       "artist": "夏空のオリオン",
       "isrc": "TCJPD2536100",
       "releaseDate": "2025-01-09",
-      "spotifyUrl": "https://open.spotify.com/track/0OoHR0k2f5LPuxQPRlYKZp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0OoHR0k2f5LPuxQPRlYKZp"
     },
     {
       "id": "340dde00-c18b-4b65-8012-7d8ac357c768",
@@ -17,8 +16,7 @@
       "artist": "SW!CH",
       "isrc": "JPB622400381",
       "releaseDate": "2024-03-25",
-      "spotifyUrl": "https://open.spotify.com/track/2GQbCnETYWveso9Yln5akp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2GQbCnETYWveso9Yln5akp"
     },
     {
       "id": "5f2c5dea-c9db-4b19-b73a-6ba6e44874e3",
@@ -26,8 +24,7 @@
       "artist": "Veronica",
       "isrc": "JP92N2551912",
       "releaseDate": "2025-12-03",
-      "spotifyUrl": "https://open.spotify.com/track/5US5dMITtT2RMfvBcCJ5g2",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5US5dMITtT2RMfvBcCJ5g2"
     },
     {
       "id": "0ea173a4-5829-404c-babf-c3e7a6efdce8",
@@ -35,8 +32,7 @@
       "artist": "Veronica",
       "isrc": "JP92N2551900",
       "releaseDate": "2025-12-03",
-      "spotifyUrl": "https://open.spotify.com/track/77ClpY7FcMwfGXL4tqE2Zk",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/77ClpY7FcMwfGXL4tqE2Zk"
     },
     {
       "id": "7eaa3c03-47d3-456d-ab98-7be4d465d049",
@@ -44,8 +40,7 @@
       "artist": "君のメインヒロイン",
       "isrc": "QT66M2570805",
       "releaseDate": "2026-01-01",
-      "spotifyUrl": "https://open.spotify.com/track/2LRh2cUyceKBoe6asuuZRi",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2LRh2cUyceKBoe6asuuZRi"
     },
     {
       "id": "2822e827-c493-43cc-abe7-9174666f5ee9",
@@ -53,8 +48,7 @@
       "artist": "あおぞらをキミに",
       "isrc": "TCJPC2420385",
       "releaseDate": "2024-10-17",
-      "spotifyUrl": "https://open.spotify.com/track/7kA5qzbEt9o58ILZnSPDBK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7kA5qzbEt9o58ILZnSPDBK"
     },
     {
       "id": "b9abe23a-3e98-44e2-a2f2-9faa34c68db6",
@@ -62,8 +56,7 @@
       "artist": "メリーミューズ",
       "isrc": "TCJPA2493445",
       "releaseDate": "2024-06-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f47877ad-3900-488c-9882-171f2b6bb25a",
@@ -71,8 +64,7 @@
       "artist": "お願い!!フルハウス",
       "isrc": "JPZ922407711",
       "releaseDate": "2024-10-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0f0c2bc3-8da2-4213-808b-8dba0111d8f9",
@@ -80,8 +72,7 @@
       "artist": "お願い!!フルハウス",
       "isrc": "JPZ922407717",
       "releaseDate": "2024-10-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "202e8655-8270-4c90-b853-d3881bc9c466",
@@ -89,8 +80,7 @@
       "artist": "LUNETTA",
       "isrc": "TCJPA2480441",
       "releaseDate": "2024-06-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ecf73b02-d74e-41d7-9872-5f63601a0d49",
@@ -98,8 +88,7 @@
       "artist": "白石うらん",
       "isrc": "",
       "releaseDate": "2023-04-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a2e17baf-48e9-45cb-8ec8-8c2d113f351e",
@@ -107,8 +96,7 @@
       "artist": "逆転ねこぱんちっ！",
       "isrc": "",
       "releaseDate": "2026-06-10",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1eeeae64-e962-4890-9cf2-6fd53cb68f40",
@@ -116,8 +104,7 @@
       "artist": "逆転ねこぱんちっ！",
       "isrc": "",
       "releaseDate": "2026-06-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

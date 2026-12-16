@@ -8,8 +8,7 @@
       "artist": "堀江由衣",
       "isrc": "JPKI01119144",
       "releaseDate": "2012-01-18",
-      "spotifyUrl": "https://open.spotify.com/track/5VCW33Oeu97oX5jQ5haMqD",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5VCW33Oeu97oX5jQ5haMqD"
     },
     {
       "id": "69be64ae-05c2-4224-bac9-15a602cf85ec",
@@ -17,8 +16,7 @@
       "artist": "堀江由衣",
       "isrc": "JPKI01210427",
       "releaseDate": "2012-02-22",
-      "spotifyUrl": "https://open.spotify.com/track/7nWq9YceAAl7tRyCqCKpVk",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7nWq9YceAAl7tRyCqCKpVk"
     },
     {
       "id": "9b089856-ca52-4edd-a977-3b292da2574e",
@@ -26,8 +24,7 @@
       "artist": "福原遥",
       "isrc": "JPKI00917183",
       "releaseDate": "2009-11-26",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "17d84d16-815e-47c7-a38b-fa069dcefa7a",
@@ -35,8 +32,7 @@
       "artist": "木村カエレ",
       "isrc": "JPKI00915814",
       "releaseDate": "2009-09-30",
-      "spotifyUrl": "https://open.spotify.com/track/7paYOMUwmIFAP0kkj6kIfL",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7paYOMUwmIFAP0kkj6kIfL"
     },
     {
       "id": "b629661c-b319-4f16-95a3-99e08b47cff1",
@@ -44,8 +40,7 @@
       "artist": "Aya",
       "isrc": "JPCO01001410",
       "releaseDate": "2010-02-24",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "502df0bb-655a-4287-b391-ed182d644de6",
@@ -53,8 +48,7 @@
       "artist": "日塔奈美",
       "isrc": "JPKI00915813",
       "releaseDate": "2009-09-30",
-      "spotifyUrl": "https://open.spotify.com/track/2AXui7JUbUOHAJOA41Uta7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2AXui7JUbUOHAJOA41Uta7"
     },
     {
       "id": "16317392-8783-48e5-92a7-42bd9a148cf9",
@@ -62,8 +56,7 @@
       "artist": "パラス",
       "isrc": "JPCO01329550",
       "releaseDate": "2013-12-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b8176430-86b5-4c56-b59c-ca39c053623f",
@@ -71,8 +64,7 @@
       "artist": "悠木碧",
       "isrc": "JPG751100678",
       "releaseDate": "2012-03-28",
-      "spotifyUrl": "https://open.spotify.com/track/4CsPwN0vxuWtN91JLbEIlj",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4CsPwN0vxuWtN91JLbEIlj"
     },
     {
       "id": "23b8e66f-a99b-4832-a832-a73abd71b82e",
@@ -80,8 +72,7 @@
       "artist": "福原遥",
       "isrc": "JPKI00914201",
       "releaseDate": "2009-09-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "40b712be-382f-4bd4-ad36-12380fd3e392",
@@ -89,8 +80,7 @@
       "artist": "アメリー・プランシャール",
       "isrc": "JPCO01321020",
       "releaseDate": "2016-05-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "08873ec6-55f3-4e64-a6b6-d53a597e28ed",
@@ -98,8 +88,7 @@
       "artist": "坂崎嘉穂",
       "isrc": "",
       "releaseDate": "2009-09-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d997d7f1-8aa7-4709-bbe7-15a383aadcb4",
@@ -107,8 +96,7 @@
       "artist": "安部菜々",
       "isrc": "JPCO01725640",
       "releaseDate": "2017-11-01",
-      "spotifyUrl": "https://open.spotify.com/track/0Bxe39t0qevRmqoSg6kN6M",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0Bxe39t0qevRmqoSg6kN6M"
     },
     {
       "id": "568270ff-db8a-431a-b76e-efd8d5e3c055",
@@ -116,8 +104,7 @@
       "artist": "リリコ",
       "isrc": "JPCO01311200",
       "releaseDate": "2013-06-05",
-      "spotifyUrl": "https://open.spotify.com/track/6EGXgRWEX9hqHwDlyQjfyz",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6EGXgRWEX9hqHwDlyQjfyz"
     },
     {
       "id": "8ea1d931-e240-43dc-8519-569fba167bcc",
@@ -125,8 +112,7 @@
       "artist": "三浦あずさ",
       "isrc": "JPCO00838070",
       "releaseDate": "2010-06-02",
-      "spotifyUrl": "https://open.spotify.com/track/2DayhcyaiIBdTBMiR3bJSo",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2DayhcyaiIBdTBMiR3bJSo"
     },
     {
       "id": "1c16018d-cf1d-4d49-b03f-d31dc056fe1b",
@@ -134,8 +120,7 @@
       "artist": "川田瑠夏",
       "isrc": "JPPI01651270",
       "releaseDate": "2016-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/7u46qwFJYig1vy5M1bd9ZG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7u46qwFJYig1vy5M1bd9ZG"
     },
     {
       "id": "364c3b4a-dab9-4d95-a339-03c1a12bd315",
@@ -143,8 +128,7 @@
       "artist": "ハイデマリー・W・シュナウファー",
       "isrc": "JPCO01253470",
       "releaseDate": "2016-05-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "dfcdb80d-8160-45b2-bf31-24f6582cf680",
@@ -152,8 +136,7 @@
       "artist": "アメリー・プランシャール",
       "isrc": "JPCO01519080",
       "releaseDate": "2015-06-17",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6d4d256d-32cd-4936-8723-b2d5274e6fd5",
@@ -161,8 +144,7 @@
       "artist": "後藤又兵衛",
       "isrc": "",
       "releaseDate": "2010-12-08",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d9b71ad3-ba64-448d-8c5f-23ae0dd76cd4",
@@ -170,8 +152,7 @@
       "artist": "萩原雪歩",
       "isrc": "JPCO01036060",
       "releaseDate": "2010-12-29",
-      "spotifyUrl": "https://open.spotify.com/track/0Z75uHSZh5ha3lR0kW9Mls",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/0Z75uHSZh5ha3lR0kW9Mls"
     },
     {
       "id": "c0a223db-c4fd-4584-9a5d-4960862eeef3",
@@ -179,8 +160,7 @@
       "artist": "堀江由衣",
       "isrc": "JPKI01210431",
       "releaseDate": "2012-02-22",
-      "spotifyUrl": "https://open.spotify.com/track/03jc0hyJBs6wkpp0wa9lqY",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/03jc0hyJBs6wkpp0wa9lqY"
     },
     {
       "id": "9b759f76-6442-4e33-82fd-24958a7f9374",
@@ -188,8 +168,7 @@
       "artist": "ヴィクトリカ・ド・ブロワ",
       "isrc": "JPCO01123720",
       "releaseDate": "2011-08-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "928acaa0-18d1-4034-9566-b58c55160739",
@@ -197,8 +176,7 @@
       "artist": "絶望少女達",
       "isrc": "JPKI00707416",
       "releaseDate": "2007-08-22",
-      "spotifyUrl": "https://open.spotify.com/track/6HZYPjUgxTZEDcRUoAuLl4",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6HZYPjUgxTZEDcRUoAuLl4"
     },
     {
       "id": "e697b61a-0d25-4b3c-a3d0-61c9cda7ec59",
@@ -206,8 +184,7 @@
       "artist": "Mami",
       "isrc": "JPP751101125",
       "releaseDate": "2010-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/3rqcdNlfT97Z1irhvrrduH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3rqcdNlfT97Z1irhvrrduH"
     },
     {
       "id": "139aeb61-321c-454b-b2d9-8b9ce2023b42",
@@ -215,8 +192,7 @@
       "artist": "堀江由衣",
       "isrc": "JPKI01419516",
       "releaseDate": "2015-01-07",
-      "spotifyUrl": "https://open.spotify.com/track/4egBYEnUPVXCp8UmjGZAau",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4egBYEnUPVXCp8UmjGZAau"
     },
     {
       "id": "72adb869-1aa8-4c28-932d-0c9495fb0b9c",
@@ -224,8 +200,7 @@
       "artist": "エイラ・イルマタル・ユーティライネン",
       "isrc": "JPCO00905710",
       "releaseDate": "2009-03-18",
-      "spotifyUrl": "https://open.spotify.com/track/2Z73BUvczuaYkSTXKTYYav",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Z73BUvczuaYkSTXKTYYav"
     },
     {
       "id": "3cfdb236-1c6a-4769-a1ca-99344aab78e8",
@@ -233,8 +208,7 @@
       "artist": "MiKA",
       "isrc": "",
       "releaseDate": "2008-11-26",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "27e4687b-83ad-4d9d-afd1-55ab3d2b07af",
@@ -242,8 +216,7 @@
       "artist": "川嶋亜美",
       "isrc": "JPKI00911705",
       "releaseDate": "2009-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/3MRiLSKYmS4P9ykxetQ271",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3MRiLSKYmS4P9ykxetQ271"
     },
     {
       "id": "718a7803-dc93-4f66-81b1-482b4ed0363a",
@@ -251,8 +224,7 @@
       "artist": "Aya",
       "isrc": "JPCO01001420",
       "releaseDate": "2010-02-24",
-      "spotifyUrl": "https://open.spotify.com/track/3YJvITWbRREbDbZgYea26l",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3YJvITWbRREbDbZgYea26l"
     },
     {
       "id": "84e8d275-af4f-4c6b-b2e2-87ceda12a902",
@@ -260,8 +232,7 @@
       "artist": "サキ",
       "isrc": "",
       "releaseDate": "2019-09-26",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9c61d004-1810-4fba-90d5-99e1f992e85d",
@@ -269,8 +240,7 @@
       "artist": "牧野由依",
       "isrc": "JPTE01401250",
       "releaseDate": "2014-08-20",
-      "spotifyUrl": "https://open.spotify.com/track/505QvN9LerDruoTA9YTEmd",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/505QvN9LerDruoTA9YTEmd"
     },
     {
       "id": "4f6317e5-e8a6-4bcb-a827-aa2acdfb0c5e",
@@ -278,8 +248,7 @@
       "artist": "澤田真里愛",
       "isrc": "JPD602000217",
       "releaseDate": "2020-08-05",
-      "spotifyUrl": "https://open.spotify.com/track/5ytHkGzEquzn4UABZTuYNj",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5ytHkGzEquzn4UABZTuYNj"
     },
     {
       "id": "16cd09d3-5a13-4a79-bd12-dd5c001a218c",
@@ -287,8 +256,7 @@
       "artist": "シャロ",
       "isrc": "JPPI01651260",
       "releaseDate": "2016-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/4aXG8jyxaxgiDNWKCJIpzS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4aXG8jyxaxgiDNWKCJIpzS"
     },
     {
       "id": "cccf232b-6261-43ed-b0bd-c5dbf4b3b248",
@@ -296,8 +264,7 @@
       "artist": "青山ブルーマウンテン",
       "isrc": "JPPI01753160",
       "releaseDate": "2017-12-06",
-      "spotifyUrl": "https://open.spotify.com/track/5GSySDpNCmfhY09UNKVOBO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5GSySDpNCmfhY09UNKVOBO"
     },
     {
       "id": "e8d34969-dc2a-4418-808b-d50745ae10e8",
@@ -305,8 +272,7 @@
       "artist": "サーニャ・V・リトヴャク",
       "isrc": "JPCO00905700",
       "releaseDate": "2009-03-18",
-      "spotifyUrl": "https://open.spotify.com/track/6GlIrZvlFE66psSWHfxj9c",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6GlIrZvlFE66psSWHfxj9c"
     },
     {
       "id": "a6c1483e-edaf-4dec-b327-5f42b50d1fd8",
@@ -314,8 +280,7 @@
       "artist": "佐久間貴生",
       "isrc": "JPI102202685",
       "releaseDate": "2023-02-22",
-      "spotifyUrl": "https://open.spotify.com/track/4D9QpaZLxiBXSpt8rdMIGC",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4D9QpaZLxiBXSpt8rdMIGC"
     },
     {
       "id": "3a69d235-fd1f-4335-8db4-3d673e17a601",
@@ -323,8 +288,7 @@
       "artist": "Mami",
       "isrc": "JPP751100039",
       "releaseDate": "2011-10-07",
-      "spotifyUrl": "https://open.spotify.com/track/1u177nOVzzjg4zHEHMrzME",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1u177nOVzzjg4zHEHMrzME"
     },
     {
       "id": "40413ca6-f3ac-449b-a781-3c33efcef888",
@@ -332,8 +296,7 @@
       "artist": "浪江女子発組合",
       "isrc": "JPKI02415028",
       "releaseDate": "2024-12-04",
-      "spotifyUrl": "https://open.spotify.com/track/5N9iRdneieYqw0NPpUUTnY",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5N9iRdneieYqw0NPpUUTnY"
     },
     {
       "id": "1d771d59-5d0f-469a-ad8e-c09d6136d7ca",
@@ -341,8 +304,7 @@
       "artist": "アイドリング!!!",
       "isrc": "JPPC01100238",
       "releaseDate": "2011-03-16",
-      "spotifyUrl": "https://open.spotify.com/track/4GRtEkNrOUs6XLWVN91hPY",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4GRtEkNrOUs6XLWVN91hPY"
     },
     {
       "id": "f5cf7750-2748-435a-a2bf-3da6931e20dd",
@@ -350,8 +312,7 @@
       "artist": "秋月律子 & ちっちゃん",
       "isrc": "JPD641300007",
       "releaseDate": "2013-02-06",
-      "spotifyUrl": "https://open.spotify.com/track/1OVWWTGDYXHvYq5or1F8W1",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/1OVWWTGDYXHvYq5or1F8W1"
     },
     {
       "id": "1faa0241-b9e2-4c95-a9f0-4548b69477c6",
@@ -359,8 +320,7 @@
       "artist": "シャーロット・E・イェーガー",
       "isrc": "JPCO00908710",
       "releaseDate": "2009-04-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b5e5ddee-f035-4531-8a26-6e42136b369e",
@@ -368,8 +328,7 @@
       "artist": "山辺燈",
       "isrc": "JPI101000140",
       "releaseDate": "2010-02-24",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "2107111f-abac-4462-a723-799da72f5dd2",
@@ -377,8 +336,7 @@
       "artist": "ジョーゼット・ルマール",
       "isrc": "",
       "releaseDate": "2017-03-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "94ba40fd-60a4-4b15-9743-e95431e92f5b",
@@ -386,8 +344,7 @@
       "artist": "チマメ隊",
       "isrc": "JPPI01650670",
       "releaseDate": "2016-05-02",
-      "spotifyUrl": "https://open.spotify.com/track/6lpha2XkjLiAB9JryKyCaF",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6lpha2XkjLiAB9JryKyCaF"
     },
     {
       "id": "fc5feb27-e1e5-4e2b-9b14-e1e1586fbab9",
@@ -395,8 +352,7 @@
       "artist": "絶望少女達",
       "isrc": "JPKI00810017",
       "releaseDate": "2008-02-27",
-      "spotifyUrl": "https://open.spotify.com/track/0dN6JQsD6KJYxCybq7hvVk",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0dN6JQsD6KJYxCybq7hvVk"
     },
     {
       "id": "95000cbe-a3e3-4365-a4a0-bcd12992f7ac",
@@ -404,8 +360,7 @@
       "artist": "サーニャ・V・リトヴャク",
       "isrc": "JPCO01253410",
       "releaseDate": "2016-05-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "84d56567-da59-4494-b98d-efa86513edfa",
@@ -413,8 +368,7 @@
       "artist": "堀江由衣",
       "isrc": "JPKI01213791",
       "releaseDate": "2012-07-25",
-      "spotifyUrl": "https://open.spotify.com/track/7wdPtyOUAifC3Z0TluATvQ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7wdPtyOUAifC3Z0TluATvQ"
     },
     {
       "id": "486a3db9-6f9b-4bee-8c19-22dda9f9c028",
@@ -422,8 +376,7 @@
       "artist": "南條愛乃",
       "isrc": "JPPI01700890",
       "releaseDate": "2017-07-12",
-      "spotifyUrl": "https://open.spotify.com/track/5sFaBn6xyhfZpBSMs51HES",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5sFaBn6xyhfZpBSMs51HES"
     },
     {
       "id": "8000e673-f262-42d4-bda3-31b5e0c84e29",
@@ -431,8 +384,7 @@
       "artist": "伊藤美来",
       "isrc": "JPCO02010890",
       "releaseDate": "2020-06-17",
-      "spotifyUrl": "https://open.spotify.com/track/1Q6MaHGbiViGOWMk5RQJEv",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Q6MaHGbiViGOWMk5RQJEv"
     },
     {
       "id": "93f38064-2cad-41ca-b1ee-7cfa449758e1",
@@ -440,8 +392,7 @@
       "artist": "川田瑠夏",
       "isrc": "JPPI01553900",
       "releaseDate": "2015-12-25",
-      "spotifyUrl": "https://open.spotify.com/track/5VHqVHtcPGzDgbd9Zv6tzG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5VHqVHtcPGzDgbd9Zv6tzG"
     },
     {
       "id": "d48eec34-40fb-4d56-a3fa-2a46dbbd0c8e",
@@ -449,8 +400,7 @@
       "artist": "糸色 望",
       "isrc": "JPKI00914339",
       "releaseDate": "2009-08-26",
-      "spotifyUrl": "https://open.spotify.com/track/40hs25fy23i58EUs83U5rN",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/40hs25fy23i58EUs83U5rN"
     },
     {
       "id": "3a1a3657-432a-4111-b60e-8d0b58c87aac",
@@ -458,8 +408,7 @@
       "artist": "飯塚雅弓",
       "isrc": "JPI101201252",
       "releaseDate": "2012-07-18",
-      "spotifyUrl": "https://open.spotify.com/track/72wkGXRwt6fa8Z3gStCbw1",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/72wkGXRwt6fa8Z3gStCbw1"
     },
     {
       "id": "20f6c7e5-7a5e-4aa4-816f-1acacbe56da5",
@@ -467,8 +416,7 @@
       "artist": "飯塚雅弓",
       "isrc": "JPI101201250",
       "releaseDate": "2012-07-18",
-      "spotifyUrl": "https://open.spotify.com/track/5WlUdNZHyTssETF33lHYSw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5WlUdNZHyTssETF33lHYSw"
     },
     {
       "id": "285141fc-9b82-41fa-adb9-564c93a503c8",
@@ -476,8 +424,7 @@
       "artist": "飯塚雅弓",
       "isrc": "JPI101201253",
       "releaseDate": "2012-07-18",
-      "spotifyUrl": "https://open.spotify.com/track/6PQrLGivAmB0XnS06BhSPZ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6PQrLGivAmB0XnS06BhSPZ"
     },
     {
       "id": "9ee3cbaf-22c7-4344-9a79-a35c4be49fe4",
@@ -485,8 +432,7 @@
       "artist": "しっとり♮アイドリング!!!",
       "isrc": "JPPC01302857",
       "releaseDate": "2014-01-08",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

@@ -8,8 +8,7 @@
       "artist": "twinpale",
       "isrc": "TCJPS2237687",
       "releaseDate": "2022-07-04",
-      "spotifyUrl": "https://open.spotify.com/track/5Hxz49O5TQGIc57mDY5Ehp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5Hxz49O5TQGIc57mDY5Ehp"
     },
     {
       "id": "16ac6703-3263-4a63-abf5-4f3554a6ba0e",
@@ -17,8 +16,7 @@
       "artist": "夜光性アミューズ",
       "isrc": "JPW462373752",
       "releaseDate": "2023-10-27",
-      "spotifyUrl": "https://open.spotify.com/track/5dv5bAHRYsSTZe2akklcdK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5dv5bAHRYsSTZe2akklcdK"
     },
     {
       "id": "b387976e-87d5-4de9-bf7f-7aa809c60710",
@@ -26,8 +24,7 @@
       "artist": "のんふぃく！",
       "isrc": "JPW462323463",
       "releaseDate": "2023-05-20",
-      "spotifyUrl": "https://open.spotify.com/track/0QNDOVgi9vX4LPSvvcw6ig",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0QNDOVgi9vX4LPSvvcw6ig"
     },
     {
       "id": "e02c1dee-6f85-4795-8de7-40ebf9bce0fe",
@@ -35,8 +32,7 @@
       "artist": "twinpale",
       "isrc": "TCJPS2237713",
       "releaseDate": "2022-07-04",
-      "spotifyUrl": "https://open.spotify.com/track/6i5fcr0pwZCD1PzXRKZgCE",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6i5fcr0pwZCD1PzXRKZgCE"
     },
     {
       "id": "75f3590e-d789-43e6-b906-4680e3f6648a",
@@ -44,8 +40,7 @@
       "artist": "i‐COL",
       "isrc": "JPW462220221",
       "releaseDate": "2022-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/3oismvOiQ0LQne6OA3exYc",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3oismvOiQ0LQne6OA3exYc"
     },
     {
       "id": "301f2ce5-cfbd-4f6a-89d5-89d01a2b7d19",
@@ -53,8 +48,7 @@
       "artist": "のんふぃく！",
       "isrc": "JPW462323465",
       "releaseDate": "2023-05-20",
-      "spotifyUrl": "https://open.spotify.com/track/5JuSrNjTzSRyknf4Xmcrdt",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5JuSrNjTzSRyknf4Xmcrdt"
     },
     {
       "id": "bb653a18-69e0-418b-893b-749894c76b55",
@@ -62,8 +56,7 @@
       "artist": "空詩かれん",
       "isrc": "",
       "releaseDate": "2026-06-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "cbd03735-877c-4a21-a774-4ad6847ffa9d",
@@ -71,8 +64,7 @@
       "artist": "AdamLilith",
       "isrc": "",
       "releaseDate": "2026-06-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1d92a576-daef-45b9-bd45-b03c42e5d99c",
@@ -80,8 +72,7 @@
       "artist": "Untitle",
       "isrc": "",
       "releaseDate": "2026-06-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

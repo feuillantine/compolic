@@ -8,8 +8,7 @@
       "artist": "凪原涼菜",
       "isrc": "JPR502407902",
       "releaseDate": "2023-05-28",
-      "spotifyUrl": "https://open.spotify.com/track/4OyttuCGdwT4uVkAiwmHLs",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4OyttuCGdwT4uVkAiwmHLs"
     },
     {
       "id": "ae4e3bdf-9141-4e71-8da2-cad5039ef3a1",
@@ -17,8 +16,7 @@
       "artist": "ricono",
       "isrc": "JP92Q2211715",
       "releaseDate": "2023-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/05AMvDPjrjVJV2ZtYbWMvP",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/05AMvDPjrjVJV2ZtYbWMvP"
     },
     {
       "id": "2349431e-e14d-4e75-87f4-9b40624617dc",
@@ -26,8 +24,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "4dee19cb-52c4-4903-9026-6b256b96f459",
@@ -35,8 +32,7 @@
       "artist": "ラブリコット",
       "isrc": "JPJ931700165",
       "releaseDate": "2017-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/4k4FnRICD1sFAFpHVFj5U5",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4k4FnRICD1sFAFpHVFj5U5"
     },
     {
       "id": "2af9ae88-7f59-4e65-81b9-5b48b69594ab",
@@ -44,8 +40,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "052707ec-9a65-46b4-9ca1-308002f379b1",
@@ -53,8 +48,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "66be12b3-2280-4525-8533-35b50cbf8d84",
@@ -62,8 +56,7 @@
       "artist": "名取さな",
       "isrc": "JPX562200522",
       "releaseDate": "2022-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/4uvxeOs9SrNv1QKYGnySmP",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4uvxeOs9SrNv1QKYGnySmP"
     },
     {
       "id": "3d2d1887-0a8f-4c58-89a6-69e750694313",
@@ -71,8 +64,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ce3638dd-22e8-4302-a90b-00758534d042",
@@ -80,8 +72,7 @@
       "artist": "ハム",
       "isrc": "JPI541500021",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/3SUTtPJchcjMV97NrR46Jl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3SUTtPJchcjMV97NrR46Jl"
     },
     {
       "id": "f92f2824-89c9-4ace-9e7f-e2df514ce6d8",
@@ -89,8 +80,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7c6e4196-4ea4-43a4-9d1d-1d3e862aa49d",
@@ -98,8 +88,7 @@
       "artist": "白上フブキ",
       "isrc": "JPV752207069",
       "releaseDate": "2023-03-05",
-      "spotifyUrl": "https://open.spotify.com/track/7JjCwLgqMtu2yLPq9G15G3",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7JjCwLgqMtu2yLPq9G15G3"
     },
     {
       "id": "927be3f9-a204-478f-8746-d2913cd72f6c",
@@ -107,8 +96,7 @@
       "artist": "白上フブキ",
       "isrc": "JPV752409352",
       "releaseDate": "2025-01-15",
-      "spotifyUrl": "https://open.spotify.com/track/6chgMeEmqugZvdJsDn68aD",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6chgMeEmqugZvdJsDn68aD"
     },
     {
       "id": "780acd4b-e02a-4ca7-95cf-fc7aae8905e2",
@@ -116,8 +104,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0a289851-7e1d-44cc-944b-96f3386c09ef",
@@ -125,8 +112,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7b118723-a4d2-4588-87c3-13684d593ea7",
@@ -134,8 +120,7 @@
       "artist": "Foxtail-Grass Studio",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "60d725db-da8a-4191-add7-443190a0439c",
@@ -143,8 +128,7 @@
       "artist": "白上フブキ",
       "isrc": "JPV752105341",
       "releaseDate": "2021-12-07",
-      "spotifyUrl": "https://open.spotify.com/track/4VFdXr2BrYsCm1ulSfj5Hf",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4VFdXr2BrYsCm1ulSfj5Hf"
     },
     {
       "id": "cbce0103-2d26-4a4f-81d2-73051126983d",
@@ -152,8 +136,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e2419452-fdfc-4079-8b86-601bb92fe9c7",
@@ -161,8 +144,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d5cbc0f9-8174-4ced-9a57-8d81f2669518",
@@ -170,8 +152,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "09c5b3d7-0911-4c51-b169-adaae220bc10",
@@ -179,8 +160,7 @@
       "artist": "pomme'tto",
       "isrc": "JPJ931700144",
       "releaseDate": "2017-08-11",
-      "spotifyUrl": "https://open.spotify.com/track/6eCODMWocpWlUDM1nLMcZ7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6eCODMWocpWlUDM1nLMcZ7"
     },
     {
       "id": "fc3cfd32-3430-4530-a635-9878f8effc90",
@@ -188,8 +168,7 @@
       "artist": "AZKi",
       "isrc": "TCJPI1974959",
       "releaseDate": "2019-03-28",
-      "spotifyUrl": "https://open.spotify.com/track/3qScmAlkR7NnG6fj1OLJ11",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3qScmAlkR7NnG6fj1OLJ11"
     },
     {
       "id": "f09c1547-86b8-4129-88ee-68566bb3dae4",
@@ -197,8 +176,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ab5fe33c-4ddc-4a93-9b01-ff3d89e492e1",
@@ -206,8 +184,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ab16de4a-abab-4542-b224-437a0e1537a6",
@@ -215,8 +192,7 @@
       "artist": "AZKi",
       "isrc": "TCJPN2020577",
       "releaseDate": "2020-11-27",
-      "spotifyUrl": "https://open.spotify.com/track/2v5wp2Grt10TkskYZvGlDK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2v5wp2Grt10TkskYZvGlDK"
     },
     {
       "id": "324437ce-015e-42d8-9989-ba352bc20b31",
@@ -224,8 +200,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567642",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/2oWCCiQPSk3nTnxTDQHcYx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2oWCCiQPSk3nTnxTDQHcYx"
     },
     {
       "id": "4062d83e-37a9-4351-abc8-e6af7b7720c4",
@@ -233,8 +208,7 @@
       "artist": "Euphony*",
       "isrc": "",
       "releaseDate": "2019-04-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9ff842cc-5918-4b8a-86b1-b3863d20545a",
@@ -242,8 +216,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "db1ab58b-d955-429b-b190-ff85173c95e8",
@@ -251,8 +224,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "520d7295-e050-4503-8c1a-5aa0754fa1a4",
@@ -260,8 +232,7 @@
       "artist": "さくらみこ",
       "isrc": "JPV752307523",
       "releaseDate": "2023-08-01",
-      "spotifyUrl": "https://open.spotify.com/track/6933N3PoS23NS7VGEvLl5d",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/6933N3PoS23NS7VGEvLl5d"
     },
     {
       "id": "4011d472-ff11-4dd3-9b4e-abbb2df2392b",
@@ -269,8 +240,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a8b22460-4bc6-4c37-8430-e501ee3015f2",
@@ -278,8 +248,7 @@
       "artist": "すずしろ",
       "isrc": "TCJPP2191882",
       "releaseDate": "2021-02-12",
-      "spotifyUrl": "https://open.spotify.com/track/1H2wIYZBw2mOhgZ3tBwyhE",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1H2wIYZBw2mOhgZ3tBwyhE"
     },
     {
       "id": "ed7e9832-1b4d-4f13-8e9d-2e8c2407dac6",
@@ -287,8 +256,7 @@
       "artist": "みらくらぱーく!",
       "isrc": "JPI102402720",
       "releaseDate": "2024-12-04",
-      "spotifyUrl": "https://open.spotify.com/track/1UTjDkGHkENnauVu6spFDN",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1UTjDkGHkENnauVu6spFDN"
     },
     {
       "id": "bb64f401-a152-4080-b765-05e92ed11db4",
@@ -296,8 +264,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9194d195-3f98-4cfd-893a-4117a1a28344",
@@ -305,8 +272,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a36c45da-d203-4e79-a560-4cbaea27add1",
@@ -314,8 +280,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "98addb6c-eca5-448c-acc1-a53d94ea2ca2",
@@ -323,8 +288,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2013-04-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7dda646b-ceaa-492d-a186-b18dd9d9a5cf",
@@ -332,8 +296,7 @@
       "artist": "ハム",
       "isrc": "QT66K2566988",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/2e6tLixpeGxxll6QfdNHm4",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2e6tLixpeGxxll6QfdNHm4"
     },
     {
       "id": "cce569cc-e267-4f31-a2bc-9944c16965a9",
@@ -341,8 +304,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "94528a8f-f706-4cc1-bc2a-eb723abb8045",
@@ -350,8 +312,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2013-08-11",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "79ae51aa-06ff-40d6-9460-eeb211a29c5c",
@@ -359,8 +320,7 @@
       "artist": "ななひら",
       "isrc": "TCJPO2168581",
       "releaseDate": "2016",
-      "spotifyUrl": "https://open.spotify.com/track/4MuMEYmajxKuS9k8ppPrO9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4MuMEYmajxKuS9k8ppPrO9"
     },
     {
       "id": "c6d4c7c2-0fe6-4c58-b33b-87b54d2daa3a",
@@ -368,8 +328,7 @@
       "artist": "ハム",
       "isrc": "JPU831600522",
       "releaseDate": "2011-08-13",
-      "spotifyUrl": "https://open.spotify.com/track/3NWy3VlfQhpCwWeUEAfx8P",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3NWy3VlfQhpCwWeUEAfx8P"
     },
     {
       "id": "c32a0b97-dc29-4624-8ba9-c9a884078fad",
@@ -377,8 +336,7 @@
       "artist": "ななひら",
       "isrc": "TCJPL2082096",
       "releaseDate": "2020-05-05",
-      "spotifyUrl": "https://open.spotify.com/track/2USeNNA2u6uiTVEFExWNcu",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2USeNNA2u6uiTVEFExWNcu"
     },
     {
       "id": "c14eafe4-d1d3-4a82-8356-518338c15480",
@@ -386,8 +344,7 @@
       "artist": "AZKi",
       "isrc": "JPN751910198",
       "releaseDate": "2019-11-12",
-      "spotifyUrl": "https://open.spotify.com/track/2D5Ys1MWEzzFMZRsnnd3XB",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2D5Ys1MWEzzFMZRsnnd3XB"
     },
     {
       "id": "062a478d-cadc-4290-9ec0-14f30dd9df3b",
@@ -395,8 +352,7 @@
       "artist": "さくらみこ",
       "isrc": "JPV752003279",
       "releaseDate": "2020-10-22",
-      "spotifyUrl": "https://open.spotify.com/track/0iyq2BWl9zXQOM3e03TiDW",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0iyq2BWl9zXQOM3e03TiDW"
     },
     {
       "id": "b89781ec-ccf6-43f2-ad44-40dec85b7e33",
@@ -404,8 +360,7 @@
       "artist": "ななひら",
       "isrc": "TCJPI1806875",
       "releaseDate": "2018-10-28",
-      "spotifyUrl": "https://open.spotify.com/track/3V2iafF5s0m32dvKxgqTsy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3V2iafF5s0m32dvKxgqTsy"
     },
     {
       "id": "3b85e695-549d-43c1-9d76-560eeccf5448",
@@ -413,8 +368,7 @@
       "artist": "ホロライブゲーマーズ",
       "isrc": "JPV752510542",
       "releaseDate": "2025-07-03",
-      "spotifyUrl": "https://open.spotify.com/track/5qfxWtec8MGtNnPFDCtzGi",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5qfxWtec8MGtNnPFDCtzGi"
     },
     {
       "id": "80130306-25b7-4f8e-9ebb-e6764c466a7d",
@@ -422,8 +376,7 @@
       "artist": "ななひら",
       "isrc": "TCJPX2399901",
       "releaseDate": "2023-10-29",
-      "spotifyUrl": "https://open.spotify.com/track/2IFkH2wyIbRMBLKVvcOr2w",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2IFkH2wyIbRMBLKVvcOr2w"
     },
     {
       "id": "750193c8-74ca-4493-bb5d-6e42bb776852",
@@ -431,8 +384,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567598",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/5T6WgwgrHYe6yMnHIPFdXJ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5T6WgwgrHYe6yMnHIPFdXJ"
     },
     {
       "id": "19dede1b-2fba-4a22-b598-a710b42884af",
@@ -440,8 +392,7 @@
       "artist": "白上フブキ",
       "isrc": "JPV752002717",
       "releaseDate": "2020-11-16",
-      "spotifyUrl": "https://open.spotify.com/track/1zg2dDMCH9FK6KgiFIVxPW",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1zg2dDMCH9FK6KgiFIVxPW"
     },
     {
       "id": "beea9dcb-78f3-4177-bf4b-e6d3a17aea67",
@@ -449,8 +400,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e89881aa-7b8f-4df8-937e-30e4a502609c",
@@ -458,8 +408,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "257d1d39-f566-4dde-afed-24263269b0e7",
@@ -467,8 +416,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d697da86-ea19-4d68-a201-08f363678697",
@@ -476,8 +424,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2013-08-11",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "45df1f5a-eae5-463a-b1c6-da2199623719",
@@ -485,8 +432,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567651",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "https://open.spotify.com/track/0jiM19VK4909Z4i6XlawhG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0jiM19VK4909Z4i6XlawhG"
     },
     {
       "id": "88f8d693-d6e9-4afa-a253-b7f66a845e47",
@@ -494,8 +440,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2013-04-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "400e6aae-9b9e-4253-ae3b-2dfe38db2ea2",
@@ -503,8 +448,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2019-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "45d6ed0d-66f2-45d0-ad7c-72552cd518a9",
@@ -512,8 +456,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2018-08-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "968bbe93-96a0-417c-b9d0-31da2629be14",
@@ -521,8 +464,7 @@
       "artist": "あいざわ",
       "isrc": "",
       "releaseDate": "2012-12-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "c2720e02-4b21-4442-9c37-592ad1cabf50",
@@ -530,8 +472,7 @@
       "artist": "ハム",
       "isrc": "",
       "releaseDate": "2012-12-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a46bc7a9-b4e1-4a4c-8350-62cb746384b7",
@@ -539,8 +480,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567576",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "https://open.spotify.com/track/65vMe0OMuBCjHUp0pqQXmu",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/65vMe0OMuBCjHUp0pqQXmu"
     },
     {
       "id": "b53747c1-8166-4a31-b9ad-0429c9d255e5",
@@ -548,8 +488,7 @@
       "artist": "虹乃まほろ",
       "isrc": "TCJPI1941998",
       "releaseDate": "2018-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/1Jkl82SwzuyKTbI3F0BJnS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Jkl82SwzuyKTbI3F0BJnS"
     },
     {
       "id": "90f8b0a7-ceab-4d69-9c25-7ea111135f38",
@@ -557,8 +496,7 @@
       "artist": "ハム",
       "isrc": "QT66K2558078",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/5BamKaBYsqHqD45jn5TpVC",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5BamKaBYsqHqD45jn5TpVC"
     },
     {
       "id": "8d50fe15-f446-43de-8594-62ed18f1dd45",
@@ -566,8 +504,7 @@
       "artist": "ハム",
       "isrc": "QT66K2558149",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/6LsplMcpFFvqAxbQgpXPGt",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/6LsplMcpFFvqAxbQgpXPGt"
     },
     {
       "id": "849faea0-4ad1-407a-8693-bf7d579113b2",
@@ -575,8 +512,7 @@
       "artist": "ハム",
       "isrc": "QT66K2558198",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/16hSbesgra85KnG4nObTFd",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/16hSbesgra85KnG4nObTFd"
     },
     {
       "id": "375e4f46-84fa-4756-b9d6-16428d2ef2d0",
@@ -584,8 +520,7 @@
       "artist": "satella",
       "isrc": "QT66K2558053",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/2Xbkb1SNVtKgFXB88M1nzB",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2Xbkb1SNVtKgFXB88M1nzB"
     },
     {
       "id": "21c7cfbf-79ed-4f7a-97a6-36a8a7caa336",
@@ -593,8 +528,7 @@
       "artist": "ハム",
       "isrc": "QT66K2558190",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/2AN0tKthtgFEhmgyUe9rBU",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2AN0tKthtgFEhmgyUe9rBU"
     },
     {
       "id": "d064f126-7560-405e-bca3-55c9642d0385",
@@ -602,8 +536,7 @@
       "artist": "nayuta",
       "isrc": "QT66K2588732",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/4gbI7uaGcoMB5Cu0FrYwVP",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4gbI7uaGcoMB5Cu0FrYwVP"
     },
     {
       "id": "0c7c7870-1479-4ac2-9fb2-9efc21463706",
@@ -611,8 +544,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567570",
       "releaseDate": "2014-08-22",
-      "spotifyUrl": "https://open.spotify.com/track/71XwzoRJOpyLUxRg1b88uw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/71XwzoRJOpyLUxRg1b88uw"
     },
     {
       "id": "8725f7e1-0fa0-4dab-b8e5-9c7f3f61ab8d",
@@ -620,8 +552,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567592",
       "releaseDate": "2018-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/6cBTZbdVhEMl2Ibgz1lCav",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6cBTZbdVhEMl2Ibgz1lCav"
     },
     {
       "id": "43fab937-93c8-4ed1-8056-1af7827e7a05",
@@ -629,8 +560,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567668",
       "releaseDate": "2018-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/16jyO3qYeEitg98hrudbIK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/16jyO3qYeEitg98hrudbIK"
     },
     {
       "id": "0fc58bbc-bf8d-4a2f-b870-27a3e7d0d501",
@@ -638,8 +568,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567658",
       "releaseDate": "2013-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/7q9EN1VMFWPh96nmDdwHJ6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7q9EN1VMFWPh96nmDdwHJ6"
     },
     {
       "id": "a402dbc5-be29-46f4-a536-cea7ce85817e",
@@ -647,8 +576,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567647",
       "releaseDate": "2019-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/2xXD82mapH6d7DO1MbzjOc",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2xXD82mapH6d7DO1MbzjOc"
     },
     {
       "id": "01114e4b-dcde-462d-9a1f-df9966cd6e22",
@@ -656,8 +584,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567636",
       "releaseDate": "2017-10-29",
-      "spotifyUrl": "https://open.spotify.com/track/2p4TiQDY6X0qk5RfUdfk2S",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2p4TiQDY6X0qk5RfUdfk2S"
     },
     {
       "id": "7bf62ec7-4a6a-4e5a-a1a5-64fdba64b6bd",
@@ -665,8 +592,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567622",
       "releaseDate": "2016-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/3ghlMaqMhr0FARaR8HC3qG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3ghlMaqMhr0FARaR8HC3qG"
     },
     {
       "id": "efbc3205-4b59-4840-a738-a1af40cb604e",
@@ -674,8 +600,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567549",
       "releaseDate": "2025-04-27",
-      "spotifyUrl": "https://open.spotify.com/track/2W8Bl8Y78fr3BTYefUnhyN",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2W8Bl8Y78fr3BTYefUnhyN"
     },
     {
       "id": "ee76a23c-862d-4a96-bb5c-4b54f5468fc4",
@@ -683,8 +608,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567662",
       "releaseDate": "2019-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/3AE23gg5EImV0x8J0rvhXa",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3AE23gg5EImV0x8J0rvhXa"
     },
     {
       "id": "4af78916-b8ba-4b65-acba-0765717a94fa",
@@ -692,8 +616,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567672",
       "releaseDate": "2012-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/1Dody8kJqDGoISb8MmSsFO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Dody8kJqDGoISb8MmSsFO"
     },
     {
       "id": "32ded94b-34ab-46ab-b7d2-fec40d4a2611",
@@ -701,8 +624,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567606",
       "releaseDate": "2017-08-11",
-      "spotifyUrl": "https://open.spotify.com/track/5pp3NI6LPI07bibz2zhekG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5pp3NI6LPI07bibz2zhekG"
     },
     {
       "id": "f90527d0-2bc0-4a30-91ae-d05ec1305b20",
@@ -710,8 +632,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567677",
       "releaseDate": "2025-04-27",
-      "spotifyUrl": "https://open.spotify.com/track/6GhUNlySA9XI6LjfOoSmWj",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6GhUNlySA9XI6LjfOoSmWj"
     },
     {
       "id": "cc6bb01c-8670-4741-858c-940176371861",
@@ -719,8 +640,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567561",
       "releaseDate": "2016-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/1RVu435VtDFcTV91OVs8xw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1RVu435VtDFcTV91OVs8xw"
     },
     {
       "id": "27e7d7ef-5276-41bc-af5b-7936d81950cb",
@@ -728,8 +648,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567538",
       "releaseDate": "2025-04-27",
-      "spotifyUrl": "https://open.spotify.com/track/5Adjek1sYCki3AvumnpWGl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5Adjek1sYCki3AvumnpWGl"
     },
     {
       "id": "b2fc1208-eaf9-407d-afdd-adcb59ad796e",
@@ -737,8 +656,7 @@
       "artist": "ハム",
       "isrc": "QT66K2567585",
       "releaseDate": "2013-12-31",
-      "spotifyUrl": "https://open.spotify.com/track/6Vl5V4a6FkZ1wMj6n1bpg5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6Vl5V4a6FkZ1wMj6n1bpg5"
     },
     {
       "id": "1fbbfb66-54b1-4544-9372-64f681fc0580",
@@ -746,8 +664,7 @@
       "artist": "ハム",
       "isrc": "TCJPX2385234",
       "releaseDate": "2023-10-29",
-      "spotifyUrl": "https://open.spotify.com/track/66t7dPFiMCD38YFvsfNLL5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/66t7dPFiMCD38YFvsfNLL5"
     },
     {
       "id": "c86cf704-006c-4893-ad85-54f1ef968f1e",
@@ -755,8 +672,7 @@
       "artist": "めらみぽっぷ",
       "isrc": "TCJPK2051623",
       "releaseDate": "2019-04-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

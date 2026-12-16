@@ -8,8 +8,7 @@
       "artist": "Helden Mädchen",
       "isrc": "",
       "releaseDate": "2018-10-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "dfff9e09-ab83-43e8-8098-7d1f439b8431",
@@ -17,8 +16,7 @@
       "artist": "ななひら",
       "isrc": "TCJPO2168586",
       "releaseDate": "2016",
-      "spotifyUrl": "https://open.spotify.com/track/1A8fa4KnbCyUOB85UEZ6cI",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1A8fa4KnbCyUOB85UEZ6cI"
     },
     {
       "id": "0dea2671-466e-43b3-a760-14923fe824aa",
@@ -26,8 +24,7 @@
       "artist": "Maple Sugar",
       "isrc": "",
       "releaseDate": "2015-04-26",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "471321a2-c839-48d3-8dad-509bd1d3f5e8",
@@ -35,8 +32,7 @@
       "artist": "yuayua",
       "isrc": "",
       "releaseDate": "2017-04-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e4b1554f-338a-4b2b-ad3d-c47f7225b108",
@@ -44,8 +40,7 @@
       "artist": "BΣretta Crossrain",
       "isrc": "TCJPA2496527",
       "releaseDate": "2024-04-28",
-      "spotifyUrl": "https://open.spotify.com/track/7BAhdXymhBMyj7MDlyB5Ip",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7BAhdXymhBMyj7MDlyB5Ip"
     },
     {
       "id": "8eca693f-8e19-47c5-944e-09cf7ca68a00",
@@ -53,8 +48,7 @@
       "artist": "まめ乃",
       "isrc": "",
       "releaseDate": "2016-04-24",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

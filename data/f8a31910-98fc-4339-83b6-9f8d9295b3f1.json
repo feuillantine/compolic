@@ -8,8 +8,7 @@
       "artist": "お嬢",
       "isrc": "JPI101600257",
       "releaseDate": "2016-03-23",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e234f629-5228-4457-b8ac-a3eeda759c2a",
@@ -17,8 +16,7 @@
       "artist": "姫森ルーナ",
       "isrc": "JPV752205483",
       "releaseDate": "2022-01-30",
-      "spotifyUrl": "https://open.spotify.com/track/6liBpqWXGEHpfA5rdcvBan",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6liBpqWXGEHpfA5rdcvBan"
     }
   ]
 }

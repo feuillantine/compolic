@@ -8,8 +8,7 @@
       "artist": "此花輝夜",
       "isrc": "JPI102502101",
       "releaseDate": "2025-09-18",
-      "spotifyUrl": "https://open.spotify.com/track/1V4xMKE8BPcMXRnTujX63r",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1V4xMKE8BPcMXRnTujX63r"
     },
     {
       "id": "b9677b2a-9a04-4cce-aaf9-f58b69ba3c1d",
@@ -17,8 +16,7 @@
       "artist": "高野麻里佳",
       "isrc": "JPCO02134710",
       "releaseDate": "2022-02-23",
-      "spotifyUrl": "https://open.spotify.com/track/7fhFwmPu9TrPE2RbLgnYlH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7fhFwmPu9TrPE2RbLgnYlH"
     },
     {
       "id": "4bb36aa5-1141-4e26-9dce-d61fdbb02861",
@@ -26,8 +24,7 @@
       "artist": "大西亜玖璃",
       "isrc": "JPCO02329350",
       "releaseDate": "2023-10-25",
-      "spotifyUrl": "https://open.spotify.com/track/3vwoUh3UV9y5IqDSb5D6Us",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3vwoUh3UV9y5IqDSb5D6Us"
     },
     {
       "id": "35ea71f9-7c35-42b2-992f-1b4cda5b7eb7",
@@ -35,8 +32,7 @@
       "artist": "私立恵比寿中学",
       "isrc": "JPU902500431",
       "releaseDate": "2025-03-19",
-      "spotifyUrl": "https://open.spotify.com/track/2oh9QdkIvy5IK8uXEzrE9B",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2oh9QdkIvy5IK8uXEzrE9B"
     },
     {
       "id": "91504a25-7c46-409b-b670-2f372c09966d",
@@ -44,8 +40,7 @@
       "artist": "大西亜玖璃",
       "isrc": "JPCO02335920",
       "releaseDate": "2024-02-28",
-      "spotifyUrl": "https://open.spotify.com/track/6uQPDtNvh2bx3fbF8l18Gh",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/6uQPDtNvh2bx3fbF8l18Gh"
     },
     {
       "id": "76816192-2a6e-47ca-947d-e19da3bb93e0",
@@ -53,8 +48,7 @@
       "artist": "Liella!",
       "isrc": "JPI102403065",
       "releaseDate": "2024-12-11",
-      "spotifyUrl": "https://open.spotify.com/track/5SUFkTfaqjo6bk3eGogzqu",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5SUFkTfaqjo6bk3eGogzqu"
     },
     {
       "id": "8b17cf02-0cd7-489b-b012-5756066258fd",
@@ -62,8 +56,7 @@
       "artist": "角巻わため",
       "isrc": "JPV752307974",
       "releaseDate": "2024-01-10",
-      "spotifyUrl": "https://open.spotify.com/track/0yfGt4UtmApKyvdU6L8wxF",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0yfGt4UtmApKyvdU6L8wxF"
     },
     {
       "id": "7a830037-d7d0-498d-8f70-58962f494fc2",
@@ -71,8 +64,7 @@
       "artist": "諏訪ななか",
       "isrc": "JPCO02306310",
       "releaseDate": "2023-05-10",
-      "spotifyUrl": "https://open.spotify.com/track/1Cm0yxBjgdRiufxi4fKG1j",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Cm0yxBjgdRiufxi4fKG1j"
     },
     {
       "id": "f8c8f4c2-c80d-4b0b-b367-4fe21c6adc66",
@@ -80,8 +72,7 @@
       "artist": "東風舞希",
       "isrc": "JPPC02610332",
       "releaseDate": "2026-03-11",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

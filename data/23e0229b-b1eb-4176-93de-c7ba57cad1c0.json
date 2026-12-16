@@ -8,8 +8,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622101355",
       "releaseDate": "2021-12-15",
-      "spotifyUrl": "https://open.spotify.com/track/0LLUotaywdpaOfJfBPH8xc",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/0LLUotaywdpaOfJfBPH8xc"
     },
     {
       "id": "b46338b7-f02e-4eb4-9016-6be8bcca1d10",
@@ -17,8 +16,7 @@
       "artist": "re:miaw",
       "isrc": "JPB602183074",
       "releaseDate": "2021-08-15",
-      "spotifyUrl": "https://open.spotify.com/track/38d2Xrw21Otmj071vRl4uI",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/38d2Xrw21Otmj071vRl4uI"
     },
     {
       "id": "1ed7521c-ee19-4a2a-a97b-e6ef596f36d5",
@@ -26,8 +24,7 @@
       "artist": "nuance",
       "isrc": "TCJPM2040113",
       "releaseDate": "2020-08-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

@@ -5,7 +5,6 @@ export interface ComposerTrack {
   isrc: string;
   releaseDate: string;
   spotifyUrl: string;
-  isFallback: boolean;
 }
 
 export interface ComposerData {

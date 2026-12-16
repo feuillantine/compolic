@@ -8,8 +8,7 @@
       "artist": "KAGAYAKI STARS",
       "isrc": "",
       "releaseDate": "",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f312e41a-cf53-4820-8697-d4d6f58db51e",
@@ -17,8 +16,7 @@
       "artist": "カグラナナ",
       "isrc": "",
       "releaseDate": "2019-12-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "289f2798-4db5-4b33-b62f-8c269a477807",
@@ -26,8 +24,7 @@
       "artist": "星乃めあ",
       "isrc": "TCJPK1920462",
       "releaseDate": "2019-12-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7a5b4f8a-6dcc-4931-a153-abee90c08acf",
@@ -35,8 +32,7 @@
       "artist": "宇佐木そら",
       "isrc": "TCJPH2564713",
       "releaseDate": "2024-06-06",
-      "spotifyUrl": "https://open.spotify.com/track/13OOc3Qpr9FuZwZzOcsg4w",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/13OOc3Qpr9FuZwZzOcsg4w"
     },
     {
       "id": "ce7f3a76-9b59-4d36-b58a-11ed8c2ae34d",
@@ -44,8 +40,7 @@
       "artist": "カグラナナ",
       "isrc": "",
       "releaseDate": "2019-12-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "bef9fff6-1d0e-44fe-958f-a262de298718",
@@ -53,8 +48,7 @@
       "artist": "宇佐木そら",
       "isrc": "TCJPH2564694",
       "releaseDate": "2024-06-06",
-      "spotifyUrl": "https://open.spotify.com/track/20VFWopQC6qDlexS4akVPd",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/20VFWopQC6qDlexS4akVPd"
     },
     {
       "id": "639dd64e-8de6-443d-bda3-08e2fabeda59",
@@ -62,8 +56,7 @@
       "artist": "Re:A projecT",
       "isrc": "TCJPJ1905894",
       "releaseDate": "2019-05-19",
-      "spotifyUrl": "https://open.spotify.com/track/6z725dmBxezQMSiSr65hjN",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6z725dmBxezQMSiSr65hjN"
     },
     {
       "id": "c058afd8-c471-4e50-a65f-5c91550a42da",
@@ -71,8 +64,7 @@
       "artist": "カグラナナ",
       "isrc": "",
       "releaseDate": "2019-12-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

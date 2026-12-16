@@ -11,9 +11,7 @@ import {
 } from '@/utils/music-brainz';
 import { sleep } from '@/utils/sleep';
 import { convertRomajiToKatakana } from '@/utils/string';
-import { loadConfig } from '../config';
 import type { ComposerData, ComposerTrack } from '../types/composer-data';
-import { getAccessToken, searchTrack } from '../utils/spotify';
 
 export const getTracksCommand = new Command('get-tracks')
   .description('指定したアーティストの楽曲リストを取得します')
@@ -31,24 +29,6 @@ export const getTracksCommand = new Command('get-tracks')
       throw new Error('`--artist`または`--arid`で作曲者を指定してください');
     } else if (options.arid && options.artist) {
       throw new Error('`--artist`と`--arid`はどちらかを指定してください');
-    }
-
-    // ------------------------------------------------------------
-    // 環境設定のロード
-    // ------------------------------------------------------------
-    const config = loadConfig();
-    console.log('環境設定をロードしました');
-
-    // ------------------------------------------------------------
-    // Spotifyアクセストークン取得
-    // ------------------------------------------------------------
-    const spotifyToken = await getAccessToken(
-      config.SPOTIFY_CLIENT_ID ?? '',
-      config.SPOTIFY_CLIENT_SECRET ?? '',
-      config.SPOTIFY_REFRESH_TOKEN ?? '',
-    );
-    if (!spotifyToken) {
-      throw new Error('Spotifyのアクセストークンが取得できませんでした');
     }
 
     // ------------------------------------------------------------
@@ -173,7 +153,7 @@ export const getTracksCommand = new Command('get-tracks')
       const artist = recordDetail['artist-credit']?.[0]?.name ?? '';
       const releaseDate = recordDetail['first-release-date'] ?? '';
 
-      // リリース日が当日以降の場合はスキップ（Spotifyに楽曲がないため）
+      // リリース日が当日以降のRecordingは保存対象外としてスキップ
       if (releaseDate) {
         const today = new Date();
         today.setHours(0, 0, 0, 0);
@@ -184,34 +164,10 @@ export const getTracksCommand = new Command('get-tracks')
         }
       }
 
-      let isrc: string | undefined = recordDetail.isrcs?.[0];
-      let spotifyUrl: string | undefined = (recordDetail.relations ?? [])
+      const isrc: string | undefined = recordDetail.isrcs?.[0];
+      const spotifyUrl: string | undefined = (recordDetail.relations ?? [])
         .map((r) => r.url?.resource)
         .filter((u) => typeof u === 'string' && u.startsWith('https://open.spotify.com'))[0];
-      let isFallback = false;
-
-      // ------------------------------------------------------------
-      // Spotify APIから不足情報を補完
-      // ------------------------------------------------------------
-      if (!spotifyUrl) {
-        // ISRC検索から行う
-        if (isrc) {
-          const result = await searchTrack(`isrc:${isrc}`, spotifyToken);
-          spotifyUrl = result?.url;
-        }
-        // 見つからない場合、タイトルとアーティスト名で検索
-        if (!spotifyUrl && title && artist) {
-          const result = await searchTrack(`track:${title} artist:${artist}`, spotifyToken);
-          spotifyUrl = result?.url;
-          if (!isrc && result?.isrc) {
-            isrc = result?.isrc;
-          }
-        }
-        // いずれかで見つかった時に判別用フラグを有効化
-        if (spotifyUrl) {
-          isFallback = true;
-        }
-      }
 
       // ------------------------------------------------------------
       // 取得した情報を保存リストに追加または更新
@@ -221,7 +177,6 @@ export const getTracksCommand = new Command('get-tracks')
         if (spotifyUrl) {
           savedTrack.isrc = isrc ?? savedTrack.isrc;
           savedTrack.spotifyUrl = spotifyUrl;
-          savedTrack.isFallback = isFallback;
           console.log(`更新： ${recording.title} (ISRC: ${isrc ?? '未取得'}, Spotify: '新規取得')`);
         }
       } else {
@@ -232,7 +187,6 @@ export const getTracksCommand = new Command('get-tracks')
           isrc: isrc ?? '',
           releaseDate,
           spotifyUrl: spotifyUrl ?? '',
-          isFallback,
         });
         savedTrackIds.add(recordingId);
         console.log(`追加： ${recording.title}`);

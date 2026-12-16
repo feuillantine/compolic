@@ -8,8 +8,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02200194",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/3TEBB9HHtt2gHlAhoJLCpg",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3TEBB9HHtt2gHlAhoJLCpg"
     },
     {
       "id": "c958abef-0394-4765-8fc9-b30b0be9f123",
@@ -17,8 +16,7 @@
       "artist": "Aqours",
       "isrc": "JPI101700482",
       "releaseDate": "2017-04-05",
-      "spotifyUrl": "https://open.spotify.com/track/2c9UHaQUD7eW0x6GUbmZmo",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2c9UHaQUD7eW0x6GUbmZmo"
     },
     {
       "id": "caefe516-cf83-4d7c-939f-4e90c7b2fdfb",
@@ -26,8 +24,7 @@
       "artist": "電音部",
       "isrc": "JPR502301554",
       "releaseDate": "2022-10-01",
-      "spotifyUrl": "https://open.spotify.com/track/2su9fLYKZQUJA8iOOp72LI",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2su9fLYKZQUJA8iOOp72LI"
     },
     {
       "id": "ec117e83-94ec-4388-ac2f-c2adedc64c0e",
@@ -35,8 +32,7 @@
       "artist": "swing,sing",
       "isrc": "JPR502208426",
       "releaseDate": "2023-01-06",
-      "spotifyUrl": "https://open.spotify.com/track/4pcdlTHpFEfOyv1m1cHmw8",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4pcdlTHpFEfOyv1m1cHmw8"
     },
     {
       "id": "8010a3c9-72e0-4684-9441-63c6c9ccc464",
@@ -44,8 +40,7 @@
       "artist": "ARIS",
       "isrc": "JPR502307585",
       "releaseDate": "2024-01-13",
-      "spotifyUrl": "https://open.spotify.com/track/2ydy2iwF6etDnOWTVqIcdB",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2ydy2iwF6etDnOWTVqIcdB"
     },
     {
       "id": "6ae1f6f3-4c1b-492e-9c46-6071b0c27800",
@@ -53,8 +48,7 @@
       "artist": "電音部",
       "isrc": "JPR502405402",
       "releaseDate": "2024-04-11",
-      "spotifyUrl": "https://open.spotify.com/track/0urGXBTAUAwwObCktEvFwG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0urGXBTAUAwwObCktEvFwG"
     },
     {
       "id": "9d6f5076-a0d1-46e2-aa25-671a48eb21fd",
@@ -62,8 +56,7 @@
       "artist": "僕はキミのカケラ。",
       "isrc": "TCJPM2071467",
       "releaseDate": "2020-10-09",
-      "spotifyUrl": "https://open.spotify.com/track/7C5OWso20FP4GyYgtpahm9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7C5OWso20FP4GyYgtpahm9"
     },
     {
       "id": "67c8bc55-aa5d-41d4-b786-6c5389198bda",
@@ -71,8 +64,7 @@
       "artist": "あわこい",
       "isrc": "TCJPT2217127",
       "releaseDate": "2022-10-07",
-      "spotifyUrl": "https://open.spotify.com/track/6trhUIkAncFEqxt96R8x3t",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6trhUIkAncFEqxt96R8x3t"
     },
     {
       "id": "b48d6727-31e0-4b0d-b078-602c776370bf",
@@ -80,8 +72,7 @@
       "artist": "初星学園",
       "isrc": "JPX832004849",
       "releaseDate": "2024-08-02",
-      "spotifyUrl": "https://open.spotify.com/track/2IsamGlZAo1VFJUTQGfB1u",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2IsamGlZAo1VFJUTQGfB1u"
     },
     {
       "id": "3545fc5f-f347-4841-a5eb-8000fa65dfb0",
@@ -89,8 +80,7 @@
       "artist": "ワッツ◎さーくる",
       "isrc": "TCJPA2421765",
       "releaseDate": "2024-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/6iMzVHxXD2CtbjqWWDlVQu",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6iMzVHxXD2CtbjqWWDlVQu"
     },
     {
       "id": "f90d10d3-f59d-495e-802b-b6a87626822a",
@@ -98,8 +88,7 @@
       "artist": "伊吹 翼",
       "isrc": "JPI102101672",
       "releaseDate": "2021-07-29",
-      "spotifyUrl": "https://open.spotify.com/track/7r2X6wsyLGhfPCL5mqzSQm",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7r2X6wsyLGhfPCL5mqzSQm"
     },
     {
       "id": "31763a39-73e9-4a85-ab94-16c8f6ca6e77",
@@ -107,8 +96,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPR2226880",
       "releaseDate": "2022-03-11",
-      "spotifyUrl": "https://open.spotify.com/track/0oNVjvlcIgyhnu5MO2AefL",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0oNVjvlcIgyhnu5MO2AefL"
     },
     {
       "id": "29cf26d5-3907-408d-813b-7f7415801cac",
@@ -116,8 +104,7 @@
       "artist": "KATA☆CHU",
       "isrc": "TCJPO2116929",
       "releaseDate": "2021-03-10",
-      "spotifyUrl": "https://open.spotify.com/track/6wUebphbRdfxHWUxEVwD0N",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6wUebphbRdfxHWUxEVwD0N"
     },
     {
       "id": "112e6286-1ba6-46a8-97bc-d733bc7a7de8",
@@ -125,8 +112,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02200198",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/1PiWDN7msSQgX6GoGyITrd",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1PiWDN7msSQgX6GoGyITrd"
     },
     {
       "id": "dea6ade2-0099-4e97-b068-7a2c9d75932f",
@@ -134,8 +120,7 @@
       "artist": "Merry BAD TUNE.",
       "isrc": "TCJPU2383050",
       "releaseDate": "2023-02-15",
-      "spotifyUrl": "https://open.spotify.com/track/5VXOdBiL07sJbs3giKhSqg",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5VXOdBiL07sJbs3giKhSqg"
     },
     {
       "id": "e5accc5e-6e85-41c6-b232-e277394ca265",
@@ -143,8 +128,7 @@
       "artist": "飛蘭",
       "isrc": "",
       "releaseDate": "2021-08-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1c52a668-fba9-48b3-ad73-ed4a64ca0a8d",
@@ -152,8 +136,7 @@
       "artist": "NEUN",
       "isrc": "TCJPE2509505",
       "releaseDate": "2025-02-28",
-      "spotifyUrl": "https://open.spotify.com/track/5qDjKMsCYZk7Abv6DfCXY6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5qDjKMsCYZk7Abv6DfCXY6"
     },
     {
       "id": "80cd62b1-51e0-4d8d-a615-48f190066088",
@@ -161,8 +144,7 @@
       "artist": "ワッツ◎さーくる",
       "isrc": "JPB822104290",
       "releaseDate": "2021-08-27",
-      "spotifyUrl": "https://open.spotify.com/track/3B682FqpbFsMtdAf7JGKjF",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3B682FqpbFsMtdAf7JGKjF"
     },
     {
       "id": "725aa9d8-85cc-491a-9f11-de64a6bc1031",
@@ -170,8 +152,7 @@
       "artist": "蒼穹アンブレラ",
       "isrc": "TCJPA2421923",
       "releaseDate": "2024-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/3iHUTeK7qegvKzA3hTvmzf",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3iHUTeK7qegvKzA3hTvmzf"
     },
     {
       "id": "585422ad-f6ae-4948-9a6c-d58be798aba1",
@@ -179,8 +160,7 @@
       "artist": "テンシメシ໒꒱",
       "isrc": "TCJPT2251804",
       "releaseDate": "2022-10-24",
-      "spotifyUrl": "https://open.spotify.com/track/1yzXBaDozBuJVDCsDSdU6K",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1yzXBaDozBuJVDCsDSdU6K"
     },
     {
       "id": "f047b9f6-e083-4325-bdbe-99e748dcb0f0",
@@ -188,8 +168,7 @@
       "artist": "心斎橋演芸高校",
       "isrc": "JPH492418010",
       "releaseDate": "2024-02-24",
-      "spotifyUrl": "https://open.spotify.com/track/6U3GzXWVGyCwudcvP8IfzO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6U3GzXWVGyCwudcvP8IfzO"
     },
     {
       "id": "c91dc55e-9c25-4977-83be-7f551630e852",
@@ -197,8 +176,7 @@
       "artist": "キミと永遠に",
       "isrc": "TCJPC2423627",
       "releaseDate": "2024-10-18",
-      "spotifyUrl": "https://open.spotify.com/track/4IrbaDHEOotlS8W2pcaucz",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4IrbaDHEOotlS8W2pcaucz"
     },
     {
       "id": "77c4dbc1-0ba3-491f-8e8d-eb437ceb608a",
@@ -206,8 +184,7 @@
       "artist": "SCRAMBLE SMILE",
       "isrc": "JPX592100065",
       "releaseDate": "2024-09-28",
-      "spotifyUrl": "https://open.spotify.com/track/7baqUrRtES6mSMnDRkSuXy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7baqUrRtES6mSMnDRkSuXy"
     },
     {
       "id": "73136f33-2b8c-433f-99d6-c237a392cafd",
@@ -215,8 +192,7 @@
       "artist": "HIGH SPIRITS",
       "isrc": "TCJPG2558910",
       "releaseDate": "2025-04-25",
-      "spotifyUrl": "https://open.spotify.com/track/0YBLO5quXbgDPQDiDphv8B",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0YBLO5quXbgDPQDiDphv8B"
     },
     {
       "id": "1a8050b9-83ab-471c-a60f-38ac67b96d9d",
@@ -224,8 +200,7 @@
       "artist": "僕はキミのカケラ。",
       "isrc": "TCJPN2184929",
       "releaseDate": "2021-02-09",
-      "spotifyUrl": "https://open.spotify.com/track/64JDbxiNe1NwOfpmUbfTly",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/64JDbxiNe1NwOfpmUbfTly"
     },
     {
       "id": "83589336-7222-4c4a-9bf9-f02feadb65fa",
@@ -233,8 +208,7 @@
       "artist": "いちぜん!",
       "isrc": "JPN902202170",
       "releaseDate": "2022-06-22",
-      "spotifyUrl": "https://open.spotify.com/track/720Aun3PcLED0GQJkGSlbV",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/720Aun3PcLED0GQJkGSlbV"
     },
     {
       "id": "77c211f3-479b-4eb7-827f-a84a7307d778",
@@ -242,8 +216,7 @@
       "artist": "さよならステイチューン",
       "isrc": "JPC622300601",
       "releaseDate": "2023-08-07",
-      "spotifyUrl": "https://open.spotify.com/track/4aCfy7pVI3U6uV3XPJA4HX",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4aCfy7pVI3U6uV3XPJA4HX"
     },
     {
       "id": "e205030f-f792-4daa-9254-d1e997973210",
@@ -251,8 +224,7 @@
       "artist": "swing,sing",
       "isrc": "JPR502204185",
       "releaseDate": "2022-05-29",
-      "spotifyUrl": "https://open.spotify.com/track/4uHVD5axPZ66fRLMsRZakf",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4uHVD5axPZ66fRLMsRZakf"
     },
     {
       "id": "be7181ce-aa84-4bd3-9861-6bbcfd465725",
@@ -260,8 +232,7 @@
       "artist": "いちぜん!",
       "isrc": "TCJPV2358662",
       "releaseDate": "2023-04-12",
-      "spotifyUrl": "https://open.spotify.com/track/7p7BhBR1y4DmXKIUrY8uV5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7p7BhBR1y4DmXKIUrY8uV5"
     },
     {
       "id": "551b712f-4ec0-4e14-a64c-931b17028a3b",
@@ -269,8 +240,7 @@
       "artist": "ワッツ◎さーくる",
       "isrc": "JPB822202680",
       "releaseDate": "2022-07-06",
-      "spotifyUrl": "https://open.spotify.com/track/5IXCaYFBzWIvgqVSSNGZ4x",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5IXCaYFBzWIvgqVSSNGZ4x"
     },
     {
       "id": "ded87f3f-13d7-47bc-a758-be7ff70de3d2",
@@ -278,8 +248,7 @@
       "artist": "ルミナスウィッチーズ",
       "isrc": "JPD732100604",
       "releaseDate": "2022-02-25",
-      "spotifyUrl": "https://open.spotify.com/track/415u6OvLjm7ZGEkabe149l",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/415u6OvLjm7ZGEkabe149l"
     },
     {
       "id": "e794e8e4-bdc8-4a4f-8850-7984f2088ad8",
@@ -287,8 +256,7 @@
       "artist": "いちぜん!",
       "isrc": "TCJPV2358644",
       "releaseDate": "2023-04-12",
-      "spotifyUrl": "https://open.spotify.com/track/5jDWzIKYC1uH5GQU9UZBKM",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5jDWzIKYC1uH5GQU9UZBKM"
     },
     {
       "id": "ed9e5088-931e-49af-a131-1284910b6e4e",
@@ -296,8 +264,7 @@
       "artist": "ルージュブック",
       "isrc": "TCJPY2367720",
       "releaseDate": "2024-01-20",
-      "spotifyUrl": "https://open.spotify.com/track/4FmIzPOiKP7u3C7avwnzM7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4FmIzPOiKP7u3C7avwnzM7"
     },
     {
       "id": "554bbf4d-1fd0-411d-bc59-6df50dddcf02",
@@ -305,8 +272,7 @@
       "artist": "Fleuranges",
       "isrc": "JPI102001597",
       "releaseDate": "2020-12-23",
-      "spotifyUrl": "https://open.spotify.com/track/3f0uOafI2Yupt3V18KTfR3",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3f0uOafI2Yupt3V18KTfR3"
     },
     {
       "id": "3c258e78-9b08-420e-8ed9-6b322ba876d2",
@@ -314,8 +280,7 @@
       "artist": "きみにYORISOERU",
       "isrc": "JPN902301030",
       "releaseDate": "2023-03-29",
-      "spotifyUrl": "https://open.spotify.com/track/3806EMN0Lpigw6fzeowGAc",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3806EMN0Lpigw6fzeowGAc"
     },
     {
       "id": "f3756a89-d5cd-450c-a860-b10273238c79",
@@ -323,8 +288,7 @@
       "artist": "櫻井優衣",
       "isrc": "JPR842400206",
       "releaseDate": "2024-10-20",
-      "spotifyUrl": "https://open.spotify.com/track/7hFUWkQWgdXuo9aOlVtIwo",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7hFUWkQWgdXuo9aOlVtIwo"
     },
     {
       "id": "6ee4117c-6798-4985-8159-17abfd1e2527",
@@ -332,8 +296,7 @@
       "artist": "I MY ME MINE",
       "isrc": "TCJPW2305868",
       "releaseDate": "2023-06-26",
-      "spotifyUrl": "https://open.spotify.com/track/2Lm4TEUwMuONFh5gyQO0ck",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Lm4TEUwMuONFh5gyQO0ck"
     },
     {
       "id": "5fd183e6-bfe1-4a08-83ef-33fb82de8421",
@@ -341,8 +304,7 @@
       "artist": "石原夏織",
       "isrc": "JPPC01801868",
       "releaseDate": "2018-11-14",
-      "spotifyUrl": "https://open.spotify.com/track/0UcNnxQudjjY5RlU5zdx64",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0UcNnxQudjjY5RlU5zdx64"
     },
     {
       "id": "9fcbe9fa-915e-4e60-a071-7ee13a6f3efa",
@@ -350,8 +312,7 @@
       "artist": "前島亜美",
       "isrc": "JPKI02513526",
       "releaseDate": "2025-07-23",
-      "spotifyUrl": "https://open.spotify.com/track/6isrtDvHkuuH4dcrcNWRal",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6isrtDvHkuuH4dcrcNWRal"
     },
     {
       "id": "2cb788d4-1fe5-4c35-9460-9f277eaae427",
@@ -359,8 +320,7 @@
       "artist": "AKB48",
       "isrc": "JPKI01814122",
       "releaseDate": "2018-05-30",
-      "spotifyUrl": "https://open.spotify.com/track/7n8JlF68s1Z48Rtw1XU3Yv",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7n8JlF68s1Z48Rtw1XU3Yv"
     },
     {
       "id": "4afef8e9-44a8-46c2-8d55-81575c2f8ffd",
@@ -368,8 +328,7 @@
       "artist": "bob up.",
       "isrc": "JPN752110111",
       "releaseDate": "2021-06-23",
-      "spotifyUrl": "https://open.spotify.com/track/3dY4KSJFsPOoz4JCjpjCiA",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3dY4KSJFsPOoz4JCjpjCiA"
     },
     {
       "id": "46c60168-a17e-479a-856e-df7ccbd4bbc4",
@@ -377,8 +336,7 @@
       "artist": "大倶利伽羅",
       "isrc": "JPPC02100237",
       "releaseDate": "2021-07-21",
-      "spotifyUrl": "https://open.spotify.com/track/3qTbnKnidS6EnJhs2kTbKx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3qTbnKnidS6EnJhs2kTbKx"
     },
     {
       "id": "f8d0afb1-1a5b-41e8-abf3-727b3c4515ac",
@@ -386,8 +344,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02200200",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/6d8x7fhtYJujxRxnZYRTzy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6d8x7fhtYJujxRxnZYRTzy"
     },
     {
       "id": "c2f89807-6158-4489-ac4d-85c241335200",
@@ -395,8 +352,7 @@
       "artist": "Fleuranges",
       "isrc": "JPI102000662",
       "releaseDate": "2020-12-23",
-      "spotifyUrl": "https://open.spotify.com/track/5xMiPZBqiPOuwjms8NANWZ",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5xMiPZBqiPOuwjms8NANWZ"
     },
     {
       "id": "a9567f47-eb3a-4957-8a2d-88e0c6ad80cb",
@@ -404,8 +360,7 @@
       "artist": "電音部",
       "isrc": "JPR502152145",
       "releaseDate": "2021-09-30",
-      "spotifyUrl": "https://open.spotify.com/track/6IlPMYodFuEduG6COgJUgb",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6IlPMYodFuEduG6COgJUgb"
     },
     {
       "id": "749690be-361a-41bb-b7a1-222ffd1cf44e",
@@ -413,8 +368,7 @@
       "artist": "初星学園",
       "isrc": "JPX832004905",
       "releaseDate": "2024-11-11",
-      "spotifyUrl": "https://open.spotify.com/track/3Qw4pUuvgbX0TqwDsVlCG6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3Qw4pUuvgbX0TqwDsVlCG6"
     },
     {
       "id": "08ad2c24-7b61-4b86-994d-a731eb073ff6",
@@ -422,8 +376,7 @@
       "artist": "bob up.",
       "isrc": "JPN752110113",
       "releaseDate": "2021-06-23",
-      "spotifyUrl": "https://open.spotify.com/track/1Ut0ll9PusTR5vcrSauF6V",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Ut0ll9PusTR5vcrSauF6V"
     },
     {
       "id": "913ca176-42d1-48c6-b84f-c4dbfa49a35b",
@@ -431,8 +384,7 @@
       "artist": "Z-A",
       "isrc": "JPR502300849",
       "releaseDate": "2023-03-21",
-      "spotifyUrl": "https://open.spotify.com/track/2EFk5R42pRPIjkD7IaZqPp",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2EFk5R42pRPIjkD7IaZqPp"
     },
     {
       "id": "74a9b1bd-5521-4972-98bd-df57f2a7d1a9",
@@ -440,8 +392,7 @@
       "artist": "小倉唯",
       "isrc": "JPKI01910301",
       "releaseDate": "2019-02-20",
-      "spotifyUrl": "https://open.spotify.com/track/1nNYfhAUVGIQzBl7Dxhe7n",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1nNYfhAUVGIQzBl7Dxhe7n"
     },
     {
       "id": "8bb7789b-7777-4bc9-9d32-126c12bb6213",
@@ -449,8 +400,7 @@
       "artist": "KATACOTO＊BANK",
       "isrc": "TCJPO2155640",
       "releaseDate": "2021-04-23",
-      "spotifyUrl": "https://open.spotify.com/track/581mxaymIqKQ1vBt7O2ycT",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/581mxaymIqKQ1vBt7O2ycT"
     },
     {
       "id": "b6e05d48-fca8-439d-9aa2-5bf1a4898489",
@@ -458,8 +408,7 @@
       "artist": "いちぜん!",
       "isrc": "JPN902202160",
       "releaseDate": "2022-06-22",
-      "spotifyUrl": "https://open.spotify.com/track/2G44JZ1N5z2tIiBTBw0Kgn",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2G44JZ1N5z2tIiBTBw0Kgn"
     },
     {
       "id": "8fd449ee-2a08-41e8-98ba-db8ed9fe5bb9",
@@ -467,8 +416,7 @@
       "artist": "ぼくはまだしなない",
       "isrc": "TCJPS2249839",
       "releaseDate": "2022-07-14",
-      "spotifyUrl": "https://open.spotify.com/track/2mBZteIj3lQa8f1KWqY2JQ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2mBZteIj3lQa8f1KWqY2JQ"
     },
     {
       "id": "eb7dcaed-aaae-492c-8811-535ed1bb3c1c",
@@ -476,8 +424,7 @@
       "artist": "大橋彩香",
       "isrc": "JPI102001829",
       "releaseDate": "2020-12-16",
-      "spotifyUrl": "https://open.spotify.com/track/4Nz2O7jzLD3GXsISoWHDdk",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4Nz2O7jzLD3GXsISoWHDdk"
     },
     {
       "id": "cb5f707d-6ba4-4a6a-b620-cf326f4b68b6",
@@ -485,8 +432,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPV2309180",
       "releaseDate": "2023-03-14",
-      "spotifyUrl": "https://open.spotify.com/track/31LXsz5HBiA7CFs7QzlmNB",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/31LXsz5HBiA7CFs7QzlmNB"
     },
     {
       "id": "d7410186-b2b3-4ccf-ac53-ec9a69221988",
@@ -494,8 +440,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02200204",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/26iuuInIjVIQGwGhdyckxZ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/26iuuInIjVIQGwGhdyckxZ"
     },
     {
       "id": "87a4de7b-43b9-4a73-9872-e516a560ef2d",
@@ -503,8 +448,7 @@
       "artist": "ワッツ◎さーくる",
       "isrc": "JPB822202500",
       "releaseDate": "2022-06-22",
-      "spotifyUrl": "https://open.spotify.com/track/2Tq3IxGRUtXRShMtvRJZPe",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Tq3IxGRUtXRShMtvRJZPe"
     },
     {
       "id": "44ce9235-112a-4cdb-b95f-ea5e0a690365",
@@ -512,8 +456,7 @@
       "artist": "swing,sing",
       "isrc": "JPR502208432",
       "releaseDate": "2023-01-06",
-      "spotifyUrl": "https://open.spotify.com/track/5SW8nGRIwlZ0QDmFbpyMsx",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5SW8nGRIwlZ0QDmFbpyMsx"
     },
     {
       "id": "a4e52b2a-2986-4f4c-b595-66d2032416d6",
@@ -521,8 +464,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02302130",
       "releaseDate": "2023-06-30",
-      "spotifyUrl": "https://open.spotify.com/track/0ltNEnkNRgr599Z1lOYDK7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0ltNEnkNRgr599Z1lOYDK7"
     },
     {
       "id": "eb6840ba-0c0c-46ab-b712-06cc596d24b8",
@@ -530,8 +472,7 @@
       "artist": "ライブレボルト",
       "isrc": "",
       "releaseDate": "2023-04-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a5352ccd-3748-41e4-b141-46eb73e37b08",
@@ -539,8 +480,7 @@
       "artist": "littlemore.",
       "isrc": "TCJPN2010117",
       "releaseDate": "2020-11-20",
-      "spotifyUrl": "https://open.spotify.com/track/0HDz8MbRr3Oi8DdR6Vb8jr",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0HDz8MbRr3Oi8DdR6Vb8jr"
     },
     {
       "id": "56ed35ed-3f10-48f0-8e4b-ae769557057b",
@@ -548,8 +488,7 @@
       "artist": "虹色の飛行少女",
       "isrc": "TCJPZ2448370",
       "releaseDate": "2024-03-04",
-      "spotifyUrl": "https://open.spotify.com/track/3XqI403loHwOuqyX8M0e1n",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3XqI403loHwOuqyX8M0e1n"
     },
     {
       "id": "f1562abd-0938-4bab-8a1c-6fca16aac461",
@@ -557,8 +496,7 @@
       "artist": "あわこい",
       "isrc": "TCJPT2217042",
       "releaseDate": "2022-10-07",
-      "spotifyUrl": "https://open.spotify.com/track/5EKuXR2j21atKKQf06gnnp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5EKuXR2j21atKKQf06gnnp"
     },
     {
       "id": "6452066a-5b66-46e9-9143-ce4548d57745",
@@ -566,8 +504,7 @@
       "artist": "ニノミヤユイ",
       "isrc": "JPI102302574",
       "releaseDate": "2024-02-28",
-      "spotifyUrl": "https://open.spotify.com/track/3wSp9X8ZS8TCm3O1dtg8Dc",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3wSp9X8ZS8TCm3O1dtg8Dc"
     },
     {
       "id": "3c1efd22-214d-4ac1-be06-9a8750b11ec3",
@@ -575,8 +512,7 @@
       "artist": "FRUITS ZIPPER",
       "isrc": "JPR842000157",
       "releaseDate": "2022-09-02",
-      "spotifyUrl": "https://open.spotify.com/track/77jR9K9dACCYYppIVkstD4",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/77jR9K9dACCYYppIVkstD4"
     },
     {
       "id": "08070c57-bd7d-4e6a-ad39-9a103fae8e04",
@@ -584,8 +520,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02200195",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/4V3FlAOua0QP37mU309Rne",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4V3FlAOua0QP37mU309Rne"
     },
     {
       "id": "15583606-d531-46e5-84b3-71b01043c04d",
@@ -593,8 +528,7 @@
       "artist": "DA PUMP",
       "isrc": "JPB601801461",
       "releaseDate": "2018-06-06",
-      "spotifyUrl": "https://open.spotify.com/track/5kOC3f1kki8jsVinnimXOx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5kOC3f1kki8jsVinnimXOx"
     },
     {
       "id": "e4b3273a-0917-4b6f-b9f6-28301ba50405",
@@ -602,8 +536,7 @@
       "artist": "ハープスター",
       "isrc": "TCJPA2434683",
       "releaseDate": "2024-05-10",
-      "spotifyUrl": "https://open.spotify.com/track/4OQPpKwKSIvCTNW74hmI5v",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4OQPpKwKSIvCTNW74hmI5v"
     },
     {
       "id": "94d74345-9c8d-4541-8ab6-38af79e539a0",
@@ -611,8 +544,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPT2218074",
       "releaseDate": "2022-10-04",
-      "spotifyUrl": "https://open.spotify.com/track/02x8EwS3o7ZYxNct12pVRC",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/02x8EwS3o7ZYxNct12pVRC"
     },
     {
       "id": "8207c957-bcbf-4664-98d0-cb8171642f86",
@@ -620,8 +552,7 @@
       "artist": "エミリースチュアート",
       "isrc": "JPI102103988",
       "releaseDate": "2022-01-26",
-      "spotifyUrl": "https://open.spotify.com/track/3eQ9I02KrBpGiHDDXWeQtq",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3eQ9I02KrBpGiHDDXWeQtq"
     },
     {
       "id": "29ef683c-4c9c-45b1-a167-0d5b90cd2145",
@@ -629,8 +560,7 @@
       "artist": "ARIS",
       "isrc": "JPR502307439",
       "releaseDate": "2023-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/0Ba4L17V3awBGeJZXVRzoM",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/0Ba4L17V3awBGeJZXVRzoM"
     },
     {
       "id": "7e49a185-67ab-4375-8bd2-a53f9a15aee8",
@@ -638,8 +568,7 @@
       "artist": "電音部",
       "isrc": "JPR502203614",
       "releaseDate": "2022-05-08",
-      "spotifyUrl": "https://open.spotify.com/track/630JN7YnWen6V9HJeekZLY",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/630JN7YnWen6V9HJeekZLY"
     },
     {
       "id": "b40c7dd9-6f5d-44db-997b-9c8724dec35f",
@@ -647,8 +576,7 @@
       "artist": "ルージュブック",
       "isrc": "TCJPY2367751",
       "releaseDate": "2024-01-20",
-      "spotifyUrl": "https://open.spotify.com/track/2WBu1Z4DqRNklUJaYrHlgA",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2WBu1Z4DqRNklUJaYrHlgA"
     },
     {
       "id": "8bff6f75-e002-4e76-84da-bf282ff5475e",
@@ -656,8 +584,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02302127",
       "releaseDate": "2023-06-30",
-      "spotifyUrl": "https://open.spotify.com/track/0wCAsum4nAQ9fQoHyEp96Z",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0wCAsum4nAQ9fQoHyEp96Z"
     },
     {
       "id": "e4e6d39a-9bcc-41af-a12f-3b3cb2cfb82d",
@@ -665,8 +592,7 @@
       "artist": "AZALEA",
       "isrc": "JPI101801592",
       "releaseDate": "2018-06-22",
-      "spotifyUrl": "https://open.spotify.com/track/4RPdmTFVphcUx9Sy1JgIU8",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4RPdmTFVphcUx9Sy1JgIU8"
     },
     {
       "id": "84a3f7d9-cf2f-4c23-86fa-34dbbb99f297",
@@ -674,8 +600,7 @@
       "artist": "健屋花那",
       "isrc": "JPY252300092",
       "releaseDate": "2023-06-18",
-      "spotifyUrl": "https://open.spotify.com/track/1w0D1KCHo6WUl38fcKPjIN",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1w0D1KCHo6WUl38fcKPjIN"
     },
     {
       "id": "ffd5a4e2-5744-4b44-b29c-9ec46bbc4b55",
@@ -683,8 +608,7 @@
       "artist": "swing,sing",
       "isrc": "JPR502205088",
       "releaseDate": "2022-07-22",
-      "spotifyUrl": "https://open.spotify.com/track/5rXf3NS6V3KkeY9pph1f5i",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/5rXf3NS6V3KkeY9pph1f5i"
     },
     {
       "id": "35dd2131-c956-4b9d-95a1-73d33f788746",
@@ -692,8 +616,7 @@
       "artist": "いちぜん!",
       "isrc": "JPN902202200",
       "releaseDate": "2022-06-22",
-      "spotifyUrl": "https://open.spotify.com/track/55kOrA1SPkPsAlcrvX0uYu",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/55kOrA1SPkPsAlcrvX0uYu"
     },
     {
       "id": "71bc9e71-424e-4c22-925d-059882af0230",
@@ -701,8 +624,7 @@
       "artist": "夜光性アミューズ",
       "isrc": "JPW462373763",
       "releaseDate": "2023-10-27",
-      "spotifyUrl": "https://open.spotify.com/track/7sqPUB96eKW5o1rgjBfm90",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7sqPUB96eKW5o1rgjBfm90"
     },
     {
       "id": "6bd8598d-7837-4750-8b90-2c09c7df0386",
@@ -710,8 +632,7 @@
       "artist": "なんキニ！",
       "isrc": "JPVI02102827",
       "releaseDate": "2022-03-23",
-      "spotifyUrl": "https://open.spotify.com/track/2LtddCScZT58wM5heheQwi",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2LtddCScZT58wM5heheQwi"
     },
     {
       "id": "5714e55d-1967-4bcb-a7a8-9b0f1015a6b6",
@@ -719,8 +640,7 @@
       "artist": "ハープスター",
       "isrc": "TCJPR2244250",
       "releaseDate": "2022-03-21",
-      "spotifyUrl": "https://open.spotify.com/track/5YrYs3ukpvSy9O2bfOH8g0",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5YrYs3ukpvSy9O2bfOH8g0"
     },
     {
       "id": "81a6fe04-d758-468a-9bd0-324eb29d5084",
@@ -728,8 +648,7 @@
       "artist": "エンタープライズ",
       "isrc": "JPW672000013",
       "releaseDate": "2020-04-08",
-      "spotifyUrl": "https://open.spotify.com/track/3108SztZi7I1sopdBNGYUU",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3108SztZi7I1sopdBNGYUU"
     },
     {
       "id": "e337b5d2-e7c1-4120-ae74-ff2be152bae7",
@@ -737,8 +656,7 @@
       "artist": "小倉唯",
       "isrc": "JPCO02505280",
       "releaseDate": "2025-04-23",
-      "spotifyUrl": "https://open.spotify.com/track/2XqzS58crt169qq7oQKYbs",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2XqzS58crt169qq7oQKYbs"
     },
     {
       "id": "6107204e-47fd-460a-9e74-6584563361f0",
@@ -746,8 +664,7 @@
       "artist": "千寿いろは",
       "isrc": "JPI102203319",
       "releaseDate": "2024-04-24",
-      "spotifyUrl": "https://open.spotify.com/track/4ZlGZNvOAZMDlz4QTJ4RDP",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4ZlGZNvOAZMDlz4QTJ4RDP"
     },
     {
       "id": "54573ee8-d9eb-4200-86a3-7aaf0a4da90b",
@@ -755,8 +672,7 @@
       "artist": "ARIS",
       "isrc": "JPR502307266",
       "releaseDate": "2023-12-16",
-      "spotifyUrl": "https://open.spotify.com/track/77eOygY1WfAYfUEXXDwJHJ",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/77eOygY1WfAYfUEXXDwJHJ"
     },
     {
       "id": "a9fa385f-219f-4e80-a62f-465d885c8aca",
@@ -764,8 +680,7 @@
       "artist": "REIRIE",
       "isrc": "JPE872304890",
       "releaseDate": "2023-09-11",
-      "spotifyUrl": "https://open.spotify.com/track/26qi7IPkSQHD6fHirQg44Q",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/26qi7IPkSQHD6fHirQg44Q"
     },
     {
       "id": "767ea7a7-fc62-4aa5-a0bf-8bac0449027c",
@@ -773,8 +688,7 @@
       "artist": "電音部",
       "isrc": "JPR502149318",
       "releaseDate": "2020-12-23",
-      "spotifyUrl": "https://open.spotify.com/track/10QdzUKln0pz9Xx6el5JWa",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/10QdzUKln0pz9Xx6el5JWa"
     },
     {
       "id": "677e4ad9-89aa-423c-ba7f-14fe461fda48",
@@ -782,8 +696,7 @@
       "artist": "オフィウクス",
       "isrc": "JPI102301066",
       "releaseDate": "2023-07-26",
-      "spotifyUrl": "https://open.spotify.com/track/63uQ1poDo5KNF1DCFSvY3P",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/63uQ1poDo5KNF1DCFSvY3P"
     },
     {
       "id": "4d3c0194-34fc-4ff8-af15-c91d678b1215",
@@ -791,8 +704,7 @@
       "artist": "swing,sing",
       "isrc": "JPR502204237",
       "releaseDate": "2022-05-29",
-      "spotifyUrl": "https://open.spotify.com/track/009S4zBdhogL0hhBDRsPbW",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/009S4zBdhogL0hhBDRsPbW"
     },
     {
       "id": "1d7009a2-1dc7-4dee-a87b-22746965ccf7",
@@ -800,8 +712,7 @@
       "artist": "SCRAMBLE SMILE",
       "isrc": "JPX592100072",
       "releaseDate": "2024-12-25",
-      "spotifyUrl": "https://open.spotify.com/track/7dEvS07D6SYLpE09iNetfK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7dEvS07D6SYLpE09iNetfK"
     },
     {
       "id": "a97c054e-0f3d-4cc0-b4b9-d5391eba1f7a",
@@ -809,8 +720,7 @@
       "artist": "alma",
       "isrc": "JPB602147213",
       "releaseDate": "2021-12-25",
-      "spotifyUrl": "https://open.spotify.com/track/34y9W1tdQWt5iYrgbrhgYM",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/34y9W1tdQWt5iYrgbrhgYM"
     },
     {
       "id": "617c1e5d-5a2e-4ecf-af6b-9357fb96b4ab",
@@ -818,8 +728,7 @@
       "artist": "VEE",
       "isrc": "QMFMG2558617",
       "releaseDate": "2025-11-26",
-      "spotifyUrl": "https://open.spotify.com/track/4G6tFwVAZEskpFWUEWSXPH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4G6tFwVAZEskpFWUEWSXPH"
     },
     {
       "id": "42168347-2b99-48d7-b48b-35420a8d80e7",
@@ -827,8 +736,7 @@
       "artist": "内田雄馬",
       "isrc": "JPKI01911711",
       "releaseDate": "2019-05-08",
-      "spotifyUrl": "https://open.spotify.com/track/7HBErBXvFJYnf1atFVAHNs",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7HBErBXvFJYnf1atFVAHNs"
     },
     {
       "id": "d8db04bf-22d4-4634-a8f4-35b370e1d97e",
@@ -836,8 +744,7 @@
       "artist": "内田雄馬",
       "isrc": "JPKI01817298",
       "releaseDate": "2018-09-19",
-      "spotifyUrl": "https://open.spotify.com/track/7JL04bnCG93JKsa8VvmZpX",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7JL04bnCG93JKsa8VvmZpX"
     },
     {
       "id": "1386a422-8516-402f-bf7c-83cc4504b5d4",
@@ -845,8 +752,7 @@
       "artist": "内田雄馬",
       "isrc": "JPKI01911712",
       "releaseDate": "2019-05-08",
-      "spotifyUrl": "https://open.spotify.com/track/4P0PPV1sSVqEyi6xVGJHqX",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4P0PPV1sSVqEyi6xVGJHqX"
     },
     {
       "id": "00dfb612-625b-4241-a27a-20f02a0d9773",
@@ -854,8 +760,7 @@
       "artist": "STU48",
       "isrc": "JPKI01810048",
       "releaseDate": "2018-01-31",
-      "spotifyUrl": "https://open.spotify.com/track/7zRs2zwy156w7L4C8XdUrj",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7zRs2zwy156w7L4C8XdUrj"
     },
     {
       "id": "271e4091-ad7a-42eb-986f-758143ec25c7",
@@ -863,8 +768,7 @@
       "artist": "RAViDAVi",
       "isrc": "QT66K2552352",
       "releaseDate": "2025-10-20",
-      "spotifyUrl": "https://open.spotify.com/track/3XjIFrlrqFeEbB9GTUiFhP",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3XjIFrlrqFeEbB9GTUiFhP"
     },
     {
       "id": "a9418d2b-7325-4f10-b182-60439947eebf",
@@ -872,8 +776,7 @@
       "artist": "手羽先センセーション",
       "isrc": "QT66J2649662",
       "releaseDate": "2026-01-21",
-      "spotifyUrl": "https://open.spotify.com/track/1sMlt7x9zT1pqjSfzOYr80",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1sMlt7x9zT1pqjSfzOYr80"
     },
     {
       "id": "b2082733-c4dd-48b9-b5ee-2cabd363b9e9",
@@ -881,8 +784,7 @@
       "artist": "CUTIE STREET",
       "isrc": "JPR842400133",
       "releaseDate": "2024-09-09",
-      "spotifyUrl": "https://open.spotify.com/track/6njCYAgcQgHAmbN7VChcrI",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6njCYAgcQgHAmbN7VChcrI"
     },
     {
       "id": "aa18d469-830e-49ac-9707-cac354804d7a",
@@ -890,8 +792,7 @@
       "artist": "乃木坂46",
       "isrc": "JPU901701314",
       "releaseDate": "2017-05-24",
-      "spotifyUrl": "https://open.spotify.com/track/0cmyH8Z46P96325dQF0Pde",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0cmyH8Z46P96325dQF0Pde"
     },
     {
       "id": "d17319c9-2717-4e72-968b-6dc484b6c529",
@@ -899,8 +800,7 @@
       "artist": "バクステ外神田一丁目",
       "isrc": "JPK632104002",
       "releaseDate": "2021-09-14",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6aa98310-cfca-427d-aafd-880086564cf4",
@@ -908,8 +808,7 @@
       "artist": "ザ・コインロッカーズ",
       "isrc": "JPWP01970466",
       "releaseDate": "2019-06-19",
-      "spotifyUrl": "https://open.spotify.com/track/2zO1fieNXaEVci0li3LjoX",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2zO1fieNXaEVci0li3LjoX"
     },
     {
       "id": "ead38643-ae2e-4e19-a480-284abea21772",
@@ -917,8 +816,7 @@
       "artist": "Merry BAD TUNE.",
       "isrc": "TCJPA2449683",
       "releaseDate": "2024-05-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "3f40d24a-e0b1-4600-b714-44e6e449fb94",
@@ -926,8 +824,7 @@
       "artist": "内田雄馬",
       "isrc": "JPKI02110852",
       "releaseDate": "2021-04-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "098e300e-714f-4814-87d3-541b5f925deb",
@@ -935,8 +832,7 @@
       "artist": "さくらシンデレラ",
       "isrc": "JPZ922014497",
       "releaseDate": "2021-01-13",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d4778996-4b1a-4c06-a9ff-b39502157df0",
@@ -944,8 +840,7 @@
       "artist": "さくらシンデレラ",
       "isrc": "TCJPN2054131",
       "releaseDate": "2020-12-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6c4832a1-e737-408f-a75c-0684e6e9189a",
@@ -953,8 +848,7 @@
       "artist": "レトラ",
       "isrc": "JPR502513146",
       "releaseDate": "2025-11-12",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d704de5a-e04b-4bb6-bbd2-259d424ed81b",
@@ -962,8 +856,7 @@
       "artist": "Sweet Alley",
       "isrc": "",
       "releaseDate": "2026-06-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "709f819c-9137-489f-9ff0-cff2f7728c75",
@@ -971,8 +864,7 @@
       "artist": "レトラ",
       "isrc": "JPR502600664",
       "releaseDate": "2026-02-22",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

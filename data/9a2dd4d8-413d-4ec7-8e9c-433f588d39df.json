@@ -11,8 +11,7 @@
       "artist": "타루",
       "isrc": "KRA340920667",
       "releaseDate": "2008-06-24",
-      "spotifyUrl": "https://open.spotify.com/track/6dSZZeGZ73hzL6IDclThNr",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6dSZZeGZ73hzL6IDclThNr"
     },
     {
       "id": "0031cc0a-4a3f-45b1-853a-19b0c693a349",
@@ -20,8 +19,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPK2089980",
       "releaseDate": "2020-04-20",
-      "spotifyUrl": "https://open.spotify.com/track/0ClEodZTt9IVZZBNmdTYwj",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0ClEodZTt9IVZZBNmdTYwj"
     },
     {
       "id": "6cd510df-3cd7-4c50-9beb-e5a215f2bc85",
@@ -29,8 +27,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPY600300011",
       "releaseDate": "2004-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/1z1T8lU7KvGMtq00uROLqR",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1z1T8lU7KvGMtq00uROLqR"
     },
     {
       "id": "f64e3fc1-0576-43f1-b6dd-fab05186cebe",
@@ -38,8 +35,7 @@
       "artist": "第一宇宙速度",
       "isrc": "",
       "releaseDate": "2013-03-22",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0923f3c7-8f8e-4c27-8dad-e001d1cdaed0",
@@ -47,8 +43,7 @@
       "artist": "타루",
       "isrc": "",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7e55e796-b6b2-4f0c-8fdd-8aed6212f611",
@@ -56,8 +51,7 @@
       "artist": "みらサプ！",
       "isrc": "TCJPB2498308",
       "releaseDate": "2024-09-24",
-      "spotifyUrl": "https://open.spotify.com/track/5zj9hRu0kgEvbEIj2TyNMx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5zj9hRu0kgEvbEIj2TyNMx"
     },
     {
       "id": "3be51fbb-533e-413a-83c7-416b8d6595bb",
@@ -65,8 +59,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPM2077289",
       "releaseDate": "2020-11-02",
-      "spotifyUrl": "https://open.spotify.com/track/6h5pgwXDvvo3fOzi3Kwaj0",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6h5pgwXDvvo3fOzi3Kwaj0"
     },
     {
       "id": "90a9f98e-4d8a-46b9-9e46-f8a83400f127",
@@ -74,8 +67,7 @@
       "artist": "타루",
       "isrc": "KRA340920680",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/0YXoXD757xQbXXl7RWEQGZ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0YXoXD757xQbXXl7RWEQGZ"
     },
     {
       "id": "e7b91855-3169-4bd4-a27d-b7b238416eed",
@@ -83,8 +75,7 @@
       "artist": "有栖川小枝子",
       "isrc": "JPPC01701294",
       "releaseDate": "2017-07-19",
-      "spotifyUrl": "https://open.spotify.com/track/3A8ASAw4HsD7PdwaTlT8MA",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3A8ASAw4HsD7PdwaTlT8MA"
     },
     {
       "id": "8e9def6f-ef58-4f5d-aec3-497604363a47",
@@ -92,8 +83,7 @@
       "artist": "타루",
       "isrc": "KRA340920687",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/0m2aecovkyTQayUmdV8Hmv",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0m2aecovkyTQayUmdV8Hmv"
     },
     {
       "id": "86bb973b-eb69-4f57-9c32-ec6e66219e90",
@@ -101,8 +91,7 @@
       "artist": "多田葵",
       "isrc": "",
       "releaseDate": "2013-08-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "8973535d-2ab4-4a0e-85ac-7e467a98d994",
@@ -110,8 +99,7 @@
       "artist": "栢嶋乙女",
       "isrc": "JPPC01701292",
       "releaseDate": "2017-07-19",
-      "spotifyUrl": "https://open.spotify.com/track/7pWyXPs3ynzwuzvBIfmhVt",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7pWyXPs3ynzwuzvBIfmhVt"
     },
     {
       "id": "ca512deb-d2c6-43ed-a367-2508fff4c815",
@@ -119,8 +107,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPR502203760",
       "releaseDate": "2013-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/4KutTQUjyfieDnZdujkioZ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4KutTQUjyfieDnZdujkioZ"
     },
     {
       "id": "cb5b9979-43ac-4316-95b4-87ad46e57b86",
@@ -128,8 +115,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPY600300001",
       "releaseDate": "2004-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/1to5tFDVTgD4CAXdIEQTAo",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1to5tFDVTgD4CAXdIEQTAo"
     },
     {
       "id": "104df87b-e1e7-4679-b90b-bca5451e5378",
@@ -137,8 +123,7 @@
       "artist": "すーぱーそに子",
       "isrc": "JPR502151884",
       "releaseDate": "2011-12-29",
-      "spotifyUrl": "https://open.spotify.com/track/1EmYu9t3PMSmPvgpGp0bGr",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1EmYu9t3PMSmPvgpGp0bGr"
     },
     {
       "id": "9216f447-f269-4a71-b528-be23b208fa00",
@@ -146,8 +131,7 @@
       "artist": "フルーツバスケット",
       "isrc": "",
       "releaseDate": "2017-11-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0c183843-62cb-4969-8f9b-0a383ce44334",
@@ -155,8 +139,7 @@
       "artist": "Lyrical Lily",
       "isrc": "JPR562200158",
       "releaseDate": "2022-06-29",
-      "spotifyUrl": "https://open.spotify.com/track/7dMFhEq0MR9CCnrryXx7fz",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7dMFhEq0MR9CCnrryXx7fz"
     },
     {
       "id": "e5d2a681-fab4-439e-8cef-904b0286b3ab",
@@ -164,8 +147,7 @@
       "artist": "타루",
       "isrc": "KRA340920678",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/5nKLRxuXt4HezV4U6YfBXE",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5nKLRxuXt4HezV4U6YfBXE"
     },
     {
       "id": "03b9ceea-7d03-4581-a6db-3f26c7ff2f2f",
@@ -173,8 +155,7 @@
       "artist": "타루",
       "isrc": "KRA340920688",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/1Lj5cS4Osi15pR6nrhFGEZ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1Lj5cS4Osi15pR6nrhFGEZ"
     },
     {
       "id": "4d2bffd0-982c-43a1-b12a-861bdba04c06",
@@ -182,8 +163,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPK2089979",
       "releaseDate": "2020-04-20",
-      "spotifyUrl": "https://open.spotify.com/track/5NfkMjCwgUIdsY1sL5ndr8",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5NfkMjCwgUIdsY1sL5ndr8"
     },
     {
       "id": "2440ed94-6b42-460d-a99f-1bcab17e9078",
@@ -191,8 +171,7 @@
       "artist": "타루",
       "isrc": "KRA340920683",
       "releaseDate": "2009-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/1HsrDdyxxgw8wxH0s3Mqwo",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1HsrDdyxxgw8wxH0s3Mqwo"
     },
     {
       "id": "980b51ae-3459-4d5d-8053-9063bee22783",
@@ -200,8 +179,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPK2089987",
       "releaseDate": "2020-04-20",
-      "spotifyUrl": "https://open.spotify.com/track/3j9hpCyFaRXMHlrfb5Ozrp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3j9hpCyFaRXMHlrfb5Ozrp"
     },
     {
       "id": "0e0348f7-8dc4-4d59-968a-f064b96bf469",
@@ -209,8 +187,7 @@
       "artist": "威闘華鳴乎(ゲンツキ)",
       "isrc": "",
       "releaseDate": "2012-01-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "73d55505-2906-418c-affc-e50414ef337f",
@@ -218,8 +195,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "TCJPC1560367",
       "releaseDate": "2010-06-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "12c64735-ed80-497d-97aa-e943a172f684",
@@ -227,8 +203,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPY600300010",
       "releaseDate": "2004-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/0JVnlC7mMj2MCTxC8ekbfw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0JVnlC7mMj2MCTxC8ekbfw"
     },
     {
       "id": "94c07c8f-ee0c-431b-b25d-c417a95c8bb4",
@@ -236,8 +211,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPY600300007",
       "releaseDate": "2004-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/4g626SEApYuXKn1DCGiTqp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4g626SEApYuXKn1DCGiTqp"
     },
     {
       "id": "a2b0a378-00f2-42a2-8785-806534ef9968",
@@ -245,8 +219,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "JPY600300012",
       "releaseDate": "2004-03-07",
-      "spotifyUrl": "https://open.spotify.com/track/7CkA8FpGcsSWOXbUJqwhdg",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7CkA8FpGcsSWOXbUJqwhdg"
     },
     {
       "id": "5ce356be-3d27-4f5d-b003-74fb3fba41e5",
@@ -254,8 +227,7 @@
       "artist": "いとうかなこ",
       "isrc": "",
       "releaseDate": "2013-08-28",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "394e5597-7331-4269-b963-73cb18a5b41b",
@@ -263,8 +235,7 @@
       "artist": "第一宇宙速度",
       "isrc": "JPR502151863",
       "releaseDate": "2014-07-30",
-      "spotifyUrl": "https://open.spotify.com/track/05jv1Fx3CSmcAQa0RX0uGW",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/05jv1Fx3CSmcAQa0RX0uGW"
     },
     {
       "id": "6f38368a-46b0-4677-8699-82226ebd4024",
@@ -272,8 +243,7 @@
       "artist": "Yozoh",
       "isrc": "",
       "releaseDate": "2008-10-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "17d0a085-ad73-4f39-bf50-b0c4b4eab4a7",
@@ -281,8 +251,7 @@
       "artist": "岩瀬敬吾",
       "isrc": "JPR502203759",
       "releaseDate": "2013-08-28",
-      "spotifyUrl": "https://open.spotify.com/track/4WiuKtyWB0xAXPRctd2GSt",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4WiuKtyWB0xAXPRctd2GSt"
     },
     {
       "id": "db966518-746a-494d-a555-ce8b7c43075f",
@@ -290,8 +259,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPL2004705",
       "releaseDate": "2018-12-04",
-      "spotifyUrl": "https://open.spotify.com/track/5LABjkB9bbNKOXCzzuT2xU",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5LABjkB9bbNKOXCzzuT2xU"
     },
     {
       "id": "bcf06e0f-66ab-4398-a6b9-3f2f03bef801",
@@ -299,8 +267,7 @@
       "artist": "Swinging Popsicle",
       "isrc": "",
       "releaseDate": "2006-03-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "51316177-b0d6-452b-b65b-e6eb6c91997c",
@@ -308,8 +275,7 @@
       "artist": "reche",
       "isrc": "JPS801961316",
       "releaseDate": "2022-11-16",
-      "spotifyUrl": "https://open.spotify.com/track/1c75Ahm2Lbm78GW5bP0m4e",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1c75Ahm2Lbm78GW5bP0m4e"
     },
     {
       "id": "aa32faaf-262a-48f6-b5d3-a51bf63cbf3f",
@@ -317,8 +283,7 @@
       "artist": "Gran☆Ciel",
       "isrc": "TCJPO2166863",
       "releaseDate": "2021-05-25",
-      "spotifyUrl": "https://open.spotify.com/track/7hg2tiMkLgv9EL4wodv13w",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7hg2tiMkLgv9EL4wodv13w"
     },
     {
       "id": "ea0c4024-137d-4b16-94e0-42884ed5b9c2",
@@ -326,8 +291,7 @@
       "artist": "Jewel☆Ciel",
       "isrc": "TCJPL2004851",
       "releaseDate": "2019-05-14",
-      "spotifyUrl": "https://open.spotify.com/track/1P7MDKyA0bQh0UAK9eYfqH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1P7MDKyA0bQh0UAK9eYfqH"
     },
     {
       "id": "ca62034d-125e-41ba-a7c4-379794b9a51a",
@@ -335,8 +299,7 @@
       "artist": "Gran☆Ciel",
       "isrc": "TCJPT2257616",
       "releaseDate": "2022-11-01",
-      "spotifyUrl": "https://open.spotify.com/track/4b8FST4vWLkmWbdERMUq8H",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4b8FST4vWLkmWbdERMUq8H"
     },
     {
       "id": "6ccf6087-e509-4575-bd41-b3cf0057af3e",
@@ -344,8 +307,7 @@
       "artist": "Gran☆Ciel",
       "isrc": "TCJPT2257621",
       "releaseDate": "2022-11-01",
-      "spotifyUrl": "https://open.spotify.com/track/2EId3YGVDAbROdf7ewoq8l",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2EId3YGVDAbROdf7ewoq8l"
     }
   ]
 }

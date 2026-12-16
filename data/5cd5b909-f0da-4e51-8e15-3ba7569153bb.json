@@ -8,8 +8,7 @@
       "artist": "スリーズブーケ",
       "isrc": "JPI102500386",
       "releaseDate": "2025-03-26",
-      "spotifyUrl": "https://open.spotify.com/track/6rIVZEeWs4t7qbFq87ajQ5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6rIVZEeWs4t7qbFq87ajQ5"
     },
     {
       "id": "3fb8d444-90a5-4cd0-9494-fceb2d6b76ef",
@@ -17,8 +16,7 @@
       "artist": "谷本貴義",
       "isrc": "JPCO02405990",
       "releaseDate": "2024-05-29",
-      "spotifyUrl": "https://open.spotify.com/track/29wicQSl5YcVHLNBkA6mN2",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/29wicQSl5YcVHLNBkA6mN2"
     },
     {
       "id": "6de41e52-e046-4461-b8ea-35a425cb9fc7",
@@ -26,8 +24,7 @@
       "artist": "Ringwanderung",
       "isrc": "JPB622201354",
       "releaseDate": "2022-10-19",
-      "spotifyUrl": "https://open.spotify.com/track/4sZxpQd4erHGI8JaJgffzh",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4sZxpQd4erHGI8JaJgffzh"
     },
     {
       "id": "31374508-e997-4f16-a12e-4ff42d8e919e",
@@ -35,8 +32,7 @@
       "artist": "立花日菜",
       "isrc": "JPPC02411862",
       "releaseDate": "2024-11-06",
-      "spotifyUrl": "https://open.spotify.com/track/32mgPD9pebf6WmtHs3KLIJ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/32mgPD9pebf6WmtHs3KLIJ"
     },
     {
       "id": "79a4668a-ed13-445a-b181-692a907848f2",
@@ -44,8 +40,7 @@
       "artist": "Ringwanderung",
       "isrc": "JPB622201356",
       "releaseDate": "2022-10-19",
-      "spotifyUrl": "https://open.spotify.com/track/44uf8KAmmcW76sT59xhqiw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/44uf8KAmmcW76sT59xhqiw"
     },
     {
       "id": "ce95f9d8-eb51-4335-9fa5-570b2fbc78fe",
@@ -53,8 +48,7 @@
       "artist": "高城れに",
       "isrc": "JPKI02412441",
       "releaseDate": "2024-10-18",
-      "spotifyUrl": "https://open.spotify.com/track/4QlrIrDErzRlBtd6g2Tuk1",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4QlrIrDErzRlBtd6g2Tuk1"
     },
     {
       "id": "1ab2f8e6-7565-4e67-a728-a00948cb2709",
@@ -62,8 +56,7 @@
       "artist": "東京女子流",
       "isrc": "JPB602400682",
       "releaseDate": "2024-02-20",
-      "spotifyUrl": "https://open.spotify.com/track/7uQWWsJwIWYl70fKI5S9ZR",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7uQWWsJwIWYl70fKI5S9ZR"
     },
     {
       "id": "be8a7d0e-c8eb-4b78-9323-49bd9f69748c",
@@ -71,8 +64,7 @@
       "artist": "レオス・ヴィンセント",
       "isrc": "JPY252100176",
       "releaseDate": "2022-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/5nAofqWcytE35T9YPSRuVG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5nAofqWcytE35T9YPSRuVG"
     },
     {
       "id": "4c1b1347-218c-4bbb-9e9f-66b5a1887842",
@@ -80,8 +72,7 @@
       "artist": "フィロソフィーのダンス",
       "isrc": "JPU902302968",
       "releaseDate": "2023-07-26",
-      "spotifyUrl": "https://open.spotify.com/track/3uSj3LrEYrfGIcFvVhrs3f",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3uSj3LrEYrfGIcFvVhrs3f"
     },
     {
       "id": "a062e950-bc5b-49f4-852c-1f8b00d66c18",
@@ -89,8 +80,7 @@
       "artist": "文坂なの",
       "isrc": "JPS802353522",
       "releaseDate": "2024-01-31",
-      "spotifyUrl": "https://open.spotify.com/track/2W9gQRyeCHsCpbuFvd8kVy",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2W9gQRyeCHsCpbuFvd8kVy"
     },
     {
       "id": "9db8f826-37eb-473a-a8ba-04284ef99fb5",
@@ -98,8 +88,7 @@
       "artist": "みらくらぱーく!",
       "isrc": "",
       "releaseDate": "2026-04-08",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f0fb7120-7a3f-4245-be65-a84304406247",
@@ -107,8 +96,7 @@
       "artist": "吉川友",
       "isrc": "JPPO02200857",
       "releaseDate": "2022-03-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9635a170-948d-44ee-aa99-68ab1065b515",
@@ -116,8 +104,7 @@
       "artist": "Ringwanderung",
       "isrc": "",
       "releaseDate": "2026-06-10",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "051a07f0-80f4-4c9c-b87c-1c939e6d704c",
@@ -125,8 +112,7 @@
       "artist": "Ringwanderung",
       "isrc": "",
       "releaseDate": "2026-06-10",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

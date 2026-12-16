@@ -6,12 +6,23 @@
     "start": "tsx src/index.ts",
     "lint": "tsc --noEmit && biome check",
     "lint:fix": "tsc --noEmit && biome check --write",
-    "build": "npm run build --prefix preview"
+    "build": "pnpm --filter compolic-preview run build"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=26 <27",
+    "pnpm": ">=12.28.0 <13"
   },
   "devDependencies": {
     "@biomejs/biome": "2.1.2",
     "@types/express": "^5.0.3",
-    "@types/node": "^24.0.15",
+    "@types/node": "^26.6.12",
     "@types/spotify-web-api-node": "^5.0.11",
     "express": "^5.1.0",
     "tsx": "^4.22.4",

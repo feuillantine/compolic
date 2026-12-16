@@ -22,7 +22,7 @@ jobs:
         uses: ./.github/actions/setup
 
       - name: Update tracks
-        run: npm run start update-tracks
+        run: pnpm run start update-tracks
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}

@@ -57,7 +57,7 @@ jobs:
           fi
 
       - name: Get tracks
-        run: npm run start get-multiple-tracks -- --artists "$COMPOSERS"
+        run: pnpm run start get-multiple-tracks --artists "$COMPOSERS"
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}

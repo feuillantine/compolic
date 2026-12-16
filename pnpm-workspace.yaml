@@ -1,0 +1,13 @@
+packages:
+  - preview
+
+minimumReleaseAge: 4320
+minimumReleaseAgeStrict: true
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+saveExact: true
+strictDepBuilds: true
+verifyDepsBeforeRun: error
+engineStrict: true
+allowBuilds:
+  esbuild: true

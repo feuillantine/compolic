@@ -21,7 +21,7 @@
 ## PR作成フロー
 1. 作業用ブランチを作成 `feature/<要約>`/`fix/<要約>`/`chore/<要約>`など(英数字)
 2. 変更実装
-3. ローカルで`npm run lint`実行(失敗したら`npm run lint:fix`で修正した上で手動修正)
+3. ローカルで`pnpm run lint`実行(失敗したら`pnpm run lint:fix`で修正した上で手動修正)
 4. 日本語のコミットメッセージでコミット・プッシュ
 5. [PRテンプレート](./.github/pull_request_template.md)を使用してPRを作成（タイトルも日本語にする）
    - 作業内容に応じてPRテンプレートは調整して良い

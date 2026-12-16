@@ -19,7 +19,8 @@ src/utils/           機能別ユーティリティ
 ```
 
 ## 必要要件
-- Node.js 22.12+
+- Node.js26
+- pnpm12.28.0（`package.json`の`devEngines.packageManager`で固定。npmでのインストールやスクリプト実行はできません）
 - Spotify開発者アプリのクレデンシャル(Client ID/Secret)
 - 同期用Spotifyプレイリスト（2つ）
 
@@ -40,21 +41,21 @@ GitHub Actionsで自動更新を利用する場合、以下のSecretsを設定�
 2. **SPOTIFY_CLIENT_ID**: Spotify開発者アプリのClient ID
 3. **SPOTIFY_CLIENT_SECRET**: Spotify開発者アプリのClient Secret
 4. **SPOTIFY_REFRESH_TOKEN**: Spotifyリフレッシュトークン
-   - ローカルで`npm run start get-spotify-refresh-token`を実行して取得
+   - ローカルで`pnpm run start get-spotify-refresh-token`を実行して取得
 5. **SPOTIFY_MAIN_PLAYLIST_ID**: メインプレイリストID（作曲者以外がアーティストの楽曲用）
 6. **SPOTIFY_SUB_PLAYLIST_ID**: サブプレイリストID（作曲者本人がアーティストの楽曲用）
 
 ## セットアップ（ローカル）
 1. 依存インストール
    ```bash
-   npm ci
+   pnpm install --frozen-lockfile
    ```
 2. `.env`を作成
    ```env
    # Spotify開発者アプリを作成して取得
    SPOTIFY_CLIENT_ID=xxxxx
    SPOTIFY_CLIENT_SECRET=xxxxx
-   # `npm run start get-spotify-refresh-token`で取得
+   # `pnpm run start get-spotify-refresh-token`で取得
    SPOTIFY_REFRESH_TOKEN=xxxxx
    # Spotifyでプレイリストを2つ作成して取得
    # メインプレイリスト: 作曲者以外がアーティストの楽曲
@@ -65,7 +66,7 @@ GitHub Actionsで自動更新を利用する場合、以下のSecretsを設定�
 
 ## 利用方法 (主要コマンド)
 ```
-npm run start <command> -- [options]
+pnpm run start <command> [options]
 ```
 
 | コマンド | 説明 | 主なオプション |
@@ -79,22 +80,22 @@ npm run start <command> -- [options]
 
 ### 例: アーティスト名で収集
 ```bash
-npm run start get-tracks -- --artist "Example Artist"
+pnpm run start get-tracks --artist "Example Artist"
 ```
 
 ### 例: MusicBrainzアーティストIDで収集
 ```bash
-npm run start get-tracks -- --arid 12345678-abcd-ef01-2345-6789abcdef01
+pnpm run start get-tracks --arid 12345678-abcd-ef01-2345-6789abcdef01
 ```
 
 ### 例: 複数アーティスト
 ```bash
-npm run start get-multiple-tracks -- --artists "ArtistA,ArtistB"
+pnpm run start get-multiple-tracks --artists "ArtistA,ArtistB"
 ```
 
 ### 例: プレイリスト同期
 ```bash
-npm run start sync-tracks-to-playlist
+pnpm run start sync-tracks-to-playlist
 ```
 
 ## JSON フォーマット (例)

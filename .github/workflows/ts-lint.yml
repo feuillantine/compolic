@@ -5,12 +5,16 @@ on:
     branches:
       - main
     paths:
-      - '.github/workflows/ci.yml'
+      - '.github/workflows/ts-lint.yml'
+      - '.node-version'
+      - 'biome.json'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'preview/package.json'
       - 'preview/**/*.tsx'
       - 'src/**/*.tsx'
-      - 'package-lock.json'
       - 'tsconfig.json'
-      - 'biome.config.json'
     types:
       - opened
       - reopened
@@ -37,4 +41,4 @@ jobs:
         uses: ./.github/actions/setup
 
       - name: Check types and lint
-        run: npm run lint
+        run: pnpm run lint

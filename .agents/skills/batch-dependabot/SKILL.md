@@ -1,5 +1,5 @@
 ---
-name: dependabot-prs
+name: batch-dependabot
 description: オープンなDependabotのPRを確認し、依存関係の更新を一括で取り込むときに使う。Dependabot対応、依存関係更新PRの集約、Dependabot PRの棚卸しを頼まれたときに起動する。
 ---
 

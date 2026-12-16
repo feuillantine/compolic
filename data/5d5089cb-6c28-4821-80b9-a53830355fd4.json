@@ -8,8 +8,7 @@
       "artist": "ユキ",
       "isrc": "JPCO02127810",
       "releaseDate": "2021-11-24",
-      "spotifyUrl": "https://open.spotify.com/track/3KJVhAjOdR1WTm4IaTohNo",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/3KJVhAjOdR1WTm4IaTohNo"
     },
     {
       "id": "56a97cbc-b99a-4736-aa62-8192ce099da4",
@@ -17,8 +16,7 @@
       "artist": "花園羽々里",
       "isrc": "JPI102403447",
       "releaseDate": "2025-03-19",
-      "spotifyUrl": "https://open.spotify.com/track/1BZFeVcfubiAaYini6KxS9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1BZFeVcfubiAaYini6KxS9"
     }
   ]
 }

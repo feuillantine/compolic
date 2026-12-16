@@ -8,8 +8,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPT2218034",
       "releaseDate": "2022-10-04",
-      "spotifyUrl": "https://open.spotify.com/track/0bumemSpy9WRVBNYbXM7j3",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0bumemSpy9WRVBNYbXM7j3"
     },
     {
       "id": "e84e4a11-1561-4f43-b73c-0d2e351b1042",
@@ -17,8 +16,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPT2218079",
       "releaseDate": "2022-10-04",
-      "spotifyUrl": "https://open.spotify.com/track/4q658kknQeZfc6G1iXjSWm",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4q658kknQeZfc6G1iXjSWm"
     },
     {
       "id": "78a51929-db5a-435b-ab5a-2ad764da3fac",
@@ -26,8 +24,7 @@
       "artist": "かすみ草とステラ",
       "isrc": "TCJPV2309252",
       "releaseDate": "2023-03-15",
-      "spotifyUrl": "https://open.spotify.com/track/3101Q18LJGc43GZFqICrlb",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3101Q18LJGc43GZFqICrlb"
     },
     {
       "id": "ead38643-ae2e-4e19-a480-284abea21772",
@@ -35,8 +32,7 @@
       "artist": "Merry BAD TUNE.",
       "isrc": "TCJPA2449683",
       "releaseDate": "2024-05-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

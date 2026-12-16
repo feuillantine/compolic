@@ -8,8 +8,7 @@
       "artist": "Connie Francis",
       "isrc": "USF095925320",
       "releaseDate": "2017-11-24",
-      "spotifyUrl": "https://open.spotify.com/track/4tbBUvEBfOgi2ZTgsJbJTK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4tbBUvEBfOgi2ZTgsJbJTK"
     },
     {
       "id": "2767f5e3-6fd2-4104-8b7d-2c54ddde6ca8",
@@ -17,8 +16,7 @@
       "artist": "Connie Francis",
       "isrc": "USF095925320",
       "releaseDate": "2008",
-      "spotifyUrl": "https://open.spotify.com/track/3rEb6aML7h3jvqgHuHRyxB",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3rEb6aML7h3jvqgHuHRyxB"
     }
   ]
 }

@@ -8,8 +8,7 @@
       "artist": "℃‐ute",
       "isrc": "JPA601600073",
       "releaseDate": "2016-04-20",
-      "spotifyUrl": "https://open.spotify.com/track/3GdmWBLSVuR59TdmnsghAO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3GdmWBLSVuR59TdmnsghAO"
     },
     {
       "id": "ef7ef620-2766-40c6-90fd-a52fdc060d00",
@@ -17,8 +16,7 @@
       "artist": "勝田里奈",
       "isrc": "JPA601900343",
       "releaseDate": "2019-11-20",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

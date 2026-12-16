@@ -59,9 +59,6 @@ jobs:
       - name: Get tracks
         run: pnpm run start get-multiple-tracks --artists "$COMPOSERS"
         env:
-          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
-          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
           COMPOSERS: ${{ steps.extract-composer-list.outputs.composers }}
 
       - name: Detect changes

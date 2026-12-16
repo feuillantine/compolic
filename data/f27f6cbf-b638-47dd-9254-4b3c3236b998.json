@@ -8,8 +8,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622100242",
       "releaseDate": "2021-05-19",
-      "spotifyUrl": "https://open.spotify.com/track/21SYg2aIvue4Z7M3cu9HXk",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/21SYg2aIvue4Z7M3cu9HXk"
     },
     {
       "id": "5ed64442-2cdf-43ad-8694-e57d65860fc0",
@@ -17,8 +16,7 @@
       "artist": "るん",
       "isrc": "",
       "releaseDate": "2011-05-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "29d0fa2f-8c5e-4fb8-a7c1-f29f1041876c",
@@ -26,8 +24,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622000327",
       "releaseDate": "2020-07-22",
-      "spotifyUrl": "https://open.spotify.com/track/2zGiQ13TDf0OU3VbAlrrCO",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2zGiQ13TDf0OU3VbAlrrCO"
     },
     {
       "id": "471788a4-1709-4747-ab70-7c558083a7ae",
@@ -35,8 +32,7 @@
       "artist": "高坂桐乃",
       "isrc": "",
       "releaseDate": "2010-12-22",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "2e02addb-c27c-4b98-aa2b-c2eafe64f0cc",
@@ -44,8 +40,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622101354",
       "releaseDate": "2021-12-15",
-      "spotifyUrl": "https://open.spotify.com/track/7icBfaK9LRanfTi2LPBjNC",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7icBfaK9LRanfTi2LPBjNC"
     },
     {
       "id": "3520ec8a-d47a-4f5c-9588-229ee31de639",
@@ -53,8 +48,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622201279",
       "releaseDate": "2022-12-14",
-      "spotifyUrl": "https://open.spotify.com/track/2SnNc4Vs9pM63aUZylc481",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/2SnNc4Vs9pM63aUZylc481"
     },
     {
       "id": "0ceb0138-a8c9-4de4-9ceb-7e1ee03a78c5",
@@ -62,8 +56,7 @@
       "artist": "ごいちー",
       "isrc": "JPB622000332",
       "releaseDate": "2020-07-22",
-      "spotifyUrl": "https://open.spotify.com/track/7DNdveQXSIFs43ixe0Fxg6",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7DNdveQXSIFs43ixe0Fxg6"
     },
     {
       "id": "b0946c31-26d9-4f71-8b7c-b3afb9e45d15",
@@ -71,8 +64,7 @@
       "artist": "福原香織",
       "isrc": "",
       "releaseDate": "2012-03-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

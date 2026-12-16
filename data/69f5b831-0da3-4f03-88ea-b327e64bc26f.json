@@ -8,8 +8,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b62d7a9a-009e-4b55-9e01-ae30551b1b02",
@@ -17,8 +16,7 @@
       "artist": "ここなつ",
       "isrc": "JPM201800646",
       "releaseDate": "2019-03-13",
-      "spotifyUrl": "https://open.spotify.com/track/47a9pKaMuz1HcI6cISIjhf",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/47a9pKaMuz1HcI6cISIjhf"
     },
     {
       "id": "fa9f9dea-2877-4282-bc88-cf2515f16073",
@@ -26,8 +24,7 @@
       "artist": "鹿乃",
       "isrc": "",
       "releaseDate": "2011-11-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "42bcd92b-24a2-4500-8f82-c53dea24568b",
@@ -35,8 +32,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "584729a5-4a40-471a-aa1f-fba3d6acdd9c",
@@ -44,8 +40,7 @@
       "artist": "ココ",
       "isrc": "TCJPN2199739",
       "releaseDate": "2015-04-26",
-      "spotifyUrl": "https://open.spotify.com/track/3BwjJSGz6t6UFfIf8nZSbQ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3BwjJSGz6t6UFfIf8nZSbQ"
     },
     {
       "id": "38c69b3d-4fa0-46e1-8c57-02e5d41abf04",
@@ -53,8 +48,7 @@
       "artist": "ななひら",
       "isrc": "TCJPO2168606",
       "releaseDate": "2016",
-      "spotifyUrl": "https://open.spotify.com/track/5LHHPmYODgVRHcfI7wMv0f",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5LHHPmYODgVRHcfI7wMv0f"
     },
     {
       "id": "946771b7-0e77-4577-9f7a-e728a5393447",
@@ -62,8 +56,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "07e88711-f4e3-467c-97ee-1094f35768b1",
@@ -71,8 +64,7 @@
       "artist": "ほたる",
       "isrc": "",
       "releaseDate": "2017-04-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9c11eaa5-b43a-4788-92ef-6c38114290d9",
@@ -80,8 +72,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d1c17ca8-53d9-4d5b-b557-cebf32a183a2",
@@ -89,8 +80,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "43d54c61-2bc0-4225-b4c0-a546dc8f8249",
@@ -98,8 +88,7 @@
       "artist": "もちこまめ",
       "isrc": "",
       "releaseDate": "2016-10-30",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e3e22340-1573-4a24-af97-b19e91187ae5",
@@ -107,8 +96,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "cedc068f-ce7f-43d7-be03-3a9d0d062254",
@@ -116,8 +104,7 @@
       "artist": "ななひら",
       "isrc": "JPC231501221",
       "releaseDate": "2015-10-07",
-      "spotifyUrl": "https://open.spotify.com/track/1iVVBiKJycPPPUQiAwQPPG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1iVVBiKJycPPPUQiAwQPPG"
     },
     {
       "id": "e2a847df-f2a6-4e30-b95a-d70006657ce2",
@@ -125,8 +112,7 @@
       "artist": "桃箱",
       "isrc": "",
       "releaseDate": "2017-12-29",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7823f795-e432-4ed1-834e-c7c5848e66ad",
@@ -134,8 +120,7 @@
       "artist": "ななひら",
       "isrc": "TCJPX2399898",
       "releaseDate": "2023-10-29",
-      "spotifyUrl": "https://open.spotify.com/track/14wWhk8quc8OL1prHDhsCY",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/14wWhk8quc8OL1prHDhsCY"
     },
     {
       "id": "d6db8173-3b8f-4034-a18d-511436e391b8",
@@ -143,8 +128,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "38c8ee22-e636-4689-8b6e-7ae2c6823b92",
@@ -152,8 +136,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "8646fef1-c305-42a8-a9ab-25e71b4ed2be",
@@ -161,8 +144,7 @@
       "artist": "ななひら",
       "isrc": "JPJ931500283",
       "releaseDate": "2015-08-16",
-      "spotifyUrl": "https://open.spotify.com/track/0GyFbz0UtGaTDU00zw9Hbq",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0GyFbz0UtGaTDU00zw9Hbq"
     },
     {
       "id": "db999801-1c6e-4dea-9cd9-d0b5564f7086",
@@ -170,8 +152,7 @@
       "artist": "まめこ",
       "isrc": "TCJPR2296889",
       "releaseDate": "2022-04-24",
-      "spotifyUrl": "https://open.spotify.com/track/0s6UCxIGZa5PKQc9aen2MO",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0s6UCxIGZa5PKQc9aen2MO"
     },
     {
       "id": "c89413e8-eeca-442a-8e7a-b482b90b9681",
@@ -179,8 +160,7 @@
       "artist": "ここなつ",
       "isrc": "JPM201800645",
       "releaseDate": "2019-03-13",
-      "spotifyUrl": "https://open.spotify.com/track/4F6ZSm15WfYg2FqduMsrph",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4F6ZSm15WfYg2FqduMsrph"
     },
     {
       "id": "bb321163-b0bb-401e-9301-1487ebe8849f",
@@ -188,8 +168,7 @@
       "artist": "ななひら",
       "isrc": "",
       "releaseDate": "2013-10-27",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "8ccddba3-ae07-4ae2-831c-306724c39faa",
@@ -197,8 +176,7 @@
       "artist": "Confetto",
       "isrc": "",
       "releaseDate": "2017-08-11",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "3b8b2f00-545f-4a55-9369-3ca187fe8e0d",
@@ -206,8 +184,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2014-09-17",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "48fbde0a-9d37-4cc1-a9a8-c840d3a3254d",
@@ -215,8 +192,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "674ccc38-2983-4d34-a6d2-3bdd84499922",
@@ -224,8 +200,7 @@
       "artist": "桃箱",
       "isrc": "",
       "releaseDate": "2013-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0bfab936-0d9b-40a2-b075-7ff266ad195c",
@@ -233,8 +208,7 @@
       "artist": "ここなつ",
       "isrc": "JPM201600377",
       "releaseDate": "2016-03-16",
-      "spotifyUrl": "https://open.spotify.com/track/6UreKqMT0QxUk4oGiJHEyy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6UreKqMT0QxUk4oGiJHEyy"
     },
     {
       "id": "cc96a550-1c97-4660-8a6e-90c2d024cbda",
@@ -242,8 +216,7 @@
       "artist": "ななひら",
       "isrc": "TCJPK2070593",
       "releaseDate": "2020-03-01",
-      "spotifyUrl": "https://open.spotify.com/track/2uhHUljaPDSXjl27jYCekU",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2uhHUljaPDSXjl27jYCekU"
     },
     {
       "id": "cb233692-121e-43ed-b98f-4d051ac868e8",
@@ -251,8 +224,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "cf535ae3-22e4-437b-9c23-78d47680a35e",
@@ -260,8 +232,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "55dc796e-3954-4008-ba3f-b6c4cf191c63",
@@ -269,8 +240,7 @@
       "artist": "U-ske",
       "isrc": "TCJPS2238216",
       "releaseDate": "2022-07-03",
-      "spotifyUrl": "https://open.spotify.com/track/7blNHHJXngC6t2QEiwaeB2",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7blNHHJXngC6t2QEiwaeB2"
     },
     {
       "id": "4693ca0d-84e6-4c79-a2eb-fc1c6fb1105c",
@@ -278,8 +248,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2012-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "fd9cc2d2-7853-44ec-9b66-6224b2dddbbd",
@@ -287,8 +256,7 @@
       "artist": "pomme'tto",
       "isrc": "JPJ931700147",
       "releaseDate": "2017-08-11",
-      "spotifyUrl": "https://open.spotify.com/track/3QWDIaqJrIkupxhqNtsfdH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3QWDIaqJrIkupxhqNtsfdH"
     },
     {
       "id": "dd54958d-c290-426d-98a9-db4d200181b1",
@@ -296,8 +264,7 @@
       "artist": "ななひら",
       "isrc": "TCJPR2266489",
       "releaseDate": "2022-04-24",
-      "spotifyUrl": "https://open.spotify.com/track/6qhLnbOidgc4Eaevh7phyc",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6qhLnbOidgc4Eaevh7phyc"
     },
     {
       "id": "7810181d-43ca-45c3-bd91-eeee901ef571",
@@ -305,8 +272,7 @@
       "artist": "U-ske",
       "isrc": "",
       "releaseDate": "2015-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

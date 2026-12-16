@@ -8,8 +8,7 @@
       "artist": "YUKIKA",
       "isrc": "KRF922000011",
       "releaseDate": "2020-07-21",
-      "spotifyUrl": "https://open.spotify.com/track/4gqiMAAJGEbeyreuCDjRcK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4gqiMAAJGEbeyreuCDjRcK"
     },
     {
       "id": "075ea527-e79f-4677-8f2e-2750bfb78aca",
@@ -17,8 +16,7 @@
       "artist": "DREAMCATCHER",
       "isrc": "KRA382002553",
       "releaseDate": "2020-07-15",
-      "spotifyUrl": "https://open.spotify.com/track/7sOXsL2oJpa8dGXUKoTM0G",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7sOXsL2oJpa8dGXUKoTM0G"
     },
     {
       "id": "22efb7f7-e090-4d7f-8ae8-31772641bb8e",
@@ -26,8 +24,7 @@
       "artist": "LOVE LAIKA",
       "isrc": "JPCO01507590",
       "releaseDate": "2015-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "5754ac3e-a977-4195-afe0-04340cfb0e80",
@@ -35,8 +32,7 @@
       "artist": "茶太",
       "isrc": "TCJPH2549848",
       "releaseDate": "2007-01-01",
-      "spotifyUrl": "https://open.spotify.com/track/3ETUfeWgfjmmuPGo5GHViP",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3ETUfeWgfjmmuPGo5GHViP"
     },
     {
       "id": "507b2349-97e5-4b7b-83b4-ce2893d04a9c",
@@ -44,8 +40,7 @@
       "artist": "YUKIKA",
       "isrc": "KRF922000009",
       "releaseDate": "2020-07-21",
-      "spotifyUrl": "https://open.spotify.com/track/57xov7XqPJbLUjWCfDsJ7x",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/57xov7XqPJbLUjWCfDsJ7x"
     },
     {
       "id": "874a5c12-a7b1-4b25-99c2-7b46fa27fc58",
@@ -53,8 +48,7 @@
       "artist": "ESTi",
       "isrc": "JPX301713480",
       "releaseDate": "2016-08-12",
-      "spotifyUrl": "https://open.spotify.com/track/0XTZOAEENEf4iCiySBY4aS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0XTZOAEENEf4iCiySBY4aS"
     },
     {
       "id": "c2ee5299-ea2e-4237-a877-f8296d178972",
@@ -62,8 +56,7 @@
       "artist": "天海春香",
       "isrc": "",
       "releaseDate": "2013-02-09",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b94c95e4-ed22-4685-9a9a-0c94276e6cc9",
@@ -71,8 +64,7 @@
       "artist": "YUKIKA",
       "isrc": "KRF922000004",
       "releaseDate": "2020-07-21",
-      "spotifyUrl": "https://open.spotify.com/track/6at6MpTibyLqAYnBee95Ev",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6at6MpTibyLqAYnBee95Ev"
     },
     {
       "id": "992ec30f-1819-4e9d-93b6-692e880b7ae9",
@@ -80,8 +72,7 @@
       "artist": "三船美優",
       "isrc": "JPCO02326390",
       "releaseDate": "2023-09-20",
-      "spotifyUrl": "https://open.spotify.com/track/4ptIVs00pUdtWlX4lh2b0o",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4ptIVs00pUdtWlX4lh2b0o"
     },
     {
       "id": "38e57fa1-8b36-4191-bd31-16733a8a3b38",
@@ -89,8 +80,7 @@
       "artist": "NieN",
       "isrc": "",
       "releaseDate": "2006-01-20",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "514936ea-24c2-4e40-aa60-4869a51554d9",
@@ -98,8 +88,7 @@
       "artist": "THE IDOLM@STER CINDERELLA GIRLS for BEST5!",
       "isrc": "JPCO02026530",
       "releaseDate": "2020-12-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "260a1479-c19a-472d-a443-fd0b8b249618",
@@ -107,8 +96,7 @@
       "artist": "神谷奈緒",
       "isrc": "JPCO01407480",
       "releaseDate": "2014-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/704SO2asM3hYJ8FjT839g1",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/704SO2asM3hYJ8FjT839g1"
     },
     {
       "id": "482820dc-de9a-4fa6-abb9-424f6d3b5462",
@@ -116,8 +104,7 @@
       "artist": "THE IDOLM@STER CINDERELLA GIRLS!!",
       "isrc": "JPCO01731830",
       "releaseDate": "2017-12-13",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "3652f3fc-5823-4f5c-ad57-baaa6d2eb03f",
@@ -125,8 +112,7 @@
       "artist": "茶太",
       "isrc": "TCJPH2549855",
       "releaseDate": "2007-01-01",
-      "spotifyUrl": "https://open.spotify.com/track/2IiTunrYK0rYdWUB0XibWl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2IiTunrYK0rYdWUB0XibWl"
     },
     {
       "id": "aa1b95c1-dfa6-4676-99f3-ec9597acc304",
@@ -134,8 +120,7 @@
       "artist": "茶太",
       "isrc": "uscgh2012853",
       "releaseDate": "2009-12-30",
-      "spotifyUrl": "https://open.spotify.com/track/5TL3wrmTSrGhWGcP2SFmVy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5TL3wrmTSrGhWGcP2SFmVy"
     },
     {
       "id": "0a54cafc-fc89-4431-aebf-aa8f5b6a1386",
@@ -143,8 +128,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e95a4802-9ba9-4897-9ae4-a8c5ef6ed2c4",
@@ -152,8 +136,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "32979c6b-4bef-4fca-96b1-4d7afb3c30f1",
@@ -161,8 +144,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7d729006-370f-4154-b6f7-7ba2ecdb35ae",
@@ -170,8 +152,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "877f3e88-2c64-43f1-bf39-35a1158e747e",
@@ -179,8 +160,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ebb03a61-6aae-4362-8872-01b7fa31a8ba",
@@ -188,8 +168,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "2921a64f-f2e3-4952-9ca3-bcc9af9a8b24",
@@ -197,8 +176,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7f36e697-06e6-4789-93f3-f12d66319535",
@@ -206,8 +184,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d05949a0-2e9b-4075-a7e3-80c6a2988076",
@@ -215,8 +192,7 @@
       "artist": "soundTeMP",
       "isrc": "",
       "releaseDate": "2017-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

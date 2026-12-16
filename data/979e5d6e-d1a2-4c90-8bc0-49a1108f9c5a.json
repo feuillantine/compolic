@@ -8,8 +8,7 @@
       "artist": "フレンズ",
       "isrc": "JPU902003337",
       "releaseDate": "2021-01-10",
-      "spotifyUrl": "https://open.spotify.com/track/4aIKUD4BQloOqK4ChkaE5A",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4aIKUD4BQloOqK4ChkaE5A"
     },
     {
       "id": "9ee6d0a5-fbba-4283-8bab-bc923c26aa26",
@@ -17,8 +16,7 @@
       "artist": "Sexy Zone",
       "isrc": "JPPC01702052",
       "releaseDate": "2017-10-04",
-      "spotifyUrl": "https://open.spotify.com/track/3Tez2fjO4jnPpsLqrl1Zj6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3Tez2fjO4jnPpsLqrl1Zj6"
     },
     {
       "id": "f1992462-817f-4da0-8557-52444853a7dc",
@@ -26,8 +24,7 @@
       "artist": "土岐隼一",
       "isrc": "JPPC02312790",
       "releaseDate": "2024-01-24",
-      "spotifyUrl": "https://open.spotify.com/track/6OCo3sfiKD9ObhBjyZqe9G",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/6OCo3sfiKD9ObhBjyZqe9G"
     },
     {
       "id": "54863169-1345-445b-95c3-040b4bdae0ed",
@@ -35,8 +32,7 @@
       "artist": "AMPTAKxCOLORS",
       "isrc": "JPPO02403562",
       "releaseDate": "2024-08-05",
-      "spotifyUrl": "https://open.spotify.com/track/3KgfhOARlzdxby3JWJzqmi",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3KgfhOARlzdxby3JWJzqmi"
     },
     {
       "id": "8841a8d0-6995-4d4c-9aff-df9e53949c82",
@@ -44,8 +40,7 @@
       "artist": "AMPTAKxCOLORS",
       "isrc": "JP92E2500171",
       "releaseDate": "2025-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/6mc1K5iDRvpckj9qUf8zcw",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6mc1K5iDRvpckj9qUf8zcw"
     },
     {
       "id": "802fe26a-0ff2-4bba-80c4-9ba63305b404",
@@ -53,8 +48,7 @@
       "artist": "AMPTAKxCOLORS",
       "isrc": "JPPO02400586",
       "releaseDate": "2024-03-19",
-      "spotifyUrl": "https://open.spotify.com/track/1UW9jStKoDpcKqD7BBXKBc",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1UW9jStKoDpcKqD7BBXKBc"
     },
     {
       "id": "2438212e-3e6d-4e68-9ce3-9a2a846d506a",
@@ -62,8 +56,7 @@
       "artist": "紫之 創",
       "isrc": "JPD642300292",
       "releaseDate": "2023-08-23",
-      "spotifyUrl": "https://open.spotify.com/track/3z6NGw5ClVhHsaqZmIRhMW",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3z6NGw5ClVhHsaqZmIRhMW"
     },
     {
       "id": "ba215985-d197-4e52-a3d1-f5b412a309c1",
@@ -71,8 +64,7 @@
       "artist": "超ときめき♡宣伝部",
       "isrc": "JPB602600367",
       "releaseDate": "2026-01-28",
-      "spotifyUrl": "https://open.spotify.com/track/6cxsOhLVL52lJtHVTmtVWy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6cxsOhLVL52lJtHVTmtVWy"
     },
     {
       "id": "1cccb021-46a7-4d51-990c-6ddc27b712df",
@@ -80,8 +72,7 @@
       "artist": "ONE LOVE ONE HEART",
       "isrc": "JPB602600273",
       "releaseDate": "2026-01-28",
-      "spotifyUrl": "https://open.spotify.com/track/2ToEVRZbwxvBVK6WbREwtx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2ToEVRZbwxvBVK6WbREwtx"
     },
     {
       "id": "707eb8f0-93dc-4146-a535-d94e5a6cfff4",
@@ -89,8 +80,7 @@
       "artist": "水瀬 凪",
       "isrc": "QT66P2694800",
       "releaseDate": "2026-06-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

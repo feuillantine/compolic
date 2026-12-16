@@ -12,8 +12,7 @@
       "artist": "早見優",
       "isrc": "JPPO01204109",
       "releaseDate": "1986-11-29",
-      "spotifyUrl": "https://open.spotify.com/track/1taRIG9Sf6eD8DRwBXOyFB",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1taRIG9Sf6eD8DRwBXOyFB"
     },
     {
       "id": "71bbb09d-3c8d-4935-a5d9-af76298ea921",
@@ -21,8 +20,7 @@
       "artist": "中山忍",
       "isrc": "",
       "releaseDate": "1990-12-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "13fd5481-10d3-4447-9a98-f4756f7aba44",
@@ -30,8 +28,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00214830",
       "releaseDate": "2002-07-03",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ede190eb-d1ca-444c-afa9-d4353a5596d8",
@@ -39,8 +36,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909270",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "4a0c4abf-e0ec-4b1f-a1b3-17e8901977eb",
@@ -48,8 +44,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909420",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "76907cb4-05e1-421b-a039-904dc35ba820",
@@ -57,8 +52,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223610",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0af9e64f-247c-466f-a243-116fbc7f3f59",
@@ -66,8 +60,7 @@
       "artist": "折笠愛",
       "isrc": "JPCO09711530",
       "releaseDate": "1997-01-19",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "27d72413-b097-4f57-87ab-538d754fbb95",
@@ -75,8 +68,7 @@
       "artist": "小野真弓",
       "isrc": "JPCR00501010",
       "releaseDate": "2005-03-16",
-      "spotifyUrl": "https://open.spotify.com/track/0A0HSrfb7E4510iRKrmpq5",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0A0HSrfb7E4510iRKrmpq5"
     },
     {
       "id": "d94d1033-1640-4a32-abe6-c4a9435413b3",
@@ -84,8 +76,7 @@
       "artist": "日比谷千歳",
       "isrc": "JPVI00223640",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "54128feb-1dc9-448d-b17e-4ccaacefbc07",
@@ -93,8 +84,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223630",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9a0d5c6b-0362-48e1-afc9-fd56bdc77225",
@@ -102,8 +92,7 @@
       "artist": "中山忍",
       "isrc": "",
       "releaseDate": "1990-08-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "898c84b1-f449-49a0-9597-09896e0d48ae",
@@ -111,8 +100,7 @@
       "artist": "秋山奈々",
       "isrc": "JPVI00650330",
       "releaseDate": "2010-12-01",
-      "spotifyUrl": "https://open.spotify.com/track/4nyHvcidh72I5gCGbOPHhG",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4nyHvcidh72I5gCGbOPHhG"
     },
     {
       "id": "a282d4cd-3092-4f57-8801-305e42a7cef7",
@@ -120,8 +108,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909400",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f0cdc60a-8d49-4bf4-8339-1476ae4a82b5",
@@ -129,8 +116,7 @@
       "artist": "田中理恵",
       "isrc": "JPVI00223550",
       "releaseDate": "2002-08-21",
-      "spotifyUrl": "https://open.spotify.com/track/5D9HAaYHOanX7SwzMVPvAs",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5D9HAaYHOanX7SwzMVPvAs"
     },
     {
       "id": "7e2ee3e9-0c70-41ad-b997-04269c69df0f",
@@ -138,8 +124,7 @@
       "artist": "Wink Music Service",
       "isrc": "TCJPC2471913",
       "releaseDate": "2024-11-20",
-      "spotifyUrl": "https://open.spotify.com/track/3tdTB5ZHOzyJaW32sWr1Vf",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3tdTB5ZHOzyJaW32sWr1Vf"
     },
     {
       "id": "cf213208-1956-4b40-a499-b2dfb0e205ec",
@@ -147,8 +132,7 @@
       "artist": "Wink Music Service",
       "isrc": "TCJPC2471431",
       "releaseDate": "2024-11-20",
-      "spotifyUrl": "https://open.spotify.com/track/4po20TcxjJSlPtk4szNbyT",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4po20TcxjJSlPtk4szNbyT"
     },
     {
       "id": "666e62d0-db7a-42ec-b5fd-778798dc7398",
@@ -156,8 +140,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223590",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "76b2222a-f88f-49a0-878b-1d6b746ad777",
@@ -165,8 +148,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223670",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "03408a15-1e0b-4a3d-b044-211d337db0aa",
@@ -174,8 +156,7 @@
       "artist": "Wink Music Service",
       "isrc": "TCJPC2471506",
       "releaseDate": "2024-11-20",
-      "spotifyUrl": "https://open.spotify.com/track/44mxcSCbiynU2JQiJ95ExS",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/44mxcSCbiynU2JQiJ95ExS"
     },
     {
       "id": "433b5375-6f2f-4c6f-97fc-95141187fbd6",
@@ -183,8 +164,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909350",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "0d6cf2e8-8888-464c-9ee1-2102df659d2f",
@@ -192,8 +172,7 @@
       "artist": "田中理恵",
       "isrc": "JPVI00223560",
       "releaseDate": "2002-08-21",
-      "spotifyUrl": "https://open.spotify.com/track/5d2EiFXFEZgzQBSukRpEw9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5d2EiFXFEZgzQBSukRpEw9"
     },
     {
       "id": "a1887de7-28ec-46f0-8c94-88f6603abf52",
@@ -201,8 +180,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223650",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f4617466-27e3-472f-8452-9108389afbd4",
@@ -210,8 +188,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909380",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "2a698bfb-2a96-43be-a1b4-3029526032b2",
@@ -219,8 +196,7 @@
       "artist": "井上睦都実",
       "isrc": "JPSR09401125",
       "releaseDate": "1994-07-21",
-      "spotifyUrl": "https://open.spotify.com/track/7yvQBEcMBCJdKWqhL1PqHC",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7yvQBEcMBCJdKWqhL1PqHC"
     },
     {
       "id": "9142b272-635a-48a5-bc3d-ac92d43b0281",
@@ -228,8 +204,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08909360",
       "releaseDate": "1989-07-21",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ccc12d6b-aa4b-4df4-9374-40f8041866b7",
@@ -237,8 +212,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00235440",
       "releaseDate": "2002-10-23",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "38d8de73-3791-4726-8b8c-22e8c8f968d2",
@@ -246,8 +220,7 @@
       "artist": "Pizzicato Five",
       "isrc": "",
       "releaseDate": "1995-10-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "31524cef-b53d-4f21-a734-54b9910dc1b9",
@@ -255,8 +228,7 @@
       "artist": "宍戸留美",
       "isrc": "JPVI00648880",
       "releaseDate": "2006-11-22",
-      "spotifyUrl": "https://open.spotify.com/track/5yGBzAGHTFhmEeRbcmFOhs",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5yGBzAGHTFhmEeRbcmFOhs"
     },
     {
       "id": "4ec04dce-6fb3-46aa-9fa1-93dd35acc2c7",
@@ -264,8 +236,7 @@
       "artist": "Wink Music Service",
       "isrc": "JPCO02304820",
       "releaseDate": "2023-04-07",
-      "spotifyUrl": "https://open.spotify.com/track/7pJz7GAlreMxjPmxh9Qmdx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7pJz7GAlreMxjPmxh9Qmdx"
     },
     {
       "id": "7e4931d6-305a-4b15-8f5f-0fc4786ad8e3",
@@ -273,8 +244,7 @@
       "artist": "水谷麻里",
       "isrc": "JPVI08616460",
       "releaseDate": "1987-02-05",
-      "spotifyUrl": "https://open.spotify.com/track/15DQpI28ml13Yi7FBYNgF7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/15DQpI28ml13Yi7FBYNgF7"
     },
     {
       "id": "5ee62034-b681-4a1e-af49-73588deb7512",
@@ -282,8 +252,7 @@
       "artist": "Pizzicato Five",
       "isrc": "JPSR08702420",
       "releaseDate": "1987-04-01",
-      "spotifyUrl": "https://open.spotify.com/track/3sD3bOw3bxXEbiHfbZUkpR",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3sD3bOw3bxXEbiHfbZUkpR"
     },
     {
       "id": "ec9cd0e0-c139-4a8e-a0fa-4aa16e1d4260",
@@ -291,8 +260,7 @@
       "artist": "SOLEIL",
       "isrc": "JPVI01901885",
       "releaseDate": "2019-07-17",
-      "spotifyUrl": "https://open.spotify.com/track/6nqCFsSqJ5Q2TwdFDUuCxQ",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6nqCFsSqJ5Q2TwdFDUuCxQ"
     },
     {
       "id": "ad3a5811-88d1-40e0-a885-05a9756518dd",
@@ -300,8 +268,7 @@
       "artist": "あがた森魚",
       "isrc": "JPCO08641520",
       "releaseDate": "2007-10-24",
-      "spotifyUrl": "https://open.spotify.com/track/6JCYSJttVHq1vqLY5UJ3Lp",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6JCYSJttVHq1vqLY5UJ3Lp"
     },
     {
       "id": "98a72beb-e3e2-4c63-9eec-7a53208135e3",
@@ -309,8 +276,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00223690",
       "releaseDate": "2002-08-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "8ccbd296-7e2e-4c73-9af1-77269f6bc6e5",
@@ -318,8 +284,7 @@
       "artist": "中川翔子",
       "isrc": "JPSR00603883",
       "releaseDate": "2007-02-14",
-      "spotifyUrl": "https://open.spotify.com/track/5jRUu6uerRsjQhoWYCUspo",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5jRUu6uerRsjQhoWYCUspo"
     },
     {
       "id": "aa611a72-7aa2-44c4-84b5-aed0275eddfd",
@@ -327,8 +292,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00214850",
       "releaseDate": "2002-07-03",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "91482571-1c19-4775-b025-d0864874bdaa",
@@ -336,8 +300,7 @@
       "artist": "More Peach Summer",
       "isrc": "JPVI00448760",
       "releaseDate": "2005-03-24",
-      "spotifyUrl": "https://open.spotify.com/track/1552QOL2WYJ9UXueeLa2VR",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1552QOL2WYJ9UXueeLa2VR"
     },
     {
       "id": "a8e79108-2b37-409c-8171-9dfc849a8bbd",
@@ -345,8 +308,7 @@
       "artist": "Clémentine",
       "isrc": "JPSR09209050",
       "releaseDate": "1992-07-01",
-      "spotifyUrl": "https://open.spotify.com/track/3Qwqt5LCLqpWaMarrTj9zY",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3Qwqt5LCLqpWaMarrTj9zY"
     },
     {
       "id": "12ead0f2-91cc-433b-9ed9-029f1ae8d831",
@@ -354,8 +316,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00231570",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "296a7d07-ef49-48a7-8f7f-c99b0276e900",
@@ -363,8 +324,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00231500",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "903e752e-7dfc-4ec4-b7f6-d5d02204775d",
@@ -372,8 +332,7 @@
       "artist": "柚木涼香",
       "isrc": "JPVI00231530",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7fc2a384-bb1a-4c57-bb2f-0cf0b107adf8",
@@ -381,8 +340,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ca0bacfc-3658-4cd9-9956-8de02f5c2a25",
@@ -390,8 +348,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6f047f58-d632-440b-9328-ca5a1f26cb92",
@@ -399,8 +356,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00231470",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b8c264a6-8b90-4e92-b972-df4201d07081",
@@ -408,8 +364,7 @@
       "artist": "高浪敬太郎",
       "isrc": "JPVI00231460",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "88391f65-b3ee-4d9f-99c3-7944de6f07e1",
@@ -417,8 +372,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e4649e4f-930b-403d-824c-293d6cca6de7",
@@ -426,8 +380,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00231440",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "09c1671e-5091-41f2-9ff9-41254945dc44",
@@ -435,8 +388,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "bd1e0a50-65a8-49d7-8a21-f631cdb374a0",
@@ -444,8 +396,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "56c11eb8-8912-437d-bca3-f1f094945609",
@@ -453,8 +404,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "eaa80f2b-8cda-4f0d-90a4-b9f2729a3226",
@@ -462,8 +412,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e8373357-db84-4636-9891-4de047d9b27b",
@@ -471,8 +420,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "bb3448fb-e185-41e7-b723-a04eddf88bc7",
@@ -480,8 +428,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00231540",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6090f15a-0478-44fe-a9c0-236d1f85ad9b",
@@ -489,8 +436,7 @@
       "artist": "高浪慶太郎",
       "isrc": "",
       "releaseDate": "2003-10-07",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f84d6d9d-a4e2-4cd1-a3cf-72c3a5bfaf25",
@@ -498,8 +444,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00231600",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d6765297-4faa-49c8-92c0-8beb7427f83f",
@@ -507,8 +452,7 @@
       "artist": "高浪慶太郎",
       "isrc": "JPVI00231610",
       "releaseDate": "2002-10-02",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

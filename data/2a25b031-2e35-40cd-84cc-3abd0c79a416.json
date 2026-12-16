@@ -8,8 +8,7 @@
       "artist": "kiki vivi lily",
       "isrc": "JPCO02026400",
       "releaseDate": "2020-12-11",
-      "spotifyUrl": "https://open.spotify.com/track/2Xe6DNp6RyBSMrapZOlZdU",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Xe6DNp6RyBSMrapZOlZdU"
     },
     {
       "id": "6266aed1-1836-48e7-ba27-5025dd30cb9e",
@@ -17,8 +16,7 @@
       "artist": "大比良瑞希",
       "isrc": "JPP302300417",
       "releaseDate": "2023-08-02",
-      "spotifyUrl": "https://open.spotify.com/track/4PhisoynSqh9QMBMwFICTA",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4PhisoynSqh9QMBMwFICTA"
     },
     {
       "id": "4bdac6c9-aa71-4b2c-8b1a-6d1260e7353c",
@@ -26,8 +24,7 @@
       "artist": "Chara",
       "isrc": "JPZ922011612",
       "releaseDate": "2020-12-15",
-      "spotifyUrl": "https://open.spotify.com/track/6EnvErKbMzyL8liEPKHQI2",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6EnvErKbMzyL8liEPKHQI2"
     }
   ]
 }

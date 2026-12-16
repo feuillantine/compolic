@@ -8,8 +8,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202102391",
       "releaseDate": "2021-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "74ee7ad9-fdf9-44f0-91b2-102298ed98a4",
@@ -17,8 +16,7 @@
       "artist": "依田芳乃",
       "isrc": "JPCO02127430",
       "releaseDate": "2021-11-17",
-      "spotifyUrl": "https://open.spotify.com/track/3GARzidTGsKMWjRLupKTPr",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3GARzidTGsKMWjRLupKTPr"
     },
     {
       "id": "c7e17264-8c9d-4578-9b89-7dd058812bfa",
@@ -26,8 +24,7 @@
       "artist": "辻野あかり",
       "isrc": "JPCO02325830",
       "releaseDate": "2023-08-31",
-      "spotifyUrl": "https://open.spotify.com/track/2Ok7gyLNjzGhVGp249zpC0",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Ok7gyLNjzGhVGp249zpC0"
     },
     {
       "id": "d47f693b-49f1-41d0-905f-3f133b6a8c0d",
@@ -35,8 +32,7 @@
       "artist": "藤本里奈",
       "isrc": "JPCO01903340",
       "releaseDate": "2019-03-08",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "13ce3dab-3001-4ca8-8614-23b5ba8cb3f9",
@@ -44,8 +40,7 @@
       "artist": "ななひら",
       "isrc": "",
       "releaseDate": "2020-05-05",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "4e499f20-adbf-4f56-bdd4-156a17b5fdb8",
@@ -53,8 +48,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202000377",
       "releaseDate": "2020-07-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "8d92ff55-c290-4b04-a216-800bedd8522c",
@@ -62,8 +56,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202000346",
       "releaseDate": "2020-07-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "f13352d3-5e69-404d-ae1a-8bf14b2d80dc",
@@ -71,8 +64,7 @@
       "artist": "DEZOLVE",
       "isrc": "JPKI01917693",
       "releaseDate": "2020-02-19",
-      "spotifyUrl": "https://open.spotify.com/track/5rpY9IZS3H8zkG9ANtn2tl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5rpY9IZS3H8zkG9ANtn2tl"
     },
     {
       "id": "c521e2d3-9d51-4127-99da-c33445959db5",
@@ -80,8 +72,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202000353",
       "releaseDate": "2020-07-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1357ee02-fed3-4bc4-9375-646d372cd8bf",
@@ -89,8 +80,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202102444",
       "releaseDate": "2021-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "3cf22847-4bcc-47e9-a066-e4608e7eb1fa",
@@ -98,8 +88,7 @@
       "artist": "白坂小梅",
       "isrc": "JPCO02428800",
       "releaseDate": "2024-10-16",
-      "spotifyUrl": "https://open.spotify.com/track/3soIPNOcwl73HB2WzRAiZk",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3soIPNOcwl73HB2WzRAiZk"
     },
     {
       "id": "a69b112e-bb3f-4b87-b2aa-fe8a22fd4095",
@@ -107,8 +96,7 @@
       "artist": "のりプロ",
       "isrc": "",
       "releaseDate": "2021-06-01",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "b546d2cd-bf35-4db1-95fc-9b61ea88c033",
@@ -116,8 +104,7 @@
       "artist": "DEZOLVE",
       "isrc": "JPKI02512370",
       "releaseDate": "2020-02-19",
-      "spotifyUrl": "https://open.spotify.com/track/6Cwjo8av2kZ6RNPWOJmjbe",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6Cwjo8av2kZ6RNPWOJmjbe"
     },
     {
       "id": "7860a7e8-d1a8-4c42-9f89-9c26211cabf7",
@@ -125,8 +112,7 @@
       "artist": "アオイ",
       "isrc": "JPCO02114240",
       "releaseDate": "2021-07-28",
-      "spotifyUrl": "https://open.spotify.com/track/4G060210ShPXlcW9v1xAtV",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4G060210ShPXlcW9v1xAtV"
     },
     {
       "id": "7ac12e55-4dea-4f6c-9aee-c936be37060c",
@@ -134,8 +120,7 @@
       "artist": "日向美ビタースイーツ♪",
       "isrc": "JPM201800643",
       "releaseDate": "2019-03-13",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e15b5c6e-ba01-4a58-8405-e7e3eb7dc278",
@@ -143,8 +128,7 @@
       "artist": "黒埼ちとせ",
       "isrc": "JPCO02013150",
       "releaseDate": "2020-07-01",
-      "spotifyUrl": "https://open.spotify.com/track/1xcUCBIVIkJlvb4MZj0PkK",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1xcUCBIVIkJlvb4MZj0PkK"
     },
     {
       "id": "22ed2795-439c-4b53-bee5-dae0c9921b00",
@@ -152,8 +136,7 @@
       "artist": "城ヶ崎美嘉",
       "isrc": "JPCO02506210",
       "releaseDate": "2025-04-16",
-      "spotifyUrl": "https://open.spotify.com/track/2Io49WcspgTsugERjNfBN9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2Io49WcspgTsugERjNfBN9"
     },
     {
       "id": "e3e406b3-2c79-429d-993d-5973b5729a30",
@@ -161,8 +144,7 @@
       "artist": "Re:A projecT",
       "isrc": "TCJPJ1905898",
       "releaseDate": "2019-05-19",
-      "spotifyUrl": "https://open.spotify.com/track/77qcKIvQbRI2zdB9lIW6YU",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/77qcKIvQbRI2zdB9lIW6YU"
     },
     {
       "id": "590c3bb8-4ad9-4a1c-88b5-c41add6ed4d3",
@@ -170,8 +152,7 @@
       "artist": "十時愛梨",
       "isrc": "JPCO01832250",
       "releaseDate": "2019-01-23",
-      "spotifyUrl": "https://open.spotify.com/track/3jAaPRMGKWZZDMNqQQEVIm",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3jAaPRMGKWZZDMNqQQEVIm"
     },
     {
       "id": "7fdeabb6-6ae1-4e10-a5e5-04d095e22388",
@@ -179,8 +160,7 @@
       "artist": "萩原雪歩",
       "isrc": "JPCO02109870",
       "releaseDate": "2021-06-16",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "6530bcb6-1fd7-4b84-bd34-4098fb677237",
@@ -188,8 +168,7 @@
       "artist": "ノゾミ",
       "isrc": "JPCO02435540",
       "releaseDate": "2024-11-27",
-      "spotifyUrl": "https://open.spotify.com/track/1v5u30R1EjLDpZe0AC1kvD",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1v5u30R1EjLDpZe0AC1kvD"
     },
     {
       "id": "682ad952-9497-4052-96f7-3bd6bb8933a5",
@@ -197,8 +176,7 @@
       "artist": "山本真央樹",
       "isrc": "JPM202102480",
       "releaseDate": "2021-12-15",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1a95617b-90e5-4328-9e01-e3ec483b563e",
@@ -206,8 +184,7 @@
       "artist": "DEZOLVE",
       "isrc": "JPKI01917685",
       "releaseDate": "2020-02-19",
-      "spotifyUrl": "https://open.spotify.com/track/0pGMeaqavka50SO0yorIqV",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0pGMeaqavka50SO0yorIqV"
     },
     {
       "id": "2132fb7b-1158-4799-8a4d-28b2541153ff",
@@ -215,8 +192,7 @@
       "artist": "遊佐こずえ",
       "isrc": "JPCO02224390",
       "releaseDate": "2022-11-09",
-      "spotifyUrl": "https://open.spotify.com/track/2wZiqNNjs4sOYIvLpdMIHe",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2wZiqNNjs4sOYIvLpdMIHe"
     },
     {
       "id": "860d43af-5187-4ee5-956f-70ea5eeceb62",
@@ -224,8 +200,7 @@
       "artist": "DEZOLVE",
       "isrc": "JPKI01917686",
       "releaseDate": "2020-02-19",
-      "spotifyUrl": "https://open.spotify.com/track/4VJqx6RHKaXIGNIseeMFUx",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4VJqx6RHKaXIGNIseeMFUx"
     },
     {
       "id": "a2368410-47ec-41dd-9473-3505ee9c70c0",
@@ -233,8 +208,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2026-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "7da65402-95f5-4af4-9d6a-90018f59be7e",
@@ -242,8 +216,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2026-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "9ec594aa-f5a5-4ceb-9ba1-38757c085584",
@@ -251,8 +224,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2026-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "80aab077-1ea3-4a36-be06-e30ac1045b21",
@@ -260,8 +232,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2026-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d62915e7-2acd-47ec-9491-f2d2d9672908",
@@ -269,8 +240,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2026-03-18",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "339adbce-d46a-4c17-93c9-6f26e0d86cb0",
@@ -278,8 +248,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2017-02-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e5839fcc-2963-4bf0-aca6-e39364c06746",
@@ -287,8 +256,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2017-02-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "1e5f7b99-a8c6-4892-8584-b0a88992a3e2",
@@ -296,8 +264,7 @@
       "artist": "DEZOLVE",
       "isrc": "",
       "releaseDate": "2017-02-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "5917f20e-de1a-4ffd-83f1-de823dfef465",
@@ -305,8 +272,7 @@
       "artist": "恋太郎ファミリー",
       "isrc": "JPI102601686",
       "releaseDate": "2026-07-06",
-      "spotifyUrl": "https://open.spotify.com/track/7DBcVq8htpXQZQB1RScYtb",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7DBcVq8htpXQZQB1RScYtb"
     }
   ]
 }

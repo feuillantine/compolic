@@ -8,8 +8,7 @@
       "artist": "白丸美兎",
       "isrc": "JPI102302338",
       "releaseDate": "2024-04-24",
-      "spotifyUrl": "https://open.spotify.com/track/5bxU5Z45bRjdGDSbmyQNxd",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5bxU5Z45bRjdGDSbmyQNxd"
     },
     {
       "id": "7677492d-9acc-4827-b202-a9edd7e3cf4b",
@@ -17,8 +16,7 @@
       "artist": "のんふぃく！",
       "isrc": "TCJPY2320569",
       "releaseDate": "2023-11-21",
-      "spotifyUrl": "https://open.spotify.com/track/6dD2KUHXhCZBCdSJO7eOfe",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6dD2KUHXhCZBCdSJO7eOfe"
     },
     {
       "id": "6d6b24b8-0e2c-47f6-9774-bdba41d9f47b",
@@ -26,8 +24,7 @@
       "artist": "のんふぃく！",
       "isrc": "TCJPY2320518",
       "releaseDate": "2023-11-21",
-      "spotifyUrl": "https://open.spotify.com/track/7E6nRfZsCofHPvOabqbFmg",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/7E6nRfZsCofHPvOabqbFmg"
     },
     {
       "id": "e119598b-f634-4dc5-b805-27264a995dd1",
@@ -35,8 +32,7 @@
       "artist": "i‐COL",
       "isrc": "JPW462124031",
       "releaseDate": "2022-02-08",
-      "spotifyUrl": "https://open.spotify.com/track/61HKtl1P68RMIsyvQXvT6Y",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/61HKtl1P68RMIsyvQXvT6Y"
     }
   ]
 }

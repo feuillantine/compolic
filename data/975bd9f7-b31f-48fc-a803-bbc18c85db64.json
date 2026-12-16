@@ -8,8 +8,7 @@
       "artist": "小松未可子",
       "isrc": "JPKI01213338",
       "releaseDate": "2012-07-11",
-      "spotifyUrl": "https://open.spotify.com/track/0iKgdSqg6edocDuKMzKyVE",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/0iKgdSqg6edocDuKMzKyVE"
     },
     {
       "id": "f7d0817e-67a3-456c-9a70-c693b8555288",
@@ -17,8 +16,7 @@
       "artist": "小松未可子",
       "isrc": "JPKI01412422",
       "releaseDate": "2014-05-14",
-      "spotifyUrl": "https://open.spotify.com/track/2UCE24laB1NGq8wT0Iu4PH",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2UCE24laB1NGq8wT0Iu4PH"
     },
     {
       "id": "076b58a1-e383-4cee-a386-52b38524e2bb",
@@ -26,8 +24,7 @@
       "artist": "小松未可子",
       "isrc": "JPKI01412423",
       "releaseDate": "2014-05-14",
-      "spotifyUrl": "https://open.spotify.com/track/1McmTbgslVzEFYcvEx1KZ6",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1McmTbgslVzEFYcvEx1KZ6"
     },
     {
       "id": "b5672405-2767-4570-8078-4ce14f1129d9",
@@ -35,8 +32,7 @@
       "artist": "佐藤聡美",
       "isrc": "JPKI01617273",
       "releaseDate": "2016-10-12",
-      "spotifyUrl": "https://open.spotify.com/track/3ngzKmtPybChRRVjCdksUl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3ngzKmtPybChRRVjCdksUl"
     }
   ]
 }

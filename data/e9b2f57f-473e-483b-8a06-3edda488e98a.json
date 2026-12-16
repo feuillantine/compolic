@@ -8,8 +8,7 @@
       "artist": "filmiiz",
       "isrc": "TCJPV2369376",
       "releaseDate": "2023-04-28",
-      "spotifyUrl": "https://open.spotify.com/track/4RuAZUYCo9sOz2IfmPaSi9",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/4RuAZUYCo9sOz2IfmPaSi9"
     },
     {
       "id": "8ed818df-b733-4c85-ade8-9a1ebab8a111",
@@ -17,8 +16,7 @@
       "artist": "紡音れい",
       "isrc": "TCJPN2003271",
       "releaseDate": "2020-10-25",
-      "spotifyUrl": "https://open.spotify.com/track/361UseHXcAvsT68NQbR9Af",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/361UseHXcAvsT68NQbR9Af"
     },
     {
       "id": "c765f2d5-ac16-43cc-b26e-27789f486917",
@@ -26,8 +24,7 @@
       "artist": "filmiiz",
       "isrc": "TCJPV2367547",
       "releaseDate": "2023-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/7256PzinagplGvBh8HBsYC",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/7256PzinagplGvBh8HBsYC"
     },
     {
       "id": "1160bebc-544b-460b-b857-3cc1e9b7331f",
@@ -35,8 +32,7 @@
       "artist": "音影カナ",
       "isrc": "TCJPV2319582",
       "releaseDate": "2022-01-08",
-      "spotifyUrl": "https://open.spotify.com/track/42eEUcCZWyUyuJmYB0hfTl",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/42eEUcCZWyUyuJmYB0hfTl"
     },
     {
       "id": "19bfaf9c-1481-4d94-8fe6-3f3da9fefea6",
@@ -44,8 +40,7 @@
       "artist": "紡音れい",
       "isrc": "TCJPQ2121860",
       "releaseDate": "2021-10-30",
-      "spotifyUrl": "https://open.spotify.com/track/6Ev2VjP5KHkECIiZiLvDOr",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/6Ev2VjP5KHkECIiZiLvDOr"
     },
     {
       "id": "0139d9cb-34f6-4769-b32e-dbbdd1133e0c",
@@ -53,8 +48,7 @@
       "artist": "ChumuNote",
       "isrc": "TCJPX2353430",
       "releaseDate": "2023-09-26",
-      "spotifyUrl": "https://open.spotify.com/track/534encGg0Qw7MP51RWwIMS",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/534encGg0Qw7MP51RWwIMS"
     },
     {
       "id": "9a36883e-289f-4b0f-9869-2d1bf818d624",
@@ -62,8 +56,7 @@
       "artist": "音影カナ",
       "isrc": "GBF079040313",
       "releaseDate": "2025-10-26",
-      "spotifyUrl": "https://open.spotify.com/track/2OSrU34QlmNKAXmIrVog0e",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2OSrU34QlmNKAXmIrVog0e"
     },
     {
       "id": "06aba8c9-c191-4fc7-a88d-44168bdf5afd",
@@ -71,8 +64,7 @@
       "artist": "東雪蓮",
       "isrc": "TCJPQ2122614",
       "releaseDate": "2021-10-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

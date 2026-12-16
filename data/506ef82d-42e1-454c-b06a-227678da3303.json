@@ -8,8 +8,7 @@
       "artist": "Flare Rune",
       "isrc": "TCJPV2367639",
       "releaseDate": "2023-04-30",
-      "spotifyUrl": "https://open.spotify.com/track/3dM2yiYRRUlQwSGYdqnxzy",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3dM2yiYRRUlQwSGYdqnxzy"
     },
     {
       "id": "6fe69eba-f3e2-4463-b534-fe9e2fff3715",
@@ -17,8 +16,7 @@
       "artist": "Mamyukka",
       "isrc": "JPW462220170",
       "releaseDate": "2021-04-25",
-      "spotifyUrl": "https://open.spotify.com/track/5zpYvFR6PSP24PMbRIjGiX",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5zpYvFR6PSP24PMbRIjGiX"
     },
     {
       "id": "69ddfff9-830e-486c-864d-86b7fb6647cc",
@@ -26,8 +24,7 @@
       "artist": "Mamyukka",
       "isrc": "JPW462220171",
       "releaseDate": "2021-04-25",
-      "spotifyUrl": "https://open.spotify.com/track/4ijdpj6zXci4czKmMZehVF",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4ijdpj6zXci4czKmMZehVF"
     },
     {
       "id": "a52e14eb-fbb9-4545-9cf0-f05ff618a7e0",
@@ -35,8 +32,7 @@
       "artist": "もちこまめ",
       "isrc": "",
       "releaseDate": "2020-10-25",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ab5d1fe3-9d71-4bee-a517-a0c062066328",
@@ -44,8 +40,7 @@
       "artist": "ななひら",
       "isrc": "TCJPL2082099",
       "releaseDate": "2020-05-05",
-      "spotifyUrl": "https://open.spotify.com/track/31b0VKQi1srkQFKtXln8Il",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/31b0VKQi1srkQFKtXln8Il"
     },
     {
       "id": "9f210e80-072b-4a57-81cd-ae858b571234",
@@ -53,8 +48,7 @@
       "artist": "Mamyukka",
       "isrc": "JPW462220172",
       "releaseDate": "2021-04-25",
-      "spotifyUrl": "https://open.spotify.com/track/59oK0K3Zoe0m0ObxlaaiY8",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/59oK0K3Zoe0m0ObxlaaiY8"
     },
     {
       "id": "5ba251d8-af96-4158-9080-e665dfb01f4c",
@@ -62,8 +56,7 @@
       "artist": "BΣretta Crossrain",
       "isrc": "TCJPA2496532",
       "releaseDate": "2024-04-28",
-      "spotifyUrl": "https://open.spotify.com/track/4zYnEkDBU3Szd1MR62Q5K9",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/4zYnEkDBU3Szd1MR62Q5K9"
     },
     {
       "id": "5d54d87b-1015-4611-9c4e-a424ac274efb",
@@ -71,8 +64,7 @@
       "artist": "葉月ゆら",
       "isrc": "",
       "releaseDate": "2022-04-24",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d600e616-847d-4c88-aab7-36d723181460",
@@ -80,8 +72,7 @@
       "artist": "葉月ゆら",
       "isrc": "",
       "releaseDate": "2025-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "ef0d41d6-ee07-426f-b540-9774b55c0545",
@@ -89,8 +80,7 @@
       "artist": "葉月ゆら",
       "isrc": "",
       "releaseDate": "2025-12-31",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "2b5853ef-9fdf-4d80-ac42-ea041b4e2b83",
@@ -98,8 +88,7 @@
       "artist": "葉月ゆら",
       "isrc": "",
       "releaseDate": "2011-08-13",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "a8ef8d63-2f47-4d58-a8a9-9fd0411f3e03",
@@ -107,8 +96,7 @@
       "artist": "後藤ハルキ",
       "isrc": "",
       "releaseDate": "2026-04-26",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

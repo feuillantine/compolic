@@ -8,8 +8,7 @@
       "artist": "高町なのは",
       "isrc": "JPKI01818121",
       "releaseDate": "2018-10-24",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "93498337-afa6-448f-846d-34a3472321d0",
@@ -17,8 +16,7 @@
       "artist": "shami momo",
       "isrc": "JPPC01901215",
       "releaseDate": "2019-08-07",
-      "spotifyUrl": "https://open.spotify.com/track/24lSEGeRzBo0OiLEkp2pt1",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/24lSEGeRzBo0OiLEkp2pt1"
     },
     {
       "id": "0dae17e9-615c-475d-bdad-5b6c57acc026",
@@ -26,8 +24,7 @@
       "artist": "悠木碧",
       "isrc": "JPVI01440700",
       "releaseDate": "2015-02-11",
-      "spotifyUrl": "https://open.spotify.com/track/5rnQZZIV9ioOx2Yp0SCgD7",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/5rnQZZIV9ioOx2Yp0SCgD7"
     },
     {
       "id": "a4a925b5-070d-4028-a0e3-446888cd9b6a",
@@ -35,8 +32,7 @@
       "artist": "Negicco",
       "isrc": "JPZ922405043",
       "releaseDate": "2024-08-14",
-      "spotifyUrl": "https://open.spotify.com/track/1oBEBU0HtFSsbxIrsVSSWe",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1oBEBU0HtFSsbxIrsVSSWe"
     },
     {
       "id": "864d6057-b25a-43c3-9c6a-acddb5588d54",
@@ -44,8 +40,7 @@
       "artist": "Blanc Bunny Bandit",
       "isrc": "JPM202000729",
       "releaseDate": "2020-09-16",
-      "spotifyUrl": "https://open.spotify.com/track/16ifNxUqRtC3jiDZhQLXUp",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/16ifNxUqRtC3jiDZhQLXUp"
     },
     {
       "id": "e21bd797-aa86-4e53-a615-aab79964d55a",
@@ -53,8 +48,7 @@
       "artist": "shami momo",
       "isrc": "JPPC02210583",
       "releaseDate": "2022-04-20",
-      "spotifyUrl": "https://open.spotify.com/track/1GWF05n9SYXuYJa1BdvZ1p",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/1GWF05n9SYXuYJa1BdvZ1p"
     },
     {
       "id": "620dcf5d-6c09-4206-a423-3f6c6a9ff97d",
@@ -62,8 +56,7 @@
       "artist": "悠木碧",
       "isrc": "JPVI01440390",
       "releaseDate": "2015-02-11",
-      "spotifyUrl": "https://open.spotify.com/track/2l2X68eTCo6Taflmdrrl0n",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/2l2X68eTCo6Taflmdrrl0n"
     },
     {
       "id": "e7b6d38e-6787-41f6-a2ff-708a093037f4",
@@ -71,8 +64,7 @@
       "artist": "清浦夏実",
       "isrc": "JPR502402853",
       "releaseDate": "2024-03-15",
-      "spotifyUrl": "https://open.spotify.com/track/05NbQkbNRI6uNk3cOy42t1",
-      "isFallback": false
+      "spotifyUrl": "https://open.spotify.com/track/05NbQkbNRI6uNk3cOy42t1"
     },
     {
       "id": "f4b9d0cf-519e-41e4-8e3c-7540e1d51bdf",
@@ -80,8 +72,7 @@
       "artist": "悠木碧",
       "isrc": "JPVI01440690",
       "releaseDate": "2015-02-11",
-      "spotifyUrl": "https://open.spotify.com/track/3ipvSFI7cP3cImlD61QnOP",
-      "isFallback": true
+      "spotifyUrl": "https://open.spotify.com/track/3ipvSFI7cP3cImlD61QnOP"
     },
     {
       "id": "c1d928f2-f6fa-4750-9944-46cb05755d0b",
@@ -89,8 +80,7 @@
       "artist": "Path to Nowhere",
       "isrc": "",
       "releaseDate": "2024-11-10",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "e1dcd212-fcdf-435e-8118-ee78b634fa36",
@@ -98,8 +88,7 @@
       "artist": "Path to Nowhere",
       "isrc": "",
       "releaseDate": "2024-01-14",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     },
     {
       "id": "d90da53e-3949-4e8a-ba18-92030454d6c9",
@@ -107,8 +96,7 @@
       "artist": "Path to Nowhere",
       "isrc": "",
       "releaseDate": "2024-11-10",
-      "spotifyUrl": "",
-      "isFallback": false
+      "spotifyUrl": ""
     }
   ]
 }

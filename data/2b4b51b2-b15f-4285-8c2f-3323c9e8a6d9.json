@@ -185,6 +185,30 @@
       "isrc": "",
       "releaseDate": "2026-05-12",
       "spotifyUrl": ""
+    },
+    {
+      "id": "6cb1fc16-0504-4c13-a872-b0c6fde3545c",
+      "title": "Poka Poka 日和",
+      "artist": "上原歩夢",
+      "isrc": "JPI102403568",
+      "releaseDate": "2025-01-25",
+      "spotifyUrl": "https://open.spotify.com/track/4T1DBY6Ofbfyij92eRMka8"
+    },
+    {
+      "id": "45e008eb-1032-4413-ad3f-d3f87c6a8913",
+      "title": "Brand New Cute",
+      "artist": "姫乃みえる",
+      "isrc": "JPI102600761",
+      "releaseDate": "2026-07-15",
+      "spotifyUrl": "https://open.spotify.com/track/6GnniJejciYZe59E2LWWJQ"
+    },
+    {
+      "id": "65c25bb3-09c9-454d-b00d-c66f96b03c0c",
+      "title": "離れないで",
+      "artist": "斉藤朱夏",
+      "isrc": "JPU902401231",
+      "releaseDate": "2024-04-21",
+      "spotifyUrl": ""
     }
   ]
 }

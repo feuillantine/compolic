@@ -145,6 +145,14 @@
       "isrc": "JPKI02117906",
       "releaseDate": "2022-01-19",
       "spotifyUrl": ""
+    },
+    {
+      "id": "a84589c4-2e9f-4898-84e9-41f0907cf6c0",
+      "title": "ラブハート",
+      "artist": "小美山愛",
+      "isrc": "JPX402600038",
+      "releaseDate": "2026-09-09",
+      "spotifyUrl": "https://open.spotify.com/track/778gy8ONGZ3xIrbQCwaELm"
     }
   ]
 }

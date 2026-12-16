@@ -385,6 +385,78 @@
       "isrc": "JPR562500345",
       "releaseDate": "2025-12-24",
       "spotifyUrl": "https://open.spotify.com/track/6CT0VzUjcq0hz64CeppUdO"
+    },
+    {
+      "id": "4da29e67-c9a4-4036-8cca-2982160676c3",
+      "title": "RAVE YOU -FOR YOU-",
+      "artist": "yosumi",
+      "isrc": "QT66V2691846",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": "https://open.spotify.com/track/2xpe7n8i70eRdiwYA8Un2S"
+    },
+    {
+      "id": "f511d8c9-9ba9-4439-8f19-a9d4bf1ea649",
+      "title": "セ ラ ヴィ",
+      "artist": "épeler",
+      "isrc": "QT66V2653862",
+      "releaseDate": "2026-11-13",
+      "spotifyUrl": "https://open.spotify.com/track/3QPLFQNmnejKJYnnLgI11t"
+    },
+    {
+      "id": "bcb03fc2-2ce9-46d8-9b56-e2fb4032acb2",
+      "title": "ブチ呑みラプソディ!!",
+      "artist": "春雨麗女",
+      "isrc": "JP92E2601982",
+      "releaseDate": "2026-10-04",
+      "spotifyUrl": "https://open.spotify.com/track/4igkpGMSaXPzRjwbon4kO0"
+    },
+    {
+      "id": "b4ef2191-a277-4b96-ac6c-d61675c96f42",
+      "title": "タイムアウト代替ノイド",
+      "artist": "原口沙輔",
+      "isrc": "",
+      "releaseDate": "2026-07-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "eac3798f-51f2-400b-b46f-b780a0088920",
+      "title": "巡るふり",
+      "artist": "名取さな",
+      "isrc": "JP92Y2616187",
+      "releaseDate": "2026-11-25",
+      "spotifyUrl": "https://open.spotify.com/track/6xPb7HDD8ZNIAWgkQpEsVz"
+    },
+    {
+      "id": "c89b46e6-a6d0-4944-9bfa-5137bf23eac5",
+      "title": "100Vリリカル♡マジカル※故障ではありません",
+      "artist": "テクノポップ・有機・シンセサイザーちゃん",
+      "isrc": "JPPO02604168",
+      "releaseDate": "2026-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e80afd88-f388-4b8f-b3f3-a6887ee86e33",
+      "title": "The call -Intro-",
+      "artist": "テクノポップ・有機・シンセサイザーちゃん",
+      "isrc": "JPPO02604162",
+      "releaseDate": "2026-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "edeb16fb-85ce-482c-8ceb-eb51a00564fe",
+      "title": "SYNC",
+      "artist": "Daoko",
+      "isrc": "JPI102603018",
+      "releaseDate": "2026-10-05",
+      "spotifyUrl": "https://open.spotify.com/track/5BCgyZMQyzIFmr5OPRTtit"
+    },
+    {
+      "id": "20545ff0-af06-42aa-a2bb-1e15461cf440",
+      "title": "テイカー｛低下｝",
+      "artist": "原口沙輔",
+      "isrc": "",
+      "releaseDate": "",
+      "spotifyUrl": ""
     }
   ]
 }

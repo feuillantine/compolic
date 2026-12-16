@@ -1073,6 +1073,22 @@
       "isrc": "",
       "releaseDate": "2018-05-26",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2b4478c8-8064-4a12-a19c-74dd75a5be7f",
+      "title": "マオ",
+      "artist": "猫尾しゆう",
+      "isrc": "",
+      "releaseDate": "2025-09-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1bff4877-9282-4945-aeb2-56a6076a9542",
+      "title": "君へ",
+      "artist": "WAKAZO",
+      "isrc": "",
+      "releaseDate": "2026-10-24",
+      "spotifyUrl": ""
     }
   ]
 }

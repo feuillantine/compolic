@@ -1436,6 +1436,22 @@
       "isrc": "",
       "releaseDate": "2006-05-31",
       "spotifyUrl": ""
+    },
+    {
+      "id": "06aaf0d0-a92b-4caf-9d54-a47b4eab1f8f",
+      "title": "Chandler’s fox",
+      "artist": "百石元",
+      "isrc": "JPD731900121",
+      "releaseDate": "2019-03-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2a7fa1ce-baf3-4037-81b1-4e8f0c87d338",
+      "title": "Tangled steps",
+      "artist": "百石元",
+      "isrc": "JPD731900122",
+      "releaseDate": "2019-03-27",
+      "spotifyUrl": ""
     }
   ]
 }

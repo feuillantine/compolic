@@ -545,6 +545,22 @@
       "isrc": "JPW372500060",
       "releaseDate": "2026-06-19",
       "spotifyUrl": "https://open.spotify.com/track/4dW8QNFfXZRtyWfCXkcjkN"
+    },
+    {
+      "id": "629641ff-99d2-4ad4-86cf-bfc77c43057d",
+      "title": "らでんの旅ぷらん",
+      "artist": "儒烏風亭らでん",
+      "isrc": "JPA3C2600260",
+      "releaseDate": "2026-09-11",
+      "spotifyUrl": "https://open.spotify.com/track/4bU02v9BRAdYSxRckLGQlM"
+    },
+    {
+      "id": "c4832397-a94e-44d0-ace7-62d2d261a865",
+      "title": "レベちな、かまちょ☆",
+      "artist": "いぎなり東北産",
+      "isrc": "JPB602601791",
+      "releaseDate": "2026-08-05",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -697,6 +697,102 @@
       "isrc": "JPI102601682",
       "releaseDate": "2026-07-06",
       "spotifyUrl": "https://open.spotify.com/track/3BrdIKZbTuz1AZHTGzCCcL"
+    },
+    {
+      "id": "63727282-3cd2-4392-a475-aefc1e537ceb",
+      "title": "Ponkotsu Sun",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "67efb8f2-8879-4c3a-a73a-37f25acac829",
+      "title": "Picopico Life",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1d798b82-72ab-4e86-8517-38c3872a517a",
+      "title": "Oyasumi Feel",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6970d859-3dfc-4261-a309-5261554b9a7c",
+      "title": "DIMENSION TRAVERSE!",
+      "artist": "mochari",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "87152b96-a3a7-424b-a42d-5b90f8c25f32",
+      "title": "きゅんチ♡！",
+      "artist": "恋太郎ファミリー",
+      "isrc": "JPI102601777",
+      "releaseDate": "2026-07-27",
+      "spotifyUrl": "https://open.spotify.com/track/1P3sZDENRHPBjzwEd9km3X"
+    },
+    {
+      "id": "19d9a1a3-8806-4e68-8d0d-b033d4f2a7d6",
+      "title": "Yuru Street",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "90d0f33c-3ae6-4598-8831-a2329effdaa5",
+      "title": "Noble Kibun",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a463f7cd-3658-4e36-8059-9b3df54bbea2",
+      "title": "Yuttari Bloom",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6391858f-5372-4a8c-87b4-96e24fd96186",
+      "title": "IF*Else",
+      "artist": "mochari",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cf55a3e8-e787-4b57-b377-c03cf6fddb53",
+      "title": "Setsuna Emotion",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "30d22c2a-1e36-408a-8b58-a28a370a448c",
+      "title": "Wacha Time",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1d338cd8-1a23-447f-9690-152bf222e1a0",
+      "title": "Nakayoshi Days",
+      "artist": "Neko Hacker",
+      "isrc": "",
+      "releaseDate": "2026-04-24",
+      "spotifyUrl": ""
     }
   ]
 }

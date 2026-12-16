@@ -121,6 +121,22 @@
       "isrc": "",
       "releaseDate": "2026-03-28",
       "spotifyUrl": ""
+    },
+    {
+      "id": "b3e21761-4987-4bb6-943b-fa3dbbd5432b",
+      "title": "Overture",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01601181",
+      "releaseDate": "2016-07-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "566a5f34-7cc5-4369-8764-e93ffdd4e2e8",
+      "title": "まだ旅の途中",
+      "artist": "AI",
+      "isrc": "JPPO02603747",
+      "releaseDate": "2026-09-18",
+      "spotifyUrl": ""
     }
   ]
 }

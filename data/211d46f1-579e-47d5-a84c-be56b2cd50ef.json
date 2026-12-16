@@ -209,6 +209,22 @@
       "isrc": "JPCO02029350",
       "releaseDate": "2021-02-17",
       "spotifyUrl": ""
+    },
+    {
+      "id": "d366bbbf-7675-4ab9-8237-c246de24f2db",
+      "title": "ユメミテたいにーどりーむ！",
+      "artist": "Next☆Rico",
+      "isrc": "JPZ742600704",
+      "releaseDate": "2026-06-30",
+      "spotifyUrl": "https://open.spotify.com/track/2kVxoHr3TcgokUbQuMDtyJ"
+    },
+    {
+      "id": "f3b82004-ff9d-45b5-ae3e-38d036f0e645",
+      "title": "あほっとぽていと",
+      "artist": "halca",
+      "isrc": "JPU902504988",
+      "releaseDate": "2026-08-19",
+      "spotifyUrl": ""
     }
   ]
 }

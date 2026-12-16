@@ -417,6 +417,78 @@
       "isrc": "JPA3C2600102",
       "releaseDate": "2026-07-08",
       "spotifyUrl": ""
+    },
+    {
+      "id": "28e5b6bd-949c-4b97-9652-e616e79b7c49",
+      "title": "勇者不在RPG",
+      "artist": "ちょこらび",
+      "isrc": "TCJPT2200536",
+      "releaseDate": "2021-08-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "966061f7-af11-406f-b407-b9131d24c1ad",
+      "title": "せんしゅセンセーション",
+      "artist": "夏色まつり",
+      "isrc": "JPA3C2600353",
+      "releaseDate": "2026-11-02",
+      "spotifyUrl": "https://open.spotify.com/track/0Zdyj6jlup9Sh0acsFXzAb"
+    },
+    {
+      "id": "9d3129fa-c94f-408e-b766-b4bb1f1dd723",
+      "title": "推し事BOYS&GIRLS",
+      "artist": "ちょこらび",
+      "isrc": "TCJPT2200529",
+      "releaseDate": "2021-08-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7c60ccd5-2f40-4724-a4fe-0ecc25edfb86",
+      "title": "恋する3秒前",
+      "artist": "ちょこらび",
+      "isrc": "TCJPT2200527",
+      "releaseDate": "2021-08-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "13c9c3b5-4a82-4a8b-803d-1b26b730f98d",
+      "title": "叫鳴マスタライズ",
+      "artist": "MEGAFON",
+      "isrc": "",
+      "releaseDate": "2026-07-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1145e365-1141-492e-b140-15687849bcc7",
+      "title": "ハイスピード◎ハリケーン",
+      "artist": "日向 千夏",
+      "isrc": "",
+      "releaseDate": "2026-07-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "01924463-28a1-4724-9e4e-0032b3aaa99e",
+      "title": "ビビッドキュート",
+      "artist": "綺々羅々ヴィヴィ",
+      "isrc": "JPA3C2600231",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": "https://open.spotify.com/track/69Dz5J52RfNRFWxVteEXRC"
+    },
+    {
+      "id": "4706c3f3-9eaf-4013-bc75-95f7b9c6cbac",
+      "title": "ファンタジーダンスホール",
+      "artist": "＃らぶしっく",
+      "isrc": "QT66L2691083",
+      "releaseDate": "2026-03-26",
+      "spotifyUrl": "https://open.spotify.com/track/76Iytx1URKvXcCiyMuZlvz"
+    },
+    {
+      "id": "db0ef2c7-c5bf-4dd2-ae5b-3034ffc413b6",
+      "title": "修楽旅行 (花海咲季・月村手毬・藤田ことね・雨夜 燕・篠澤 広 ver.)",
+      "artist": "初星学園",
+      "isrc": "",
+      "releaseDate": "2026-09-05",
+      "spotifyUrl": ""
     }
   ]
 }

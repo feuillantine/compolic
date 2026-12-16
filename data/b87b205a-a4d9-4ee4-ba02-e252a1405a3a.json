@@ -505,6 +505,14 @@
       "isrc": "",
       "releaseDate": "2026-06-02",
       "spotifyUrl": ""
+    },
+    {
+      "id": "3ed12a76-f5a8-45d9-a015-acfdee4aa968",
+      "title": "Tempest Pride",
+      "artist": "月のテンペスト",
+      "isrc": "",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
     }
   ]
 }

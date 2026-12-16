@@ -993,6 +993,30 @@
       "isrc": "",
       "releaseDate": "2026-06-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "e84e89f3-8332-44c9-9159-957233bbc008",
+      "title": "Hellow!",
+      "artist": "美山椿芽",
+      "isrc": "JPQ461700038",
+      "releaseDate": "2017-01-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "de05d159-eac0-4cdd-b4ec-0215c581a2cb",
+      "title": "音粒ドロップス",
+      "artist": "獅子神レオナ",
+      "isrc": "",
+      "releaseDate": "2022-03-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3b59106f-3564-406f-a78f-2def6ac7c273",
+      "title": "深淵の光",
+      "artist": "獅子神レオナ",
+      "isrc": "",
+      "releaseDate": "2025-06-18",
+      "spotifyUrl": ""
     }
   ]
 }

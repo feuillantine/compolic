@@ -417,6 +417,78 @@
       "isrc": "JPZ922210710",
       "releaseDate": "2022-10-21",
       "spotifyUrl": "https://open.spotify.com/track/6USJmPI0mEihDwSSQESIs6"
+    },
+    {
+      "id": "a0493fe3-69e3-4cf6-8d0b-ec8ff61c717a",
+      "title": "アイシカケ",
+      "artist": "音乃瀬奏",
+      "isrc": "JPA3C2600301",
+      "releaseDate": "2026-10-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8f2ee739-4d16-4bea-959b-ce58fbeb9129",
+      "title": "Sweet Home Princess",
+      "artist": "Akki",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "74fabb63-80c2-4891-bcb6-d03949149177",
+      "title": "Game in Progress Ⅱ",
+      "artist": "Akki",
+      "isrc": "JPU902602183",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8938502f-7c82-4282-93e1-9267e9133cb2",
+      "title": "Veil",
+      "artist": "Akki",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f4071d0d-c131-4030-9cd4-a72040acb7b0",
+      "title": "さよならカリグラフィ",
+      "artist": "Akki",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "444ed65d-856f-4862-95f4-30ae2338faa0",
+      "title": "City Refrain",
+      "artist": "Akki",
+      "isrc": "JPU902602173",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ffdb9c9a-c9e4-4582-9e0b-c43f865eb84b",
+      "title": "City Refrain Ⅱ",
+      "artist": "Akki",
+      "isrc": "JPU902602180",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b30108dc-0040-41b7-b535-e37d99494188",
+      "title": "Game in Progress",
+      "artist": "Akki",
+      "isrc": "JPU902602178",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6d6b71b2-cbe6-4706-bc30-8856d1d96f2d",
+      "title": "In Ink",
+      "artist": "Akki",
+      "isrc": "JPU902602184",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
     }
   ]
 }

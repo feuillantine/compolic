@@ -489,6 +489,78 @@
       "isrc": "JPG751100497",
       "releaseDate": "2012-03-07",
       "spotifyUrl": "https://open.spotify.com/track/5qR4N7uqER3JmShFDabGQV"
+    },
+    {
+      "id": "dfdc18a4-9cd7-4563-8fb4-785ced7552cb",
+      "title": "Meta Knight Defeated",
+      "artist": "石川淳",
+      "isrc": "",
+      "releaseDate": "1996",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2ffb66af-233f-40ad-8f54-c78f500bdee0",
+      "title": "地底の木々エリア（星のカービィ スーパーデラックス）",
+      "artist": "石川淳",
+      "isrc": "JPZ921815642",
+      "releaseDate": "2019-02-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "70b1f662-641b-4749-a84b-4c0e29dccfac",
+      "title": "King Dedede's Theme",
+      "artist": "石川淳",
+      "isrc": "",
+      "releaseDate": "1996",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bdd71619-41aa-4f84-9118-31112784ba9a",
+      "title": "Float Islands",
+      "artist": "石川淳",
+      "isrc": "",
+      "releaseDate": "1996",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a6204dd3-6f13-4b66-8603-dddee72ef227",
+      "title": "わたしにできること",
+      "artist": "中島愛",
+      "isrc": "JPG751000419",
+      "releaseDate": "2010-06-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6c840bc1-665b-41c6-ab26-693dbfb2d4b9",
+      "title": "Why Not, Darling?",
+      "artist": "山本領平",
+      "isrc": "JPWP00301870",
+      "releaseDate": "2003-06-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6baa8b10-1658-4628-849e-b07b26ce9737",
+      "title": "Bubbly Clouds",
+      "artist": "石川淳",
+      "isrc": "",
+      "releaseDate": "1996",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "144c3e98-0b1c-4fba-a694-1293ac189528",
+      "title": "Marshmallow Castle",
+      "artist": "MistSomething",
+      "isrc": "",
+      "releaseDate": "2017-08-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5dedf04f-a56e-4b2f-8e0e-5662ad7cd2f3",
+      "title": "Milky Way Wishes",
+      "artist": "石川淳",
+      "isrc": "",
+      "releaseDate": "1996",
+      "spotifyUrl": ""
     }
   ]
 }

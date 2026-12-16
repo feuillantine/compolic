@@ -1733,6 +1733,22 @@
       "isrc": "",
       "releaseDate": "2002-08-23",
       "spotifyUrl": ""
+    },
+    {
+      "id": "b2d2f916-d996-434a-95c6-783b11980651",
+      "title": "Sigh…",
+      "artist": "桃井はるこ",
+      "isrc": "",
+      "releaseDate": "2006-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "22d600b4-51e0-4a67-b8aa-66dffa1cac82",
+      "title": "Prism Knight ~虹色の記憶~",
+      "artist": "榊原ゆい",
+      "isrc": "",
+      "releaseDate": "2006-09-29",
+      "spotifyUrl": ""
     }
   ]
 }

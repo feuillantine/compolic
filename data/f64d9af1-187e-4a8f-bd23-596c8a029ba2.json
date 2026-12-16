@@ -145,6 +145,30 @@
       "isrc": "",
       "releaseDate": "2026-06-22",
       "spotifyUrl": ""
+    },
+    {
+      "id": "8c374d90-6e39-475a-8159-0a8e460fe2da",
+      "title": "いつかのわたし",
+      "artist": "初星学園",
+      "isrc": "JPX832601165",
+      "releaseDate": "2026-08-22",
+      "spotifyUrl": "https://open.spotify.com/track/5KWKuHHHAZGwchTGDyzibw"
+    },
+    {
+      "id": "d53341b9-e978-483d-8a1c-c0aa1b152e58",
+      "title": "にんぎょひめのうた",
+      "artist": "ファントムシータ",
+      "isrc": "JPPO02603121",
+      "releaseDate": "2026-08-14",
+      "spotifyUrl": "https://open.spotify.com/track/5XQovHnyf6SCWGLXkGEPpk"
+    },
+    {
+      "id": "39afdfdb-b9b9-4aa9-8d60-ee0ecfde7e45",
+      "title": "きょんきょん♡らぶぽーしょん",
+      "artist": "小倉唯",
+      "isrc": "JPCO02516530",
+      "releaseDate": "2025-01-15",
+      "spotifyUrl": ""
     }
   ]
 }

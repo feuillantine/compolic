@@ -1601,6 +1601,30 @@
       "isrc": "JPI102600919",
       "releaseDate": "2026-06-03",
       "spotifyUrl": "https://open.spotify.com/track/2pvz3bbE77115i2cvXTqD1"
+    },
+    {
+      "id": "c44ff560-33a3-494a-b7a4-047976dc57fc",
+      "title": "ALIVE!",
+      "artist": "Lonesome_Blue",
+      "isrc": "JPKI02614167",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7c12e132-47db-434b-acb0-89b3de9ef45c",
+      "title": "流星ランデブー",
+      "artist": "愛美",
+      "isrc": "JPKI02615053",
+      "releaseDate": "2026-10-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6e9a4a18-a0d8-4990-8f18-23eec42ba16f",
+      "title": "明日への記憶",
+      "artist": "美郷あき",
+      "isrc": "",
+      "releaseDate": "2020-05-27",
+      "spotifyUrl": ""
     }
   ]
 }

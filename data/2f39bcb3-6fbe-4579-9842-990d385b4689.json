@@ -413,6 +413,46 @@
       "isrc": "JP92Y2603495",
       "releaseDate": "2026-03-07",
       "spotifyUrl": "https://open.spotify.com/track/6NsjKEVo7ABLYDtcSpovV2"
+    },
+    {
+      "id": "889b70f8-7c6a-4ea0-82a9-6b257ee03fce",
+      "title": "동경의 잔향",
+      "artist": "Mitsukiyo",
+      "isrc": "JPR502603017",
+      "releaseDate": "2026-07-03",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "036af373-92c7-4eba-b076-e8c7c4f610c1",
+      "title": "Lemonade Diary",
+      "artist": "Mitsukiyo",
+      "isrc": "JPR502200285",
+      "releaseDate": "2022-03-24",
+      "spotifyUrl": "https://open.spotify.com/track/19CjH6tQjeW70DPuC9AoNq"
+    },
+    {
+      "id": "502ee564-6ba4-43cb-8ac8-8328e6bb4668",
+      "title": "동경의 잔향 (Korean ver.)",
+      "artist": "Mitsukiyo",
+      "isrc": "KRMIM2639006",
+      "releaseDate": "2026-07-03",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ee65008a-9215-4398-94b0-5462aff378ec",
+      "title": "Operation☆DOTABATA!",
+      "artist": "ミツキヨ",
+      "isrc": "JPR502410401",
+      "releaseDate": "2024-07-22",
+      "spotifyUrl": "https://open.spotify.com/track/1Adkt1kZW1kt3rbpbWRGUM"
+    },
+    {
+      "id": "9d34b258-5d61-4e05-8688-dc6ad643aed4",
+      "title": "Q.U.E.S.T",
+      "artist": "KMNZ",
+      "isrc": "QT66T2657135",
+      "releaseDate": "2026-09-26",
+      "spotifyUrl": "https://open.spotify.com/track/10esrMHzgE6FXDJaD0kaiJ"
     }
   ]
 }

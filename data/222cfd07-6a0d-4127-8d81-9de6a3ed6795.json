@@ -433,6 +433,22 @@
       "isrc": "JPPC01302857",
       "releaseDate": "2014-01-08",
       "spotifyUrl": ""
+    },
+    {
+      "id": "16b38d40-ebc6-4bcf-b0bf-d43b4215f0db",
+      "title": "ラ・エレガンス",
+      "artist": "青山ブルーマウンテン",
+      "isrc": "",
+      "releaseDate": "2018-09-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "01e4d637-7318-431d-ac92-99f7385f53e5",
+      "title": "お手伝いのラララン添えはいかがですか?",
+      "artist": "チマメ隊",
+      "isrc": "JPPI01650671",
+      "releaseDate": "2020-11-11",
+      "spotifyUrl": "https://open.spotify.com/track/511PxQO6KtIcj5aM4adAE7"
     }
   ]
 }

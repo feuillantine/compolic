@@ -633,6 +633,22 @@
       "isrc": "JPVI02002379",
       "releaseDate": "2020-12-16",
       "spotifyUrl": ""
+    },
+    {
+      "id": "a08f6cec-0f17-4e52-b5a3-8e32d7c734b7",
+      "title": "愛着アフォーダンス",
+      "artist": "テクノポップ・有機・シンセサイザーちゃん",
+      "isrc": "JPPO02604166",
+      "releaseDate": "2026-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "869b3f5a-6afd-479a-afdb-a0ee20960525",
+      "title": "マジカルガール",
+      "artist": "ハッピーくるくる",
+      "isrc": "TCJPL2035565",
+      "releaseDate": "2017-05-10",
+      "spotifyUrl": ""
     }
   ]
 }

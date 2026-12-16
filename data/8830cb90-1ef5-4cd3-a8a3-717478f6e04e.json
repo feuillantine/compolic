@@ -273,6 +273,22 @@
       "isrc": "JPU902401005",
       "releaseDate": "2024-04-10",
       "spotifyUrl": ""
+    },
+    {
+      "id": "e7b1f4ab-f572-49ac-8b1d-d0db98d6aeaa",
+      "title": "Lucky☆Lucky",
+      "artist": "4U",
+      "isrc": "JPVI01633470",
+      "releaseDate": "2016-12-07",
+      "spotifyUrl": "https://open.spotify.com/track/1wgAP9f5NkJ1lyRiNu1HYM"
+    },
+    {
+      "id": "e551c215-f662-4ffc-8295-4844dfbd7909",
+      "title": "おねがいテレパシー",
+      "artist": "いぎなり東北産",
+      "isrc": "JPB602602574",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": ""
     }
   ]
 }

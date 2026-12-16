@@ -473,6 +473,30 @@
       "isrc": "JPCO00530510",
       "releaseDate": "2005-10-19",
       "spotifyUrl": ""
+    },
+    {
+      "id": "463dd55c-95aa-4c90-a250-cce7c586c6c2",
+      "title": "二ヶ領用水",
+      "artist": "manzo",
+      "isrc": "JPG750900682",
+      "releaseDate": "2009-11-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e6ea7599-3707-49c4-9cad-1b0f4b5c7ab1",
+      "title": "続・溝ノ口太陽族 USA",
+      "artist": "manzo",
+      "isrc": "JPG750900681",
+      "releaseDate": "2009-11-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "07e0eee6-478f-4d0a-80a9-08341b00c113",
+      "title": "フロシャイム川崎支部の歌「われらフロシャイム川崎支部」",
+      "artist": "ヴァンプ将軍",
+      "isrc": "JPG751000230",
+      "releaseDate": "2010-03-31",
+      "spotifyUrl": ""
     }
   ]
 }

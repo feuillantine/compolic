@@ -300,6 +300,30 @@
       "isrc": "JPD602600004",
       "releaseDate": "2026-03-25",
       "spotifyUrl": ""
+    },
+    {
+      "id": "3a6dc231-d2bd-40ec-9035-09d80287c4f2",
+      "title": "いつかわかる☆きっとあえる",
+      "artist": "熊田茜音",
+      "isrc": "JPD602600273",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": "https://open.spotify.com/track/18DBmJ6riWAvVw3CBtrwxc"
+    },
+    {
+      "id": "d3b9b6e4-6ce4-486c-812e-60b452375730",
+      "title": "SPARKLE DAYS",
+      "artist": "DayRe:",
+      "isrc": "JPX402500138",
+      "releaseDate": "2025-08-01",
+      "spotifyUrl": "https://open.spotify.com/track/0f6LCXfIljAwZmUER4T1EQ"
+    },
+    {
+      "id": "8c5aec51-d3f3-4711-b2a4-45bb01e634d0",
+      "title": "Mirror? Mirror!",
+      "artist": "NEWSTAR",
+      "isrc": "QT66K2659493",
+      "releaseDate": "2026-03-04",
+      "spotifyUrl": "https://open.spotify.com/track/0mHTnzI3HyiTuaY1EXJn78"
     }
   ]
 }

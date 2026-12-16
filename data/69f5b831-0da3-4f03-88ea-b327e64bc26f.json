@@ -273,6 +273,38 @@
       "isrc": "",
       "releaseDate": "2015-12-31",
       "spotifyUrl": ""
+    },
+    {
+      "id": "571d130e-775b-42da-9d02-3c24dc30af44",
+      "title": "アイをください",
+      "artist": "ななひら",
+      "isrc": "",
+      "releaseDate": "2012-08-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "46bc34ee-f611-45eb-896d-d7f42feab45b",
+      "title": "ゆんゆんコズミカ",
+      "artist": "ななひら",
+      "isrc": "",
+      "releaseDate": "2013-12-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0acbd9cf-4f2e-4919-ac37-db40758b46b2",
+      "title": "恋してマカロナージュ",
+      "artist": "ななひら",
+      "isrc": "",
+      "releaseDate": "2014-10-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "91e38a3c-d7e5-4ebc-80a9-ae58d334d980",
+      "title": "Café de mon plume",
+      "artist": "まめこ",
+      "isrc": "JPW462325824",
+      "releaseDate": "2017-04-30",
+      "spotifyUrl": ""
     }
   ]
 }

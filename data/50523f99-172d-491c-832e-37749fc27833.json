@@ -185,6 +185,94 @@
       "isrc": "",
       "releaseDate": "2026-06-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "5cbdd87a-22a4-4d8c-80ea-ce78ea46c574",
+      "title": "ふりだし",
+      "artist": "早見沙織",
+      "isrc": "JPQ461600660",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9000362c-a5e2-4367-a601-c399e517d897",
+      "title": "Migratory Echoes (ストレイライトVer.)",
+      "artist": "ストレイライト",
+      "isrc": "JPI102402153",
+      "releaseDate": "2024-09-11",
+      "spotifyUrl": "https://open.spotify.com/track/5zInAbknBzYsthNlhc7A1a"
+    },
+    {
+      "id": "145e9056-d540-4af5-a7a5-76a74193c021",
+      "title": "Migratory Echoes (ノクチルVer.)",
+      "artist": "ノクチル",
+      "isrc": "JPI102402371",
+      "releaseDate": "2024-10-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7e6ff40a-9adf-4567-ab14-57ee8b711578",
+      "title": "Migratory Echoes (放課後クライマックスガールズ Ver.)",
+      "artist": "放課後クライマックスガールズ",
+      "isrc": "JPI102401633",
+      "releaseDate": "2024-07-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "730ac2af-5dfb-4de2-a677-27cc6f52e821",
+      "title": "Migratory Echoes (シーズVer.)",
+      "artist": "シーズ",
+      "isrc": "JPI102402695",
+      "releaseDate": "2024-11-13",
+      "spotifyUrl": "https://open.spotify.com/track/1jSe3UxKsyhOWV4c8DXEkk"
+    },
+    {
+      "id": "f4933612-bfbc-464e-ab0b-c327ccd52d45",
+      "title": "Respectable",
+      "artist": "司波深雪",
+      "isrc": "",
+      "releaseDate": "2022-01-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7f1806a3-2c49-46e3-aba1-51f297f186d3",
+      "title": "Migratory Echoes (アンティーカVer.)",
+      "artist": "アンティーカ",
+      "isrc": "JPI102401092",
+      "releaseDate": "2024-06-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e92dc675-4562-4023-8c7c-ada20618a371",
+      "title": "Migratory Echoes (イルミネーションスターズVer.)",
+      "artist": "イルミネーションスターズ",
+      "isrc": "JPI102403412",
+      "releaseDate": "2025-01-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "89cf97d1-99c9-4b57-b6d1-0ddc0ed5ab2d",
+      "title": "Migratory Echoes (コメティックVer.)",
+      "artist": "コメティック",
+      "isrc": "JPI102402978",
+      "releaseDate": "2024-12-11",
+      "spotifyUrl": "https://open.spotify.com/track/3CT1GQw0nornXXuBSvXYKA"
+    },
+    {
+      "id": "0b1ead25-432c-4a36-9af3-96b99293974d",
+      "title": "Migratory Echoes (アルストロメリアVer.)",
+      "artist": "アルストロメリア",
+      "isrc": "JPI102401815",
+      "releaseDate": "2024-08-07",
+      "spotifyUrl": "https://open.spotify.com/track/3WpVUCgolCPFTfPYwxSgwe"
+    },
+    {
+      "id": "1e926cf9-35b7-4d76-8f8a-1d26edb26125",
+      "title": "Composition",
+      "artist": "一色愛梨",
+      "isrc": "",
+      "releaseDate": "2021-11-24",
+      "spotifyUrl": ""
     }
   ]
 }

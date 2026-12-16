@@ -657,6 +657,54 @@
       "isrc": "",
       "releaseDate": "2026-06-19",
       "spotifyUrl": ""
+    },
+    {
+      "id": "149ca1be-3360-40c7-949f-b6bd6234c519",
+      "title": "バイバイライアー",
+      "artist": "キュアエクレール",
+      "isrc": "JPD602600277",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": "https://open.spotify.com/track/54BfIglQazkQu5dUZaJTpA"
+    },
+    {
+      "id": "31754917-5eff-40f5-881c-9e52bca46f4f",
+      "title": "デコボコバディ",
+      "artist": "キュアアンサー",
+      "isrc": "JPD602600204",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "05021787-6f2b-49e1-8294-98fbbd5a8bfc",
+      "title": "はなまる大作戦",
+      "artist": "キュアアンサー",
+      "isrc": "JPD602600201",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "960a4ccc-a42c-430f-bf5b-8bd07219ee75",
+      "title": "私は謎",
+      "artist": "キュアエクレール",
+      "isrc": "JPD602600203",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ba3db90b-8bec-4120-a596-d338070ed3a2",
+      "title": "リキッド・アイス",
+      "artist": "キュアアルカナ",
+      "isrc": "JPD602600276",
+      "releaseDate": "2026-08-31",
+      "spotifyUrl": "https://open.spotify.com/track/0JfX4rT8ji034tpIuR0dP5"
+    },
+    {
+      "id": "01e633d8-e30b-49ef-94e1-58da32b433e4",
+      "title": "あこがれセンチュリー",
+      "artist": "キュアミスティック",
+      "isrc": "JPD602600202",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
     }
   ]
 }

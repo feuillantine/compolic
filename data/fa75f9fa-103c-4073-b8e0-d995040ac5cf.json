@@ -1105,6 +1105,22 @@
       "isrc": "",
       "releaseDate": "2010-01-27",
       "spotifyUrl": ""
+    },
+    {
+      "id": "62e65e7f-4570-45e0-8d53-c9c529fb2cdf",
+      "title": "Everything is going well",
+      "artist": "南條愛乃",
+      "isrc": "JPWP02670653",
+      "releaseDate": "2026-08-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3dc1c002-7d61-43a8-a460-44e344199e04",
+      "title": "光のトリル",
+      "artist": "南條愛乃",
+      "isrc": "JPPI02303640",
+      "releaseDate": "2024-01-18",
+      "spotifyUrl": ""
     }
   ]
 }

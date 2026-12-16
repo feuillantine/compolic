@@ -660,6 +660,22 @@
       "isrc": "",
       "releaseDate": "2020-08-22",
       "spotifyUrl": ""
+    },
+    {
+      "id": "7eaac82f-18b1-4745-9ce0-9d081ed41674",
+      "title": "にゃんだふるdays",
+      "artist": "solfa",
+      "isrc": "QT66J2654501",
+      "releaseDate": "2023-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c3b38379-2a4e-4cb6-9ead-971835d4099b",
+      "title": "この想い、あなたへ",
+      "artist": "椎名真昼",
+      "isrc": "",
+      "releaseDate": "2026-07-23",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -369,6 +369,22 @@
       "isrc": "",
       "releaseDate": "2017-07-15",
       "spotifyUrl": ""
+    },
+    {
+      "id": "06ddf7fc-18da-4f45-b47a-76d2bd568afd",
+      "title": "ＡＡ愛！",
+      "artist": "Rita",
+      "isrc": "",
+      "releaseDate": "2012-03-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fea5b54e-1c9b-47e1-b204-9832d88afbf2",
+      "title": "ココロの扉",
+      "artist": "Rita",
+      "isrc": "",
+      "releaseDate": "2009-11-11",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -33,6 +33,38 @@
       "isrc": "JPW462124031",
       "releaseDate": "2022-02-08",
       "spotifyUrl": "https://open.spotify.com/track/61HKtl1P68RMIsyvQXvT6Y"
+    },
+    {
+      "id": "c9f1b823-454b-4ade-8e9a-55a3173291e7",
+      "title": "ジブンパレット",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "16a83436-8444-4b5b-aad3-6c57c0f2c069",
+      "title": "レインボウメイカー",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b088c680-5cb7-4e11-8d3c-784a4bf1162d",
+      "title": "チケットをにぎりしめて！",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b66afe81-9a64-4c11-981b-22a7c2c0ffe2",
+      "title": "レベルアップファンファーレ！",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-06-13",
+      "spotifyUrl": ""
     }
   ]
 }

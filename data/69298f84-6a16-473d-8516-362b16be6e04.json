@@ -1361,6 +1361,142 @@
       "isrc": "JPA3C2600169",
       "releaseDate": "2026-07-15",
       "spotifyUrl": "https://open.spotify.com/track/6fY0co7lt1UJE0Ohn4eRmp"
+    },
+    {
+      "id": "0f4e9299-0ea0-4956-94ce-f0b4a06b709a",
+      "title": "Embers glow",
+      "artist": "風野灯織",
+      "isrc": "JPI102602300",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "91b6e4d2-6e45-4712-a6e4-48a028a11587",
+      "title": "Shallow Shadow",
+      "artist": "常闇トワ",
+      "isrc": "JPA3C2600385",
+      "releaseDate": "2026-11-17",
+      "spotifyUrl": "https://open.spotify.com/track/3BF7uJPkVHESx1eaMzoUEV"
+    },
+    {
+      "id": "9e95b39b-5d59-43b3-a6c8-606296041642",
+      "title": "Braver",
+      "artist": "雪花ラミィ",
+      "isrc": "JPA3C2600371",
+      "releaseDate": "2026-11-16",
+      "spotifyUrl": "https://open.spotify.com/track/6bu5Q9rVcYiB66GQFFiswc"
+    },
+    {
+      "id": "f32165ea-2419-448c-baa1-7fe34208a97b",
+      "title": "Thunderbolt",
+      "artist": "ぶいすぽっ！",
+      "isrc": "JPI102502419",
+      "releaseDate": "2025-10-17",
+      "spotifyUrl": "https://open.spotify.com/track/0bJz4npLAdWAAyR5x5mrK6"
+    },
+    {
+      "id": "1d161233-bc04-413b-9bd7-1364f531a0be",
+      "title": "lumière",
+      "artist": "天音かなた",
+      "isrc": "JPV752510612",
+      "releaseDate": "2025-07-31",
+      "spotifyUrl": "https://open.spotify.com/track/3ATHdiub4dSuJNzJvPsusd"
+    },
+    {
+      "id": "5d166fb2-c41c-4163-a14b-708b8c3583ed",
+      "title": "Divine Spell",
+      "artist": "TRUE",
+      "isrc": "JPI101601441",
+      "releaseDate": "2016-07-27",
+      "spotifyUrl": "https://open.spotify.com/track/0eKbI9azZRraFU4ZZbNORw"
+    },
+    {
+      "id": "3ca758a0-f43b-4402-b60c-6898dae6e37d",
+      "title": "Reach For The World!",
+      "artist": "AiRBLUE Moon",
+      "isrc": "JPPC01902690",
+      "releaseDate": "2020-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e0bef835-3e59-4230-8892-49a95c4c2c5d",
+      "title": "Sincerely",
+      "artist": "癒月ちょこ",
+      "isrc": "JPA3C2600206",
+      "releaseDate": "2026-08-15",
+      "spotifyUrl": "https://open.spotify.com/track/3VXFMubgVHIJRJK3QE9oNl"
+    },
+    {
+      "id": "74f05cd3-9faf-49f2-9565-eb32791ef3a4",
+      "title": "セイクリッド・ブーケ",
+      "artist": "永吉昴",
+      "isrc": "JPI102503604",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9948d6f5-e48b-42ea-8d83-13c48e84c0e4",
+      "title": "スピカ",
+      "artist": "古川慎",
+      "isrc": "JPI102001854",
+      "releaseDate": "2020-12-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "675156a4-9bf3-4fcf-bd7d-9520fa8006bc",
+      "title": "道化師と♠︎ (sadness)",
+      "artist": "古川慎",
+      "isrc": "JPI101900795",
+      "releaseDate": "2019-05-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bc8cdce0-4019-4ce2-97c2-0416073af9d2",
+      "title": "かわいいワールドオーダー",
+      "artist": "チームY",
+      "isrc": "JPZ922508504",
+      "releaseDate": "2026-01-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "df695e3a-8ebf-42ae-a7e3-f464303ac9e9",
+      "title": "楔",
+      "artist": "Baby's breath",
+      "isrc": "",
+      "releaseDate": "2017-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1e06b3ab-cdbd-4fc1-ab11-fb6adca3a3ae",
+      "title": "めいめいめいめい！ (藤宮めいソロ曲)",
+      "artist": "藤宮めい",
+      "isrc": "QT66U2680519",
+      "releaseDate": "2026-10-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1ad74ad5-36da-4b9d-976d-103b02212ac7",
+      "title": "純度100のメッセージ",
+      "artist": "Toi Toi Toi",
+      "isrc": "",
+      "releaseDate": "2026-11-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "23ef0e51-8092-4b11-9e25-c91796257a65",
+      "title": "きゅんきゅるかわいい",
+      "artist": "岡咲美保",
+      "isrc": "JPKI02517924",
+      "releaseDate": "2026-02-25",
+      "spotifyUrl": "https://open.spotify.com/track/1ok4wral0T2MgE6c0x5Gd4"
+    },
+    {
+      "id": "0cb7f30e-2682-4a04-94a6-428ed86b111f",
+      "title": "君のいちばんになりたい",
+      "artist": "ぶいすぽっ！",
+      "isrc": "JPI102501958",
+      "releaseDate": "2025-09-27",
+      "spotifyUrl": "https://open.spotify.com/track/2nmbJ3iVL38D63tda7mNCX"
     }
   ]
 }

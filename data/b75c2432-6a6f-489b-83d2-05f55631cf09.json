@@ -281,6 +281,30 @@
       "isrc": "TCJPB2481746",
       "releaseDate": "2024-09-14",
       "spotifyUrl": "https://open.spotify.com/track/6fxhhNDYqzRiHr7kXhB5KN"
+    },
+    {
+      "id": "beec802e-cd83-45a7-a810-164011344d3a",
+      "title": "Burn On! Hot-Blooded Heroine",
+      "artist": "Densetsu.EXE",
+      "isrc": "QT3F42666022",
+      "releaseDate": "2026-05-31",
+      "spotifyUrl": "https://open.spotify.com/track/1VJOyxjzSOWwijr9DyFg8A"
+    },
+    {
+      "id": "455bd1f0-d4ee-4b87-9483-3f5ba9ac9200",
+      "title": "ぱやっぱ♪リズミックハート",
+      "artist": "Ruri&To",
+      "isrc": "JPI102602842",
+      "releaseDate": "2026-09-21",
+      "spotifyUrl": "https://open.spotify.com/track/6hGjuW0gPB7x8OiOA5Pi4Y"
+    },
+    {
+      "id": "7f011e77-355d-4c76-b9a6-0ee146194e68",
+      "title": "Kyapapapa! Nekomimi Emergency",
+      "artist": "choko",
+      "isrc": "QT66W2649438",
+      "releaseDate": "2026-11-21",
+      "spotifyUrl": "https://open.spotify.com/track/3Yd9YyZh3TofgTtBGA88HN"
     }
   ]
 }

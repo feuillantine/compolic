@@ -289,6 +289,46 @@
       "isrc": "",
       "releaseDate": "2023-05-06",
       "spotifyUrl": ""
+    },
+    {
+      "id": "6cae08ff-b9e8-47f7-8fba-0057e9f869dc",
+      "title": "Orca (AiSuu mix)",
+      "artist": "irucaice",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8377d3ca-11be-472c-b167-a4f3bb90d0a3",
+      "title": "HAPPY ICECREAM SIGNAL",
+      "artist": "irucaice",
+      "isrc": "",
+      "releaseDate": "2024-01-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "52289849-5be0-44da-a896-a15fdb4faa1c",
+      "title": "Lovely Judgment",
+      "artist": "irucaice",
+      "isrc": "JP92U2500007",
+      "releaseDate": "2025-01-22",
+      "spotifyUrl": "https://open.spotify.com/track/48XMYs1o5aqNDF65ULmIlY"
+    },
+    {
+      "id": "adb53a46-edad-44f8-834d-910b47766b18",
+      "title": "iceQuarium (AiSuu mix)",
+      "artist": "irucaice",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7716f239-8c2e-45de-9a3e-3195a151e243",
+      "title": "瑠璃色のユリシス (AiSuu&LeuR mix)",
+      "artist": "irucaice",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
     }
   ]
 }

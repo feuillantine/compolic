@@ -524,6 +524,30 @@
       "isrc": "JPA3C2600167",
       "releaseDate": "2026-07-09",
       "spotifyUrl": "https://open.spotify.com/track/3hIh4LLYcOwxV83joXxnEW"
+    },
+    {
+      "id": "432ccbc7-84b3-4c45-9ed0-7f9422d63346",
+      "title": "Polar Star",
+      "artist": "MORE MORE JUMP!",
+      "isrc": "JPX302689970",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": "https://open.spotify.com/track/0Kar5JsDzkPvQxEG9IIT4c"
+    },
+    {
+      "id": "b2ffb5f4-60fa-46aa-a45b-9d4ff6687519",
+      "title": "魔法少女は嗤う",
+      "artist": "カラミティ・メアリ",
+      "isrc": "JPVI01633800",
+      "releaseDate": "2016-11-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2ff6f192-26ec-491e-a6d5-3dfd343dfdea",
+      "title": "真夜中ディスコティック",
+      "artist": "カラスヤサボウ",
+      "isrc": "",
+      "releaseDate": "2024-04-27",
+      "spotifyUrl": ""
     }
   ]
 }

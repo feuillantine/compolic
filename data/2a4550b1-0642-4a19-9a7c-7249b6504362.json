@@ -457,6 +457,46 @@
       "isrc": "JPKI02116953",
       "releaseDate": "2021-11-05",
       "spotifyUrl": ""
+    },
+    {
+      "id": "e919d913-b603-4911-94ff-a5d3e3f11194",
+      "title": "咲いてなくたって",
+      "artist": "Toi Toi Toi",
+      "isrc": "JPR842600064",
+      "releaseDate": "2026-04-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d4527be9-7854-40d3-a268-9b3872ddd3b0",
+      "title": "True Path",
+      "artist": "小倉唯",
+      "isrc": "JPCO02519010",
+      "releaseDate": "2025-11-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "268875a2-dd6a-4ccc-97d0-2e6be9d0134a",
+      "title": "やっぱりキミに決めたっ♡",
+      "artist": "超ときめき♡宣伝部",
+      "isrc": "JPB602602388",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3b4856ba-3e4c-4f40-982f-4ff8437adf6a",
+      "title": "時空超えてユニバース",
+      "artist": "M!LK",
+      "isrc": "JPVI02602073",
+      "releaseDate": "2026-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4bd73825-a3dc-4e3b-9cf1-fc85f4985bb5",
+      "title": "国士無双LOVE",
+      "artist": "岡田紗佳",
+      "isrc": "JPWP02670568",
+      "releaseDate": "2026-07-21",
+      "spotifyUrl": ""
     }
   ]
 }

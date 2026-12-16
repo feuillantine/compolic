@@ -545,6 +545,14 @@
       "isrc": "JPQ402501120",
       "releaseDate": "2025-07-02",
       "spotifyUrl": ""
+    },
+    {
+      "id": "9b2b0298-eb95-46e9-835c-3fccb7902f43",
+      "title": "ベリーグッド・エンカウント",
+      "artist": "内田真礼",
+      "isrc": "JPPC02611389",
+      "releaseDate": "2026-07-12",
+      "spotifyUrl": "https://open.spotify.com/track/6sJyuQY2ZfwG2ZGIMA7ne5"
     }
   ]
 }

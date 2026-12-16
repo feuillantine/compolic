@@ -676,6 +676,30 @@
       "isrc": "JPPC02310049",
       "releaseDate": "2023-02-08",
       "spotifyUrl": ""
+    },
+    {
+      "id": "ffb1126b-e677-4f0d-81e5-05e20e52254d",
+      "title": "Despertar del SOL!",
+      "artist": "ソルル",
+      "isrc": "",
+      "releaseDate": "2021-05-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "88de918a-118f-4ffa-9c0b-dd275360c74c",
+      "title": "愚者の跳躍",
+      "artist": "古川慎",
+      "isrc": "JPI102001857",
+      "releaseDate": "2020-12-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "63538329-bfaf-4543-b6ac-d6b332a64fbf",
+      "title": "飛竜の騎士",
+      "artist": "TRUE",
+      "isrc": "JPI101600004",
+      "releaseDate": "2016-02-10",
+      "spotifyUrl": "https://open.spotify.com/track/7KsovjfJRODv8fsG9kVDeD"
     }
   ]
 }

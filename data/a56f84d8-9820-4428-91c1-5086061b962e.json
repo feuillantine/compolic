@@ -1164,6 +1164,46 @@
       "isrc": "JPA991500012",
       "releaseDate": "2015-03-25",
       "spotifyUrl": ""
+    },
+    {
+      "id": "7aab7a83-1ece-471b-8f37-07cf19fff53b",
+      "title": "☆☆☆☆☆☆☆☆＊＊＊＊＊",
+      "artist": "石濱翔",
+      "isrc": "",
+      "releaseDate": "2014-12-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "23037784-ff63-4847-aedf-43074f8405fe",
+      "title": "Blossom. (on vocal)",
+      "artist": "丹下桜",
+      "isrc": "",
+      "releaseDate": "2013-03-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "96fa801e-0498-4435-abd6-ce8f09270704",
+      "title": "LET'S GO GET U!",
+      "artist": "結",
+      "isrc": "",
+      "releaseDate": "2010-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "99e4a14a-cfe9-48b2-9d7b-78c1e2123564",
+      "title": "AIKATSU！× AIKATSU！ ～いちご ＆ あおい ＆ 蘭 Ver.～",
+      "artist": "わか",
+      "isrc": "JPI102603232",
+      "releaseDate": "2026-10-16",
+      "spotifyUrl": "https://open.spotify.com/track/1nySMh8LbvCQK9Hr5k0l38"
+    },
+    {
+      "id": "6191e365-aa37-4081-b400-baf4df857110",
+      "title": "ミライキャンバス",
+      "artist": "AiRBLUE",
+      "isrc": "JPPC02100867",
+      "releaseDate": "2021-04-21",
+      "spotifyUrl": ""
     }
   ]
 }

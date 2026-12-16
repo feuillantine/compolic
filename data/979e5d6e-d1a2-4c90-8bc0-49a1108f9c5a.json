@@ -81,6 +81,38 @@
       "isrc": "QT66P2694800",
       "releaseDate": "2026-06-15",
       "spotifyUrl": ""
+    },
+    {
+      "id": "4a1d5e54-2a94-487e-85ab-467e974bce63",
+      "title": "運命響同体",
+      "artist": "ONE LOVE ONE HEART",
+      "isrc": "JPB602603208",
+      "releaseDate": "2026-12-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9305796e-8282-45d7-b7b7-910783867d63",
+      "title": "メグリメグル",
+      "artist": "青木陽菜",
+      "isrc": "JPR562500279",
+      "releaseDate": "2025-10-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "16caa276-36d5-4196-945e-59d275de3cc4",
+      "title": "アンインストールちゅー",
+      "artist": "CANDY TUNE",
+      "isrc": "JPR842600119",
+      "releaseDate": "2026-08-14",
+      "spotifyUrl": "https://open.spotify.com/track/0evW6SjJPRWzxNqfBj1Y6E"
+    },
+    {
+      "id": "96152742-a8ca-4c2c-a391-94686ac46cfa",
+      "title": "薄明光線",
+      "artist": "新居歩美",
+      "isrc": "QT66R2624242",
+      "releaseDate": "2026-07-13",
+      "spotifyUrl": "https://open.spotify.com/track/0OMm9GvQ0mITXRbhzbWfWb"
     }
   ]
 }

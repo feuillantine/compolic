@@ -329,6 +329,30 @@
       "isrc": "",
       "releaseDate": "2026-06-26",
       "spotifyUrl": ""
+    },
+    {
+      "id": "feda8749-876b-483d-96c6-eeda5e25b86b",
+      "title": "集合論",
+      "artist": "高橋李依",
+      "isrc": "JPX402600052",
+      "releaseDate": "2026-11-08",
+      "spotifyUrl": "https://open.spotify.com/track/6tuIsHQctXDnBNqv6Dw4dO"
+    },
+    {
+      "id": "f6c1c62b-a181-48da-843e-b6a28cd46a3f",
+      "title": "Magic♡Happy",
+      "artist": "小倉唯",
+      "isrc": "JPCO02513210",
+      "releaseDate": "2025-08-15",
+      "spotifyUrl": "https://open.spotify.com/track/5vKly37cW5H8A3HTCSushk"
+    },
+    {
+      "id": "4d9336f3-5f48-4aca-8ca6-747a7250bd0d",
+      "title": "ぴ",
+      "artist": "ナナヲアカリ",
+      "isrc": "JPU902603483",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": "https://open.spotify.com/track/4MW6Ub6yhcptOm4rK8h9aH"
     }
   ]
 }

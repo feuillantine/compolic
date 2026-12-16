@@ -177,6 +177,46 @@
       "isrc": "",
       "releaseDate": "2019-10-27",
       "spotifyUrl": ""
+    },
+    {
+      "id": "dd4eef34-67ed-47ec-a31b-110b92718ec4",
+      "title": "サキミダレアッパレード♪",
+      "artist": "さくらみこ",
+      "isrc": "JPA3C2600190",
+      "releaseDate": "2026-08-02",
+      "spotifyUrl": "https://open.spotify.com/track/27KKiHlfgFRBc8rxcUd0ms"
+    },
+    {
+      "id": "fc9db871-6f96-4150-95ba-4e4944665eb2",
+      "title": "サンキュードロップキック！",
+      "artist": "邪神ちゃん",
+      "isrc": "QMDA62131336",
+      "releaseDate": "2021-10-03",
+      "spotifyUrl": "https://open.spotify.com/track/620sooR6cxkJvzZVDOr5du"
+    },
+    {
+      "id": "018a82a3-5ca3-416b-ad1e-1b0e5cfe0d2f",
+      "title": "服従しないわよ〜ん♡",
+      "artist": "キノシタ",
+      "isrc": "JP92Q2601509",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": "https://open.spotify.com/track/7GJ9YiqnzlGiYJjw5ybRLs"
+    },
+    {
+      "id": "c5ae093e-2514-4020-b9e1-2d832e5f2bf3",
+      "title": "テルミーアンサー",
+      "artist": "キノシタ",
+      "isrc": "",
+      "releaseDate": "2021-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4a4048c5-5eb9-4ff9-a048-1090c3d464c3",
+      "title": "ウナナイト☆ディスコ (SUGAR)",
+      "artist": "kinoshita",
+      "isrc": "CBFWW2600024",
+      "releaseDate": "2026-10-16",
+      "spotifyUrl": "https://open.spotify.com/track/7fyYYbRyj2feIAjOKbHp46"
     }
   ]
 }

@@ -865,6 +865,62 @@
       "isrc": "JPR502600664",
       "releaseDate": "2026-02-22",
       "spotifyUrl": ""
+    },
+    {
+      "id": "5286bea2-eb78-4ea5-b152-ab9d8364f467",
+      "title": "くままっぷ",
+      "artist": "harmoe",
+      "isrc": "JPPC02611396",
+      "releaseDate": "2026-07-22",
+      "spotifyUrl": "https://open.spotify.com/track/2YUUmK2XbvjFWHfTsPVZtJ"
+    },
+    {
+      "id": "99a6c501-7035-4c9d-b1ca-fbe01c6c6918",
+      "title": "びびなつFEVER!",
+      "artist": "CANDY TUNE",
+      "isrc": "JPR842600138",
+      "releaseDate": "2026-08-14",
+      "spotifyUrl": "https://open.spotify.com/track/0woYYnTFFXRwNBWZZO5vP8"
+    },
+    {
+      "id": "94032fcf-56f1-4cc4-9806-03ff92a75ec3",
+      "title": "大優勝!!",
+      "artist": "Märmi",
+      "isrc": "",
+      "releaseDate": "2026-07-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9c563dd1-cc0e-41bd-992a-97f449b49ee3",
+      "title": "Toi Toi Toi",
+      "artist": "Toi Toi Toi",
+      "isrc": "JPR842500164",
+      "releaseDate": "2025-10-22",
+      "spotifyUrl": "https://open.spotify.com/track/1TumY7KEWWa9PQ4Y7zgARM"
+    },
+    {
+      "id": "1b029f84-205e-4058-ba08-c5ebb8849d9c",
+      "title": "君と真夏のぱーてぃたいむ!!",
+      "artist": "#Mooove!",
+      "isrc": "JPV752512365",
+      "releaseDate": "2026-07-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d1b7ead6-814a-4c45-982b-7c47c3ccc4c1",
+      "title": "神かわいい",
+      "artist": "初星学園",
+      "isrc": "JPX832600984",
+      "releaseDate": "2026-09-06",
+      "spotifyUrl": "https://open.spotify.com/track/4CRvdkgTCTMNRHXQ8hiqxG"
+    },
+    {
+      "id": "02b01b79-79f0-4bd1-949b-da71366d9a6c",
+      "title": "推したら引けない恋でした",
+      "artist": "KoZMy",
+      "isrc": "JPA3C2600338",
+      "releaseDate": "2026-11-01",
+      "spotifyUrl": "https://open.spotify.com/track/1muhpmzALJWbIzMTZTfYK5"
     }
   ]
 }

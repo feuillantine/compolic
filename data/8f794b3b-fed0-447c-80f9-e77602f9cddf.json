@@ -417,6 +417,30 @@
       "isrc": "",
       "releaseDate": "2026-06-19",
       "spotifyUrl": ""
+    },
+    {
+      "id": "8767f580-2c76-4909-89aa-a0038fec1e4a",
+      "title": "みりかる☆ファンタジー",
+      "artist": "古川未鈴",
+      "isrc": "JPK631102109",
+      "releaseDate": "2010-03-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f3424f25-b0ce-43d6-a3d3-92ad7b62c55a",
+      "title": "オトメトリック",
+      "artist": "古川未鈴",
+      "isrc": "",
+      "releaseDate": "2010-03-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d4527be9-7854-40d3-a268-9b3872ddd3b0",
+      "title": "True Path",
+      "artist": "小倉唯",
+      "isrc": "JPCO02519010",
+      "releaseDate": "2025-11-25",
+      "spotifyUrl": ""
     }
   ]
 }

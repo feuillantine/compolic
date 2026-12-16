@@ -329,6 +329,78 @@
       "isrc": "JPQ461500527",
       "releaseDate": "2016-02-03",
       "spotifyUrl": "https://open.spotify.com/track/6ZSVXLOQV31RY9BE4gwHne"
+    },
+    {
+      "id": "bd6b12d1-e66d-4b23-a6b7-0e3d54eb4ac5",
+      "title": "帰ろうよ",
+      "artist": "青山吉能",
+      "isrc": "JPTE02500920",
+      "releaseDate": "2025-04-30",
+      "spotifyUrl": "https://open.spotify.com/track/3v5Aq8fWfMzqQYt93CTYdn"
+    },
+    {
+      "id": "1e829c5a-67c7-4517-868d-e5216bb56aa5",
+      "title": "eve",
+      "artist": "早見沙織",
+      "isrc": "JPQ461600663",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ab766976-3d53-4cf0-a34d-9c0b3f8c95d9",
+      "title": "夜明け寸前のシンフォニー",
+      "artist": "聖ビジュアル女学院合唱部",
+      "isrc": "",
+      "releaseDate": "2011-03-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "603cc566-ea76-40f6-a5c7-a13518c67350",
+      "title": "雨の水平線",
+      "artist": "早見沙織",
+      "isrc": "JPQ461600661",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "536ce2e8-e0a6-4b59-813e-30a5cc3d79eb",
+      "title": "七色",
+      "artist": "清浦夏実",
+      "isrc": "JPG750900906",
+      "releaseDate": "2010-02-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d9eb081d-802f-4ece-bd03-16e6cabfc0a6",
+      "title": "where we are",
+      "artist": "早見沙織",
+      "isrc": "JPQ461600678",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "44876cdf-062c-4597-9c4c-c938fe830102",
+      "title": "約束のリボン",
+      "artist": "ユリン・ルシェル",
+      "isrc": "",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3cdb9fcb-eb99-4893-ac6b-d62140bc76ea",
+      "title": "ナイススパイス研究会",
+      "artist": "園田智代子",
+      "isrc": "JPI102602328",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ca7f0113-33f3-4b3b-936c-5d8506622007",
+      "title": "星になって –ENCORE-",
+      "artist": "早見沙織",
+      "isrc": "JPQ461600682",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
     }
   ]
 }

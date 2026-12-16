@@ -1,7 +1,6 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { Command } from 'commander';
-import { sleep } from '@/utils/sleep';
 import { getTracksCommand } from './get-tracks';
 
 export const updateTracksCommand = new Command('update-tracks')
@@ -9,7 +8,6 @@ export const updateTracksCommand = new Command('update-tracks')
   .option('--update-missing', 'spotifyUrlが空の既存トラックを更新します')
   .action(async (options) => {
     const DATA_DIR = 'data';
-    const FETCH_INTERVAL_MS = 2_000;
 
     const files = (await fs.readdir(DATA_DIR)).filter((file) => file.endsWith('.json'));
     for (const file of files) {
@@ -20,9 +18,8 @@ export const updateTracksCommand = new Command('update-tracks')
           args.push('--update-missing');
         }
         await getTracksCommand.parseAsync(args, { from: 'user' });
-      } catch {
-        // 失敗を許容
+      } catch (e) {
+        console.error(`楽曲取得に失敗しました（ID: ${artistId}）:`, e);
       }
-      await sleep(FETCH_INTERVAL_MS);
     }
   });

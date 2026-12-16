@@ -2521,6 +2521,22 @@
       "isrc": "",
       "releaseDate": "2010-01-07",
       "spotifyUrl": ""
+    },
+    {
+      "id": "1d549c9e-a77f-49b4-b51e-4363261e530b",
+      "title": "Never say never",
+      "artist": "カンノユウキ",
+      "isrc": "",
+      "releaseDate": "2013-06-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3c1af2f0-50d7-4615-bd88-471ad8726e7c",
+      "title": "優しさの雫",
+      "artist": "レヴィアタン",
+      "isrc": "",
+      "releaseDate": "2013-06-26",
+      "spotifyUrl": ""
     }
   ]
 }

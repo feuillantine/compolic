@@ -545,6 +545,30 @@
       "isrc": "",
       "releaseDate": "2026-06-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "9e387cac-4a40-49f0-826f-da4442634785",
+      "title": "KIRA YA FLY HIGH",
+      "artist": "It's your サイダー",
+      "isrc": "JPTE02204300",
+      "releaseDate": "2022-08-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6f46cecb-f70b-4a68-b253-41a839b8fe53",
+      "title": "Dance in Wonderland",
+      "artist": "LizNoir",
+      "isrc": "",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "338c18a3-29db-4d3c-9cb6-d3eb74b642a6",
+      "title": "ユメシロップサイダー",
+      "artist": "It's your サイダー",
+      "isrc": "JPTE02204310",
+      "releaseDate": "2022-08-31",
+      "spotifyUrl": ""
     }
   ]
 }

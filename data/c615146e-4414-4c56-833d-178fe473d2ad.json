@@ -1505,6 +1505,30 @@
       "isrc": "JPTE01605270",
       "releaseDate": "2016-08-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "710e849a-639e-4287-80af-9db7056bbdb4",
+      "title": "Diamond Dust",
+      "artist": "Sizuk",
+      "isrc": "JPPC02612320",
+      "releaseDate": "2026-10-09",
+      "spotifyUrl": "https://open.spotify.com/track/2NxDnsInDgP4DuqeCTQ6wb"
+    },
+    {
+      "id": "22dc488b-acdb-4e44-a433-d502b0467f17",
+      "title": "月の季節",
+      "artist": "岡咲美保",
+      "isrc": "JPKI02512732",
+      "releaseDate": "2025-07-02",
+      "spotifyUrl": "https://open.spotify.com/track/5CFNWFOmOoq3F3BOctcFmM"
+    },
+    {
+      "id": "a7840fe5-5e00-4bd1-9fe9-c85b00f208ab",
+      "title": "名もなきヒーロー",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN901901500",
+      "releaseDate": "2019-10-09",
+      "spotifyUrl": "https://open.spotify.com/track/0DG0AJC5FS8WJEkK6YrSBA"
     }
   ]
 }

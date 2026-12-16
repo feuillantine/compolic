@@ -708,6 +708,46 @@
       "isrc": "JPX302139060",
       "releaseDate": "2021-12-03",
       "spotifyUrl": ""
+    },
+    {
+      "id": "c8ed6d2f-ad52-4ad6-ac12-6e5cd2d4af69",
+      "title": "八月と青とラムネ",
+      "artist": "Endorfin.",
+      "isrc": "JPR502602283",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "727d603f-fa26-41a2-9d7e-316f2adf9b1b",
+      "title": "サマーエンディング",
+      "artist": "Endorfin.",
+      "isrc": "JPR502602285",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "60fb22eb-62e5-4aae-b0ee-8175d853ae37",
+      "title": "シーグリアム",
+      "artist": "藍月なくる",
+      "isrc": "QT66T2617168",
+      "releaseDate": "2026-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1c1db976-c19f-4ab1-ad1d-7c5d959ca42a",
+      "title": "ハルラ",
+      "artist": "Endorfin.",
+      "isrc": "JPR502602282",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5f290129-565d-4b3e-ba4c-7fde4109ba1e",
+      "title": "太陽のない夏みたいな僕を",
+      "artist": "Endorfin.",
+      "isrc": "JPR502602281",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
     }
   ]
 }

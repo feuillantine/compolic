@@ -889,6 +889,46 @@
       "isrc": "",
       "releaseDate": "2026-05-27",
       "spotifyUrl": ""
+    },
+    {
+      "id": "3343511d-5bb3-4461-9b90-da8129b82aa0",
+      "title": "BEST OF MY LIFE",
+      "artist": "増井優花",
+      "isrc": "JPD602600206",
+      "releaseDate": "2026-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f0009f63-c954-4814-b4db-c137dae46dd1",
+      "title": "The other side of the mirror",
+      "artist": "静香",
+      "isrc": "JPI102602462",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "055e5e28-c72b-4002-bc15-055d87d54adc",
+      "title": "Rainbow The Daydream",
+      "artist": "TRUE",
+      "isrc": "JPI101700071",
+      "releaseDate": "2017-02-22",
+      "spotifyUrl": "https://open.spotify.com/track/479DPufgYfXe9P1kkQGlG4"
+    },
+    {
+      "id": "83ca4e2d-0689-4b95-b456-93169f0d8112",
+      "title": "錆びついた胸に一雫の心を",
+      "artist": "猫足蕾",
+      "isrc": "JPI102600507",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b6c18c77-21fc-4b4d-813b-afb9698fac5a",
+      "title": "雨晴れMake up",
+      "artist": "前橋ウィッチーズ",
+      "isrc": "JPI102602436",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": "https://open.spotify.com/track/4hLgWSegtXLiAH0wisXRiW"
     }
   ]
 }

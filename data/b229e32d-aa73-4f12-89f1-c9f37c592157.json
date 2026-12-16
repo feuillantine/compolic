@@ -265,6 +265,70 @@
       "isrc": "JPI102203178",
       "releaseDate": "2023-02-15",
       "spotifyUrl": "https://open.spotify.com/track/4pX6yPWobX7qSYxlHHyq8E"
+    },
+    {
+      "id": "4b7a9883-86ec-499c-a7ca-c123130a82ee",
+      "title": "暗澹no経路",
+      "artist": "Oliver Good",
+      "isrc": "JPA842100615",
+      "releaseDate": "2021-06-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "97b6ab13-1740-4d5f-b79b-adea4cb0de6f",
+      "title": "欺瞞&記憶",
+      "artist": "Oliver Good",
+      "isrc": "JPA842302843",
+      "releaseDate": "2024-01-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ecb15560-3b74-4600-adb1-8a9649a5bb11",
+      "title": "Star Descent (arrange)",
+      "artist": "PROJECT EVE BAND",
+      "isrc": "KRB472502826",
+      "releaseDate": "2025-09-24",
+      "spotifyUrl": "https://open.spotify.com/track/65SVMxOUK7Lhwlwz3PvoI0"
+    },
+    {
+      "id": "11ff593d-cee8-43ab-8a7c-83060b37fd95",
+      "title": "Flooded Commercial Sector (trio)",
+      "artist": "PROJECT EVE BAND",
+      "isrc": "KRB472502820",
+      "releaseDate": "2025-09-24",
+      "spotifyUrl": "https://open.spotify.com/track/3EyknlmQ66G43tIKbMR4fZ"
+    },
+    {
+      "id": "c575782e-ed48-4cb3-8565-5b7ae88d40da",
+      "title": "胎動to揺籃",
+      "artist": "Oliver Good",
+      "isrc": "JPA842100611",
+      "releaseDate": "2021-06-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cd66a323-592d-4136-968c-b2d62eb458ac",
+      "title": "憤怒no末路",
+      "artist": "Oliver Good",
+      "isrc": "JPA842100613",
+      "releaseDate": "2021-06-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d5f42c24-d066-4e32-ab15-48b7f2316edc",
+      "title": "期待&迷路",
+      "artist": "Oliver Good",
+      "isrc": "JPA842302844",
+      "releaseDate": "2024-01-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "717356d6-1cbf-4b14-a666-304ee8766ba3",
+      "title": "光耀no迷路",
+      "artist": "Oliver Good",
+      "isrc": "JPA842100612",
+      "releaseDate": "2021-06-23",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -9,7 +9,6 @@ import {
   type Recording,
   type RecordingRelation,
 } from '@/utils/music-brainz';
-import { sleep } from '@/utils/sleep';
 import { convertRomajiToKatakana } from '@/utils/string';
 import type { ComposerData, ComposerTrack } from '../types/composer-data';
 
@@ -20,7 +19,6 @@ export const getTracksCommand = new Command('get-tracks')
   .option('--update-missing', 'spotifyUrlが空の既存トラックを更新します')
   .action(async (options) => {
     const DATA_DIR = 'data';
-    const FETCH_INTERVAL_MS = 1_200;
 
     // ------------------------------------------------------------
     // オプション相関チェック
@@ -191,8 +189,6 @@ export const getTracksCommand = new Command('get-tracks')
         savedTrackIds.add(recordingId);
         console.log(`追加： ${recording.title}`);
       }
-
-      await sleep(FETCH_INTERVAL_MS);
     }
 
     // ------------------------------------------------------------

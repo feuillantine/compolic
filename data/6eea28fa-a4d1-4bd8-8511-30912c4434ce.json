@@ -377,6 +377,30 @@
       "isrc": "JPJ222101632",
       "releaseDate": "2021-06-09",
       "spotifyUrl": ""
+    },
+    {
+      "id": "4e6d35fd-2a71-40d2-adc3-bf975d24c9e5",
+      "title": "Find It",
+      "artist": "HOLOSTARS",
+      "isrc": "",
+      "releaseDate": "2022-06-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c1203417-705e-4f24-a288-f43398e0ed89",
+      "title": "ナイワ",
+      "artist": "初星学園",
+      "isrc": "JPX832500595",
+      "releaseDate": "2025-09-11",
+      "spotifyUrl": "https://open.spotify.com/track/1c3ycRtEphamyDYvD0q3wQ"
+    },
+    {
+      "id": "0f41fcbf-7a93-4b8b-b67f-6f0092ab8264",
+      "title": "We are the HOLOSTARS!!",
+      "artist": "HOLOSTARS",
+      "isrc": "",
+      "releaseDate": "2023-11-06",
+      "spotifyUrl": ""
     }
   ]
 }

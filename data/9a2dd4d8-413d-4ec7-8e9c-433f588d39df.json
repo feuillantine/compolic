@@ -308,6 +308,22 @@
       "isrc": "TCJPT2257621",
       "releaseDate": "2022-11-01",
       "spotifyUrl": "https://open.spotify.com/track/2EId3YGVDAbROdf7ewoq8l"
+    },
+    {
+      "id": "10ad6500-4fe5-4623-891a-d2fad959c62b",
+      "title": "Perfect Loop (short version)",
+      "artist": "Swinging Popsicle",
+      "isrc": "",
+      "releaseDate": "2009-07-03",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "69b9a596-d832-410c-8168-72e1332cce89",
+      "title": "(a)SLOW STAR",
+      "artist": "Swinging Popsicle",
+      "isrc": "",
+      "releaseDate": "2008-11-07",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -241,6 +241,22 @@
       "isrc": "QT66M2659590",
       "releaseDate": "2026-04-26",
       "spotifyUrl": "https://open.spotify.com/track/4AM5WpCtfRAxZxcBQlEseB"
+    },
+    {
+      "id": "51e74f62-4276-4fe2-ab34-501681c2ec2d",
+      "title": "happy end",
+      "artist": "繭糸",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "67bf74ac-d7dd-4386-b90c-a160f57cd28d",
+      "title": "あまのじゃくパレット",
+      "artist": "乃花こより",
+      "isrc": "QT66W2672707",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
     }
   ]
 }

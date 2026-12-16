@@ -1692,6 +1692,46 @@
       "isrc": "",
       "releaseDate": "2026-07-08",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2bf7afe0-a0af-4e9f-9078-81c208f839f9",
+      "title": "as trailer",
+      "artist": "愛生まばゆ",
+      "isrc": "JPE302501485",
+      "releaseDate": "2025-11-18",
+      "spotifyUrl": "https://open.spotify.com/track/1FyMNv9Tz85Qy2Adfy5EOS"
+    },
+    {
+      "id": "6dea9635-638e-4439-b3a3-05e6d471bba4",
+      "title": "SING ALONeG",
+      "artist": "水無瀬小糸",
+      "isrc": "JPI101600443",
+      "releaseDate": "2016-04-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "03ab2d07-3316-429c-a517-68ae22f08e45",
+      "title": "PRIDE OF WHITE",
+      "artist": "ウルフ・エニアクル",
+      "isrc": "",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "79a7b817-7bc3-407e-934e-be4faf8b7f1b",
+      "title": "ultramarine",
+      "artist": "アンジェリーナ゠クドウ゠シールズ",
+      "isrc": "",
+      "releaseDate": "2021-04-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1711d557-4349-4869-9652-ac7ece4bfe01",
+      "title": "COMPRESSION :[",
+      "artist": "内田真礼",
+      "isrc": "JPPC02612277",
+      "releaseDate": "2026-09-28",
+      "spotifyUrl": "https://open.spotify.com/track/5X5LtmBt04QQsJV4Cn8QBu"
     }
   ]
 }

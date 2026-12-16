@@ -361,6 +361,22 @@
       "isrc": "JPI102601615",
       "releaseDate": "2026-07-01",
       "spotifyUrl": "https://open.spotify.com/track/1zIJj1OEEyK5pmSKhYOhwG"
+    },
+    {
+      "id": "b81935d1-aa25-43a4-b030-65ca10c6d9f4",
+      "title": "ともだちごっこ",
+      "artist": "岡咲美保",
+      "isrc": "JPKI02518749",
+      "releaseDate": "2026-02-25",
+      "spotifyUrl": "https://open.spotify.com/track/7dcCu2Qnzqm1ZNwgUj5SvN"
+    },
+    {
+      "id": "1622d235-7e96-4207-842f-5b1791261051",
+      "title": "一生青春、一生胸キュン",
+      "artist": "超ときめき♡宣伝部",
+      "isrc": "JPB602602391",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": ""
     }
   ]
 }

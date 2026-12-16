@@ -433,6 +433,78 @@
       "isrc": "JPI102601686",
       "releaseDate": "2026-07-06",
       "spotifyUrl": "https://open.spotify.com/track/7DBcVq8htpXQZQB1RScYtb"
+    },
+    {
+      "id": "e00a72ed-e328-4038-a63a-cb6291aa3d49",
+      "title": "Arcadia Rumble ~Heating Up~",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ddb49ec0-f70d-49ef-92d7-6cef122c792d",
+      "title": "デレパの神曲",
+      "artist": "原紗友里",
+      "isrc": "JPCO02621590",
+      "releaseDate": "2026-11-25",
+      "spotifyUrl": "https://open.spotify.com/track/63ar7wGIZWJTWiWl7lbcyi"
+    },
+    {
+      "id": "5a31eea8-a8f6-4774-bf95-82d7ed2f1f16",
+      "title": "Title Menu Overture (Original)",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d116d97e-dc00-4873-b552-d4cb87e51b40",
+      "title": "Arcadia Rumble ~It Begins~",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bdde2155-72a5-4600-a345-43a51c951deb",
+      "title": "でれぱ 拾年の宴",
+      "artist": "原紗友里",
+      "isrc": "JPCO02621570",
+      "releaseDate": "2026-11-25",
+      "spotifyUrl": "https://open.spotify.com/track/0YhzaWztXLHCUCGLDdwgIz"
+    },
+    {
+      "id": "4db86af6-67ca-4f10-bfd4-e5a717eb19fe",
+      "title": "Welcome to Battle Arcadia",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e44402e1-ef17-45dd-b062-497590ccf201",
+      "title": "SYMPHONY",
+      "artist": "天海春香",
+      "isrc": "JPX832601374",
+      "releaseDate": "2026-10-29",
+      "spotifyUrl": "https://open.spotify.com/track/2KQNqTfHP1jXrhXZ2vkXh8"
+    },
+    {
+      "id": "9b88876c-4702-489b-97e8-a043a07fcd90",
+      "title": "Title Menu Overture (Arranged)",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c34b9b5f-589e-4945-ba61-49671cea6e79",
+      "title": "Arcadia Rumble ~Final Showdown~",
+      "artist": "Shunsuke Takizawa",
+      "isrc": "",
+      "releaseDate": "2026-08-28",
+      "spotifyUrl": ""
     }
   ]
 }

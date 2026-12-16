@@ -412,6 +412,22 @@
       "isrc": "",
       "releaseDate": "2026-06-25",
       "spotifyUrl": ""
+    },
+    {
+      "id": "eeb3bb04-c17b-426f-8526-f04ecb266884",
+      "title": "NAI NAI GIRL’S PRIDE",
+      "artist": "健屋花那",
+      "isrc": "JPY252300097",
+      "releaseDate": "2023-07-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "65cc930c-2d7f-4637-95d8-2e25b2df8124",
+      "title": "盛ってけ！テイワット",
+      "artist": "HoYoFair",
+      "isrc": "QZFZ62410813",
+      "releaseDate": "2024-01-25",
+      "spotifyUrl": ""
     }
   ]
 }

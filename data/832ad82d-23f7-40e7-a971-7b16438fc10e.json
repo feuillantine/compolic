@@ -801,6 +801,78 @@
       "isrc": "",
       "releaseDate": "2026-06-19",
       "spotifyUrl": ""
+    },
+    {
+      "id": "b69bfda8-a278-470f-a288-87d2f1c72acf",
+      "title": "Tokyo Gals",
+      "artist": "野口衣織",
+      "isrc": "JPU902602177",
+      "releaseDate": "2026-09-02",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e0a541fa-a357-4914-8ed9-d4821220014f",
+      "title": "Paradox",
+      "artist": "浅倉透",
+      "isrc": "JPI102602356",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "46536607-ddeb-42e6-b8aa-55fe21fb5511",
+      "title": "もしも「カワイイ」が世界からなくなっても",
+      "artist": "輿水幸子",
+      "isrc": "JPCO02519150",
+      "releaseDate": "2026-07-24",
+      "spotifyUrl": "https://open.spotify.com/track/4Q5M3xFFTByL1ATY2hWv7m"
+    },
+    {
+      "id": "fc2479f0-dcaa-4aef-83c7-0eec6a13e873",
+      "title": "DESTRUCTION",
+      "artist": "リップル",
+      "isrc": "JPVI01633830",
+      "releaseDate": "2016-11-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d203629b-3974-4fb5-a0cb-f834b408b68e",
+      "title": "MASQUERADE",
+      "artist": "SERRA",
+      "isrc": "QT66U2616804",
+      "releaseDate": "2026-09-25",
+      "spotifyUrl": "https://open.spotify.com/track/4uIPYPGT4eXsbg4IqfkVAJ"
+    },
+    {
+      "id": "832c2c2c-f749-41bd-9b41-2f9afd38b201",
+      "title": "Salvation",
+      "artist": "篠崎あやと",
+      "isrc": "JPU902602186",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5090c49f-5e00-4796-b39a-899508c9b335",
+      "title": "Hidden Route",
+      "artist": "篠崎あやと",
+      "isrc": "JPU902602185",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2f8bf278-bb94-46ce-893b-47086d2ddde3",
+      "title": "OVERLAY OF HOPES",
+      "artist": "シャイニーカラーズ",
+      "isrc": "JPI102603228",
+      "releaseDate": "2026-11-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ee70b758-7f3a-4cc7-974f-ca85ca5f68fe",
+      "title": "ヒカリ",
+      "artist": "安田レイ",
+      "isrc": "JPU902602187",
+      "releaseDate": "2026-09-23",
+      "spotifyUrl": ""
     }
   ]
 }

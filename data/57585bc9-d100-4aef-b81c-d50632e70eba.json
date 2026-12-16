@@ -1361,6 +1361,22 @@
       "isrc": "JPPC02511681",
       "releaseDate": "2025-10-05",
       "spotifyUrl": ""
+    },
+    {
+      "id": "ae35c683-be24-421d-8b36-b15ab173d2f4",
+      "title": "Unsung ballad",
+      "artist": "TRUE",
+      "isrc": "JPI102402489",
+      "releaseDate": "2025-01-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3602fb45-ee5a-4d24-bbaf-128e7dd59f53",
+      "title": "Eclat",
+      "artist": "進藤あまね",
+      "isrc": "JPR562600457",
+      "releaseDate": "2026-11-30",
+      "spotifyUrl": ""
     }
   ]
 }

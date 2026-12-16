@@ -209,6 +209,54 @@
       "isrc": "JPVI02302768",
       "releaseDate": "2023-08-30",
       "spotifyUrl": ""
+    },
+    {
+      "id": "af6c7b9b-f9d9-4243-897d-67dbc7f1450d",
+      "title": "世点彩",
+      "artist": "MyGO!!!!!",
+      "isrc": "JPR562600250",
+      "releaseDate": "2026-11-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d91c33d3-a819-4800-adfc-d99d27660c7d",
+      "title": "MUSIC",
+      "artist": "TRUE",
+      "isrc": "JPI102101587",
+      "releaseDate": "2021-08-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2738cd11-f58e-465d-a39a-ad3c27c1b28e",
+      "title": "迷況指漱",
+      "artist": "MyGO!!!!!",
+      "isrc": "JPR562600251",
+      "releaseDate": "2026-11-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6330ae6e-a141-4ca8-8f15-e93af974976d",
+      "title": "クローバー",
+      "artist": "杜野凛世",
+      "isrc": "JPI102501071",
+      "releaseDate": "2025-06-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7046c745-17e6-44de-aed7-1ed41e87cc95",
+      "title": "Fortune World",
+      "artist": "Toi Toi Toi",
+      "isrc": "",
+      "releaseDate": "2025-10-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7e890825-6d44-4a10-9bea-b1f029b2f793",
+      "title": "夢の匂い",
+      "artist": "久保史緒里",
+      "isrc": "JPU902503968",
+      "releaseDate": "2025-11-26",
+      "spotifyUrl": "https://open.spotify.com/track/3d4Q7fXf8RQlyIv6aQfa12"
     }
   ]
 }

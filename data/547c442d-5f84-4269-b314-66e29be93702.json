@@ -145,6 +145,46 @@
       "isrc": "JPKI01913954",
       "releaseDate": "2020-06-17",
       "spotifyUrl": ""
+    },
+    {
+      "id": "9e39951d-e84b-44fc-8e15-46eddd524928",
+      "title": "ミカガミ・ラビリンス",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01701413",
+      "releaseDate": "2017-08-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6c11e362-dd9e-4aa1-9755-5b7088ad58b0",
+      "title": "私が私を燃やす理由",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01702582",
+      "releaseDate": "2017-12-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ac4edf66-7565-4590-8e50-e2a4627d8a93",
+      "title": "那由多不可思議ソウルライブツイスター",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01602560",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "468ebb2d-506e-4dc0-a73f-805708a8eb22",
+      "title": "パレードは続く",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01701412",
+      "releaseDate": "2017-08-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a4f62c01-f353-4754-b717-090e3f52ab0d",
+      "title": "謎から謎めくMystery",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01602561",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
     }
   ]
 }

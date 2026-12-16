@@ -321,6 +321,30 @@
       "isrc": "JPTE01605220",
       "releaseDate": "2016-08-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "e9e2c93c-bfc4-4390-a78a-98a6618b06a6",
+      "title": "Be-witched",
+      "artist": "有栖川夏葉",
+      "isrc": "JPI102602336",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5aea5288-1e3a-4ebf-a01a-036aef19fe9a",
+      "title": "不純矛盾",
+      "artist": "Blue Journey",
+      "isrc": "JPPO02302235",
+      "releaseDate": "2023-09-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b8a213d8-cd50-417b-b7bc-e04c996beb99",
+      "title": "Denshin!",
+      "artist": "澄原サトカ",
+      "isrc": "JPA841800883",
+      "releaseDate": "2018-08-17",
+      "spotifyUrl": ""
     }
   ]
 }

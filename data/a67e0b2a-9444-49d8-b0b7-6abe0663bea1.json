@@ -89,6 +89,46 @@
       "isrc": "JPA3C2600128",
       "releaseDate": "2026-07-12",
       "spotifyUrl": ""
+    },
+    {
+      "id": "5db06239-d2eb-4128-976e-f0e8b855338e",
+      "title": "Answer In The Question",
+      "artist": "Jon Underdown",
+      "isrc": "",
+      "releaseDate": "2026-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2e64d718-8f3d-4971-a786-c5a1645df560",
+      "title": "My Blue Sky Home",
+      "artist": "Jon Underdown",
+      "isrc": "JPX832601469",
+      "releaseDate": "2026-09-29",
+      "spotifyUrl": "https://open.spotify.com/track/6l8M2ZYa1uG7gtmefdKZve"
+    },
+    {
+      "id": "0478a922-bc43-4262-bbe0-bc55f8123db6",
+      "title": "Times Are Changing",
+      "artist": "Jon Underdown",
+      "isrc": "JPX832601467",
+      "releaseDate": "2026-09-29",
+      "spotifyUrl": "https://open.spotify.com/track/7qkFtMp0ni8ycKm3YGNFQe"
+    },
+    {
+      "id": "6e84afc4-ce63-4ae8-8f2c-43f0f4058325",
+      "title": "バベル -ゆよゆっぺ Remix-",
+      "artist": "ゆよゆっぺ",
+      "isrc": "JPCO02519600",
+      "releaseDate": "2025-11-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "896fa986-884b-4bcb-9958-dea90a8491a6",
+      "title": "My Last Stand",
+      "artist": "Robbie Wyckoff",
+      "isrc": "JPX832004023",
+      "releaseDate": "2024-01-26",
+      "spotifyUrl": ""
     }
   ]
 }

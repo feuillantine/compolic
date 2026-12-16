@@ -217,6 +217,30 @@
       "isrc": "JPR502600664",
       "releaseDate": "2026-02-22",
       "spotifyUrl": ""
+    },
+    {
+      "id": "5286bea2-eb78-4ea5-b152-ab9d8364f467",
+      "title": "くままっぷ",
+      "artist": "harmoe",
+      "isrc": "JPPC02611396",
+      "releaseDate": "2026-07-22",
+      "spotifyUrl": "https://open.spotify.com/track/2YUUmK2XbvjFWHfTsPVZtJ"
+    },
+    {
+      "id": "edff868d-f9f1-4331-a644-a9a3c9812151",
+      "title": "マイサスティナー",
+      "artist": "AiRBLUE",
+      "isrc": "JPPC02100870",
+      "releaseDate": "2021-04-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d931ea48-1a55-4ffb-b720-57ebc30ca57c",
+      "title": "さよならレディーメイド",
+      "artist": "AiRBLUE",
+      "isrc": "JPPC01901836",
+      "releaseDate": "2019-11-27",
+      "spotifyUrl": ""
     }
   ]
 }

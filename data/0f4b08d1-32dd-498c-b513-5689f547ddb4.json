@@ -1585,6 +1585,62 @@
       "isrc": "",
       "releaseDate": "2026-04-25",
       "spotifyUrl": ""
+    },
+    {
+      "id": "3a26e6dd-1003-4f76-b61d-227ca1a5bd4c",
+      "title": "ERiCa",
+      "artist": "YURiCa/花たん",
+      "isrc": "JPT361600067",
+      "releaseDate": "2016-11-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cf9e7123-fe61-498a-a8d8-0fe9bb0e20aa",
+      "title": "Flower Rail",
+      "artist": "YURiCa/花たん",
+      "isrc": "JPT361500055",
+      "releaseDate": "2015-10-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5f519d67-d641-45af-992d-513a06249b07",
+      "title": "PSYCHIC IGNITION",
+      "artist": "YURiCa/花たん",
+      "isrc": "",
+      "releaseDate": "2014-09-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "323edf1d-c0b4-4d84-82a3-e0a879c4b672",
+      "title": "スマイリーキャロル",
+      "artist": "ハロー、ハッピーワールド！",
+      "isrc": "JPR562500304",
+      "releaseDate": "2025-12-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ce5076b2-b47a-4536-ab6f-7526e63885ea",
+      "title": "冷たいぬくもり",
+      "artist": "YURiCa/花たん",
+      "isrc": "",
+      "releaseDate": "2014-09-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "05c3c07d-a2b6-4d09-b346-88e9e102efe9",
+      "title": "泡沫の砦",
+      "artist": "YURiCa/花たん",
+      "isrc": "",
+      "releaseDate": "2014-09-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b7d466b1-38c4-4be4-ae3e-362f38ce0d47",
+      "title": "レプリカ",
+      "artist": "YURiCa/花たん",
+      "isrc": "",
+      "releaseDate": "2014-09-24",
+      "spotifyUrl": ""
     }
   ]
 }

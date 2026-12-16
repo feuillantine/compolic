@@ -161,6 +161,78 @@
       "isrc": "JP92Y2606257",
       "releaseDate": "2026-05-18",
       "spotifyUrl": "https://open.spotify.com/track/60tIfUwlveC97dbHIJkIdg"
+    },
+    {
+      "id": "410bebb5-46ed-4294-a0b9-27d8493677f3",
+      "title": "Charming☆Happy☆Star",
+      "artist": "なみぐる",
+      "isrc": "QT66N2655856",
+      "releaseDate": "2026-04-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fc3da76b-2bed-410c-be5f-94023bcfbf6c",
+      "title": "腰痛持ち、4つ打ち",
+      "artist": "なみぐる",
+      "isrc": "TCJPF2568430",
+      "releaseDate": "2025-01-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e48c149d-9350-4b50-80aa-2a1839916f7f",
+      "title": "音成",
+      "artist": "なみぐる",
+      "isrc": "QT66N2655907",
+      "releaseDate": "2026-04-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2413220a-2547-4018-904c-7f0e8f599a56",
+      "title": "蟹っぽいな",
+      "artist": "なみぐる",
+      "isrc": "JP92Q2400039",
+      "releaseDate": "2024-01-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d709af80-658c-495a-8e5f-60b5b6d7b445",
+      "title": "うちゅうのかんづめ",
+      "artist": "なみぐる",
+      "isrc": "QT66N2655921",
+      "releaseDate": "2026-04-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c64ba737-5d98-449a-8ad6-fed59396158a",
+      "title": "チャイムが鳴ったらハッピー☆",
+      "artist": "なみぐる",
+      "isrc": "QT66N2655852",
+      "releaseDate": "2026-04-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b7671967-4a59-495f-8583-7faf80284464",
+      "title": "海苔☆パリパリ☆パリピポ",
+      "artist": "なみぐる",
+      "isrc": "QT66N2656047",
+      "releaseDate": "2026-04-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bf55c0d5-1e2b-4f01-b6c5-ed51abaf74e3",
+      "title": "シンセちゃん電機",
+      "artist": "テクノポップ・有機・シンセサイザーちゃん",
+      "isrc": "JPPO02604165",
+      "releaseDate": "2026-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "97ddf416-ae56-4af5-8037-6fd93821bc75",
+      "title": "とびだせ！わんだぴょい",
+      "artist": "なみぐる",
+      "isrc": "QT66K2675335",
+      "releaseDate": "2026-02-27",
+      "spotifyUrl": ""
     }
   ]
 }

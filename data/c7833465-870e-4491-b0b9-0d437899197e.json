@@ -1277,6 +1277,22 @@
       "isrc": "JPJ222101634",
       "releaseDate": "2021-06-09",
       "spotifyUrl": ""
+    },
+    {
+      "id": "b8242164-753f-4f57-9c15-0b772c6cd732",
+      "title": "一途ってトレンド♡",
+      "artist": "FUWAMOCO",
+      "isrc": "JPA3C2600227",
+      "releaseDate": "2026-08-30",
+      "spotifyUrl": "https://open.spotify.com/track/1BXypU2VvVormzaHdsQHHc"
+    },
+    {
+      "id": "e619f269-35a3-4a8a-9bfd-c989c213fa76",
+      "title": "また明日",
+      "artist": "星見オールスターズ",
+      "isrc": "",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
     }
   ]
 }

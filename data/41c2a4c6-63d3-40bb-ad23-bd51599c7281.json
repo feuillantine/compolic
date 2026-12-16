@@ -425,6 +425,54 @@
       "isrc": "JPA601700103",
       "releaseDate": "2017-05-09",
       "spotifyUrl": ""
+    },
+    {
+      "id": "51f43a1e-c88c-40a3-82b4-92080e12ecb2",
+      "title": "Delightful Party",
+      "artist": "愛本りんく",
+      "isrc": "JPR562300131",
+      "releaseDate": "2023-04-01",
+      "spotifyUrl": "https://open.spotify.com/track/0m966r9nHEndyaY6h4qON9"
+    },
+    {
+      "id": "f8ed5634-223d-40b8-b405-e3974f6916f0",
+      "title": "Watcha Gatcha!!!!!!!!",
+      "artist": "ねぽらぼ",
+      "isrc": "JPA3C2600217",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": "https://open.spotify.com/track/2yfI6PJAJXtJUTh6DCJyE9"
+    },
+    {
+      "id": "6b56dcc2-fb1a-43c8-96b5-982dc2e456f6",
+      "title": "キツネノウタゲ",
+      "artist": "白上フブキ",
+      "isrc": "",
+      "releaseDate": "2026-12-10",
+      "spotifyUrl": "https://open.spotify.com/track/4LZtQGQsc1x69iJiNqiGuK"
+    },
+    {
+      "id": "0de5d7fd-796d-4e38-9e1f-0182c08a669e",
+      "title": "すりーぷすきっぷ",
+      "artist": "双葉杏",
+      "isrc": "JPCO02616190",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": "https://open.spotify.com/track/2fYZGB4x75hZgGhxm36leW"
+    },
+    {
+      "id": "1c75029d-e6f0-44b2-979b-e9d3814df85f",
+      "title": "パンどろぼうのうた",
+      "artist": "パンどろぼう",
+      "isrc": "JPD732601174",
+      "releaseDate": "2026-10-03",
+      "spotifyUrl": "https://open.spotify.com/track/2NnmiWwueAkJRowzuCz9r4"
+    },
+    {
+      "id": "ab21b9d1-13f3-4d6f-bd70-4e3009a6f5c5",
+      "title": "CUTE♡CUTE♡CUTE♡",
+      "artist": "AiRBLUE",
+      "isrc": "JPPC02100866",
+      "releaseDate": "2021-04-21",
+      "spotifyUrl": ""
     }
   ]
 }

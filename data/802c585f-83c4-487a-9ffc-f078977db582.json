@@ -529,6 +529,30 @@
       "isrc": "JPPI09805770",
       "releaseDate": "1998-12-11",
       "spotifyUrl": ""
+    },
+    {
+      "id": "73c34bb8-cf74-445a-8b01-786e2d1e147f",
+      "title": "ナナイロミライ",
+      "artist": "南里侑香",
+      "isrc": "",
+      "releaseDate": "2003-10-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c8d12762-4ff5-4524-b447-9534d2c1da9d",
+      "title": "Baby, I Love You",
+      "artist": "堀江由衣",
+      "isrc": "JPKI00403572",
+      "releaseDate": "2004-04-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "33468295-c979-474a-96d6-3c5d84db5312",
+      "title": "波のまばたき",
+      "artist": "堀江由衣",
+      "isrc": "JPKI00403575",
+      "releaseDate": "2004-04-28",
+      "spotifyUrl": ""
     }
   ]
 }

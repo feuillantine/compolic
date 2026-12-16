@@ -2,7 +2,39 @@ import { sleep } from './sleep';
 
 const USER_AGENT = 'compolic/1.0.0 (https://hshsk.hsk.sk/)';
 const MAX_LIMIT = 100;
-const FETCH_INTERVAL_MS = 1_000;
+const FETCH_INTERVAL_MS = 1_100;
+const MAX_RETRY_COUNT = 8;
+const MAX_RETRY_DELAY_MS = 30_000;
+let nextRequestAt = 0;
+
+/**
+ * MusicBrainz APIへレート制限を守ってリクエストする
+ * @param url リクエストURL
+ * @returns レスポンス
+ */
+const fetchMusicBrainz = async (url: string): Promise<Response> => {
+  for (let attempt = 0; ; attempt++) {
+    const waitMs = nextRequestAt - Date.now();
+    if (waitMs > 0) {
+      await sleep(waitMs);
+    }
+    nextRequestAt = Date.now() + FETCH_INTERVAL_MS;
+
+    const response = await fetch(url, {
+      headers: { 'User-Agent': USER_AGENT },
+    });
+    const isRetryableStatus = response.status === 429 || response.status >= 500;
+    if (!isRetryableStatus || attempt >= MAX_RETRY_COUNT) {
+      return response;
+    }
+
+    const retryAfter = Number(response.headers.get('retry-after'));
+    const retryAfterMs = Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1_000 : 0;
+    const retryDelayMs = Math.min(MAX_RETRY_DELAY_MS, Math.max(retryAfterMs, 1_000 * 2 ** attempt));
+    await response.body?.cancel();
+    await sleep(retryDelayMs);
+  }
+};
 
 export interface Artist {
   id: string;
@@ -59,9 +91,7 @@ export interface Recording {
  */
 export const getArtistIdByName = async (name: string): Promise<string> => {
   const searchUrl = `https://musicbrainz.org/ws/2/artist?query=${encodeURIComponent(name)}&limit=1&fmt=json`;
-  const response = await fetch(searchUrl, {
-    headers: { 'User-Agent': USER_AGENT },
-  });
+  const response = await fetchMusicBrainz(searchUrl);
   if (!response.ok) {
     throw new Error(`アーティストの検索に失敗しました: ${response.status}`);
   }
@@ -77,9 +107,7 @@ export const getArtistIdByName = async (name: string): Promise<string> => {
  */
 export const getArtistById = async (id: string): Promise<Artist> => {
   const lookupUrl = `https://musicbrainz.org/ws/2/artist/${id}?fmt=json`;
-  const response = await fetch(lookupUrl, {
-    headers: { 'User-Agent': USER_AGENT },
-  });
+  const response = await fetchMusicBrainz(lookupUrl);
   if (!response.ok) {
     throw new Error(`アーティストの取得に失敗しました（ID: ${id}）: ${response.status}`);
   }
@@ -105,9 +133,7 @@ export const fetchWorksPage = async (
   offset: number,
 ): Promise<Works[]> => {
   const searchUrl = `https://musicbrainz.org/ws/2/work?artist=${artistId}&inc=recording-rels+artist-rels&limit=${limit}&offset=${offset}&fmt=json`;
-  const response = await fetch(searchUrl, {
-    headers: { 'User-Agent': USER_AGENT },
-  });
+  const response = await fetchMusicBrainz(searchUrl);
   if (!response.ok) {
     console.error(response);
     throw new Error(`Workの検索に失敗しました: ${response.status}`);
@@ -131,7 +157,6 @@ export const getAllWorks = async (artistId: string): Promise<Works[]> => {
       break;
     }
     offset += MAX_LIMIT;
-    await sleep(FETCH_INTERVAL_MS);
   }
   return all;
 };
@@ -143,9 +168,7 @@ export const getAllWorks = async (artistId: string): Promise<Works[]> => {
  */
 export const getRecording = async (recordingId: string): Promise<Recording> => {
   const lookupUrl = `https://musicbrainz.org/ws/2/recording/${recordingId}?inc=isrcs+url-rels+artists&fmt=json`;
-  const response = await fetch(lookupUrl, {
-    headers: { 'User-Agent': USER_AGENT },
-  });
+  const response = await fetchMusicBrainz(lookupUrl);
   if (!response.ok) {
     throw new Error(`Recordingの取得に失敗しました（ID: ${recordingId}）: ${response.status}`);
   }

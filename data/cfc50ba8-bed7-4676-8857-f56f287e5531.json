@@ -857,6 +857,46 @@
       "isrc": "JPI102503693",
       "releaseDate": "2026-02-15",
       "spotifyUrl": "https://open.spotify.com/track/1N4CeCZaDj8EH1fh1DPrDt"
+    },
+    {
+      "id": "700ce0e3-b9f9-4d23-87ad-9e3cda8bebec",
+      "title": "ハニワメランコリリック",
+      "artist": "カラマ",
+      "isrc": "",
+      "releaseDate": "2014-09-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0fb1af42-a91d-4205-98f7-2d7d2ed4fa88",
+      "title": "ELECTRIC PRINCESS!",
+      "artist": "劇団電姫",
+      "isrc": "JPI102501564",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2ae5bc1b-44f3-4c87-a8c6-9ae1c52d25d5",
+      "title": "ニア・ディア・ユア・ドリーム",
+      "artist": "千寿いろは",
+      "isrc": "JPI102501566",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "261b1847-65f7-4dd3-baf7-f39f95f28dfe",
+      "title": "ふろうてぃんぐ・ていすてぃ",
+      "artist": "流石知冴",
+      "isrc": "JPI102601589",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3f01b180-12b5-4ccc-9a33-3079b9ceca80",
+      "title": "空っぽのギフトボックス",
+      "artist": "千寿いろは",
+      "isrc": "JPI102600816",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
     }
   ]
 }

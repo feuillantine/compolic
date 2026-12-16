@@ -105,6 +105,22 @@
       "isrc": "JPA3C2600073",
       "releaseDate": "2026-04-02",
       "spotifyUrl": "https://open.spotify.com/track/026VbVyatYFa1u0pKcN4FP"
+    },
+    {
+      "id": "da92d195-6cf3-4158-897c-31c3198cc8aa",
+      "title": "あいわなびー",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN902200010",
+      "releaseDate": "2022-02-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b2f99ddf-d1a6-40f7-8b47-c3109b7e9158",
+      "title": "これから、私!",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN901901470",
+      "releaseDate": "2019-10-09",
+      "spotifyUrl": "https://open.spotify.com/track/2JJWe3kQCTzoJNPh4TcVQp"
     }
   ]
 }

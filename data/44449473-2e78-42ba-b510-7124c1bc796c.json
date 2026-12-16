@@ -545,6 +545,46 @@
       "isrc": "JPX832501065",
       "releaseDate": "2026-01-28",
       "spotifyUrl": "https://open.spotify.com/track/31sJqtDRiWtZboNN7aStba"
+    },
+    {
+      "id": "415f05a3-a6cc-49ad-a6d6-9b45a8d2165a",
+      "title": "惑星直列",
+      "artist": "いよわ",
+      "isrc": "",
+      "releaseDate": "2026-10-18",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a0f9e4e0-5d86-4371-9b69-803707edb1c2",
+      "title": "エトワール",
+      "artist": "いよわ",
+      "isrc": "",
+      "releaseDate": "2020-06-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7b429193-512a-492c-96d2-94819b101f13",
+      "title": "SHIAWASE FOR YOU!",
+      "artist": "いよわ",
+      "isrc": "JP92Q2503607",
+      "releaseDate": "2026-01-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7a0f9a56-896d-4cfd-9768-09481e7d6db7",
+      "title": "ウソなんてひとつも",
+      "artist": "harmoe",
+      "isrc": "JPPC02611397",
+      "releaseDate": "2026-07-22",
+      "spotifyUrl": "https://open.spotify.com/track/1gJ31S0vmZSvIOq80bnZDO"
+    },
+    {
+      "id": "03a557ac-6572-4813-a0ca-bc31b2fb0901",
+      "title": "ノアノア",
+      "artist": "いよわ",
+      "isrc": "",
+      "releaseDate": "2020-04-05",
+      "spotifyUrl": ""
     }
   ]
 }

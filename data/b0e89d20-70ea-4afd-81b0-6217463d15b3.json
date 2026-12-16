@@ -265,6 +265,54 @@
       "isrc": "",
       "releaseDate": "1998-08-14",
       "spotifyUrl": ""
+    },
+    {
+      "id": "21824aad-38d1-423c-a1de-1c83c6ebc6a5",
+      "title": "とほほッス",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2000-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6c585c77-f260-4ba2-8f71-db97f7d15f23",
+      "title": "まじかる☆リーフ",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2000-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ac1d1903-7e75-4ba2-9a6a-bc9a203a706c",
+      "title": "ヒマワリの丘",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2000-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "62ce1881-4f46-473c-876a-71a2da819d8d",
+      "title": "ドタんバタん",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2000-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "233bbf1f-bb37-4b4b-8b7b-dc065ba0ea3c",
+      "title": "Gentle Breeze",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2000-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "05943679-eccf-4f53-a128-e3b17759eba2",
+      "title": "落ル雫",
+      "artist": "中上和英",
+      "isrc": "",
+      "releaseDate": "2001-05-02",
+      "spotifyUrl": ""
     }
   ]
 }

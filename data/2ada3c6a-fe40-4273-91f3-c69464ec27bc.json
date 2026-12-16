@@ -193,6 +193,30 @@
       "isrc": "JPD732301597",
       "releaseDate": "2023-10-07",
       "spotifyUrl": ""
+    },
+    {
+      "id": "6f352824-e9ee-4c27-b1d0-0e7acd1a3acb",
+      "title": "フラワーベッド・フェノメノン",
+      "artist": "アオワイファイ",
+      "isrc": "",
+      "releaseDate": "2024-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "776379f4-5c64-478a-b695-d5b6686f7770",
+      "title": "「ねえ、言っちゃうよ。」",
+      "artist": "初星学園",
+      "isrc": "JPX832600850",
+      "releaseDate": "2026-08-18",
+      "spotifyUrl": "https://open.spotify.com/track/4LFUsQRWgtuiKJ6oXkj0V9"
+    },
+    {
+      "id": "8f761715-9d9d-4d10-8af8-e010d800d38e",
+      "title": "UNIQU3 VOICES!!! -山本真央樹 Remix-",
+      "artist": "山本真央樹",
+      "isrc": "JPCO02519680",
+      "releaseDate": "2025-11-29",
+      "spotifyUrl": ""
     }
   ]
 }

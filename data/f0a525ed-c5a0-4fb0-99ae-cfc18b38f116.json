@@ -2380,6 +2380,62 @@
       "isrc": "JPI102601686",
       "releaseDate": "2026-07-06",
       "spotifyUrl": "https://open.spotify.com/track/7DBcVq8htpXQZQB1RScYtb"
+    },
+    {
+      "id": "c1a9253d-c6a2-43fb-9206-f34e302e7a7a",
+      "title": "HAPPY LUCKY JET!!",
+      "artist": "岡咲美保",
+      "isrc": "JPKI02519361",
+      "releaseDate": "2026-02-25",
+      "spotifyUrl": "https://open.spotify.com/track/1jp2hd3VQ5FqEguHnaUEPp"
+    },
+    {
+      "id": "9ba4565d-a75e-4d39-b813-2972e808f4ed",
+      "title": "LOVE AND DEVIL",
+      "artist": "4U",
+      "isrc": "JPVI02000094",
+      "releaseDate": "2020-03-04",
+      "spotifyUrl": "https://open.spotify.com/track/3615hX76PVWIZMWqBxTPhc"
+    },
+    {
+      "id": "35521359-406f-4181-819f-a17293d00b5a",
+      "title": "コバンザメの憂鬱",
+      "artist": "夏川椎菜",
+      "isrc": "JPX402500209",
+      "releaseDate": "2026-02-04",
+      "spotifyUrl": "https://open.spotify.com/track/6mXiXHmnDB6hQfmELEDMCU"
+    },
+    {
+      "id": "fb5e1f43-90e7-428c-b8a7-cb430577beee",
+      "title": "シンギュラレポート",
+      "artist": "DIALOGUE+",
+      "isrc": "",
+      "releaseDate": "2026-04-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "23b54b2e-fd98-4cc9-a443-883878be5137",
+      "title": "Super Sonic Loguenizer",
+      "artist": "DIALOGUE+",
+      "isrc": "",
+      "releaseDate": "2026-01-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "da65289b-feca-4600-89ad-87f031ea4f54",
+      "title": "奇跡は起きない",
+      "artist": "DIALOGUE+",
+      "isrc": "",
+      "releaseDate": "2026-04-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cf2f3f55-61ff-4210-8761-d39e429e460e",
+      "title": "ミツバチ",
+      "artist": "Le☆S☆Ca",
+      "isrc": "JPVI01901504",
+      "releaseDate": "2019-06-19",
+      "spotifyUrl": "https://open.spotify.com/track/1659oqtuVZkaHRRR4T0q7f"
     }
   ]
 }

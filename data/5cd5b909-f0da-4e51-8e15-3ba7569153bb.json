@@ -113,6 +113,14 @@
       "isrc": "",
       "releaseDate": "2026-06-10",
       "spotifyUrl": ""
+    },
+    {
+      "id": "0cb966b2-7632-40a2-9d92-3b59eb9072fe",
+      "title": "New Sensation",
+      "artist": "ŹOOĻ",
+      "isrc": "JPI102502969",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": "https://open.spotify.com/track/5DaA0r4RkcUlIbf1SVXK2s"
     }
   ]
 }

@@ -849,6 +849,46 @@
       "isrc": "JPV432600312",
       "releaseDate": "2026-04-11",
       "spotifyUrl": "https://open.spotify.com/track/1rK7ElTj5p3lGkjlXAw8Cc"
+    },
+    {
+      "id": "a314b82c-4c17-40d9-86b8-e285767a44fa",
+      "title": "2s-FIELD <p-Arr.wx>",
+      "artist": "dante gofar",
+      "isrc": "",
+      "releaseDate": "2025-06-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "00583fe1-4c3d-486a-8510-34428129475a",
+      "title": "FIRST PRISM",
+      "artist": "増井優花",
+      "isrc": "JPD602600267",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6d5f2d1a-31b9-44c7-b8e5-2a42ddb3fd75",
+      "title": "First Step",
+      "artist": "石井あみ",
+      "isrc": "JPD602600268",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6a8b4cba-7fd0-4b21-80d7-08cd3d76c4a0",
+      "title": "Grown Up",
+      "artist": "青山吉能",
+      "isrc": "JPTE02500860",
+      "releaseDate": "2025-04-30",
+      "spotifyUrl": "https://open.spotify.com/track/74N4Bq5raih3fNAf4Jlmvh"
+    },
+    {
+      "id": "eebdc445-4026-4de0-aa4b-27ec6c993dca",
+      "title": "イツカ",
+      "artist": "青山吉能",
+      "isrc": "JPTE02500900",
+      "releaseDate": "2025-04-30",
+      "spotifyUrl": "https://open.spotify.com/track/1LcnX5wDNvdRsD1xxvdhUq"
     }
   ]
 }

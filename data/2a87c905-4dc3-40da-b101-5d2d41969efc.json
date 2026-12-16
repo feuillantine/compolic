@@ -693,6 +693,46 @@
       "isrc": "",
       "releaseDate": "2026-07-12",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2d2b3397-0030-4bb7-b34b-6848e0d825e9",
+      "title": "ペテン師の憂鬱",
+      "artist": "卯木千景",
+      "isrc": "JPPC01801459",
+      "releaseDate": "2018-10-03",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a505c1fa-eaa8-400f-aa83-02db69a50265",
+      "title": "守りたい、その笑顔",
+      "artist": "Daisuke Sakuma",
+      "isrc": "JP92N2599022",
+      "releaseDate": "2025-01-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b4c462ef-4003-47c2-a409-cd15a01ce1cc",
+      "title": "名探偵キミに告ぐ",
+      "artist": "えなこ",
+      "isrc": "JPJ902013010",
+      "releaseDate": "2020-12-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9f4220e6-c105-4d87-a6f9-43721a323b4a",
+      "title": "シュガーソルト",
+      "artist": "オーイシマサヨシ",
+      "isrc": "",
+      "releaseDate": "2026-10-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7fb488a1-65f7-4671-aa55-a099b4099225",
+      "title": "サインはB -盆踊りVer.-",
+      "artist": "B小町",
+      "isrc": "JPD732501345",
+      "releaseDate": "2025-09-16",
+      "spotifyUrl": "https://open.spotify.com/track/4cj2M6hWpZRTz0jZg1Mw6R"
     }
   ]
 }

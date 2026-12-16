@@ -585,6 +585,38 @@
       "isrc": "JPI102601682",
       "releaseDate": "2026-07-06",
       "spotifyUrl": "https://open.spotify.com/track/3BrdIKZbTuz1AZHTGzCCcL"
+    },
+    {
+      "id": "12f42e7e-326f-473f-aa8a-03266f0b6195",
+      "title": "幻想ナイトメア",
+      "artist": "アイカツアカデミー!配信部",
+      "isrc": "JPI102402725",
+      "releaseDate": "2024-11-24",
+      "spotifyUrl": "https://open.spotify.com/track/30JN0gBXbVavnZxx4LHRq6"
+    },
+    {
+      "id": "1eac737a-e597-40ca-a424-b7398104a21c",
+      "title": "童話の中のエトセトラ",
+      "artist": "アイカツアカデミー!配信部",
+      "isrc": "JPI102403931",
+      "releaseDate": "2025-03-02",
+      "spotifyUrl": "https://open.spotify.com/track/29cn4dqFSYHbqXSiiTzUWP"
+    },
+    {
+      "id": "59ceffc0-aab8-48d1-a0bf-732c90e08d59",
+      "title": "TINY LUCK",
+      "artist": "八木海莉",
+      "isrc": "JPU902602193",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fa963f1c-4b4c-4c05-9908-2def2cb36c59",
+      "title": "万理一空Rising Fire!",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01601185",
+      "releaseDate": "2016-07-20",
+      "spotifyUrl": ""
     }
   ]
 }

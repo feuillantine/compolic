@@ -764,6 +764,54 @@
       "isrc": "",
       "releaseDate": "2016-05-11",
       "spotifyUrl": ""
+    },
+    {
+      "id": "dc7b00df-3144-43c2-b497-b3ee972536aa",
+      "title": "white light",
+      "artist": "fhána",
+      "isrc": "JPI101402579",
+      "releaseDate": "2023-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "afbfc248-434f-4536-b60e-e2adb1bdbb91",
+      "title": "Cipher.",
+      "artist": "fhána",
+      "isrc": "JPI102200814",
+      "releaseDate": "2022-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3fc793dd-3c98-468f-b4de-bf0481895a30",
+      "title": "Outside of Melancholy 〜憂鬱の向こう側〜",
+      "artist": "fhána",
+      "isrc": "JPI101402570",
+      "releaseDate": "2023-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "faf49528-00bd-4b60-bc30-27917c304107",
+      "title": "Pathos",
+      "artist": "fhána",
+      "isrc": "JPJ932000294",
+      "releaseDate": "2022-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9699100a-e8ca-4d95-9c84-2b504a5a5fdd",
+      "title": "マジカル・スーパーマーケット",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN902000090",
+      "releaseDate": "2020-02-19",
+      "spotifyUrl": "https://open.spotify.com/track/04FDaIksT5znHZCq77ELYK"
+    },
+    {
+      "id": "3655bc10-da60-43b9-8995-c41037a795f9",
+      "title": "lyrical sentence",
+      "artist": "fhána",
+      "isrc": "JPI101402572",
+      "releaseDate": "2023-08-23",
+      "spotifyUrl": ""
     }
   ]
 }

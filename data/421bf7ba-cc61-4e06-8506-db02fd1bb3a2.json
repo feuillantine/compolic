@@ -73,6 +73,22 @@
       "isrc": "JPPC02610332",
       "releaseDate": "2026-03-11",
       "spotifyUrl": ""
+    },
+    {
+      "id": "669173bb-dafe-4aa3-a5a7-5467b8497c25",
+      "title": "Nemesis",
+      "artist": "南條愛乃",
+      "isrc": "JPWP02670659",
+      "releaseDate": "2026-08-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "34cb092b-0fe8-499d-889b-72f1bd4021d3",
+      "title": "わかし・さわがし・スカパンク",
+      "artist": "花海佑芽",
+      "isrc": "JPX832600436",
+      "releaseDate": "2026-02-19",
+      "spotifyUrl": "https://open.spotify.com/track/3znBZuboZrH0DtyuVW6ofQ"
     }
   ]
 }

@@ -300,6 +300,22 @@
       "isrc": "",
       "releaseDate": "2019-08-12",
       "spotifyUrl": ""
+    },
+    {
+      "id": "d6f9fa8b-3bf7-4829-aa79-14ac1cbe6b8a",
+      "title": "Cinderella Holic",
+      "artist": "YURiCa/花たん",
+      "isrc": "JPT361500063",
+      "releaseDate": "2015-10-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c4f5deb9-b37f-42d1-aaae-111890e2e606",
+      "title": "幸福案内人",
+      "artist": "フレン・E・ルスタリオ",
+      "isrc": "",
+      "releaseDate": "2026-12-02",
+      "spotifyUrl": ""
     }
   ]
 }

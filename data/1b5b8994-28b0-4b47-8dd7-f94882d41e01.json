@@ -201,6 +201,22 @@
       "isrc": "JPPI02102210",
       "releaseDate": "2021-12-22",
       "spotifyUrl": "https://open.spotify.com/track/5cqt7pevefli6IoftyclzP"
+    },
+    {
+      "id": "8623d8d8-88ae-4d5a-8bbe-c48e75e4b571",
+      "title": "三幻色",
+      "artist": "棗いつき",
+      "isrc": "JPR502602284",
+      "releaseDate": "2026-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2795f7e7-b668-4b2d-a0ab-eebd72eb6358",
+      "title": "劇団電姫すいっちおん！",
+      "artist": "劇団電姫",
+      "isrc": "JPI102601040",
+      "releaseDate": "2026-08-26",
+      "spotifyUrl": ""
     }
   ]
 }

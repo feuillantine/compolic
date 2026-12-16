@@ -1101,6 +1101,22 @@
       "isrc": "JPT552300238",
       "releaseDate": "2023-08-16",
       "spotifyUrl": ""
+    },
+    {
+      "id": "eeca5d96-be7c-4195-9b71-b87cae8f5116",
+      "title": "未来系ストライカーズ",
+      "artist": "アルタイル・トルテ",
+      "isrc": "JPQ461700036",
+      "releaseDate": "2017-01-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9d32f0fd-4fc7-45c6-88da-44dacbbde98c",
+      "title": "マジカル・ジャーニー・ツアー",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPPC01602557",
+      "releaseDate": "2016-12-21",
+      "spotifyUrl": ""
     }
   ]
 }

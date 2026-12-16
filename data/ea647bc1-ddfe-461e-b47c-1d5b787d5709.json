@@ -701,6 +701,78 @@
       "isrc": "JPPO02105258",
       "releaseDate": "2022-01-14",
       "spotifyUrl": "https://open.spotify.com/track/5ARUzMMa17g5vtvGgup8Rw"
+    },
+    {
+      "id": "a4b0b939-2921-4d33-9115-44fd13a6dc7f",
+      "title": "クレイジークレイジー -石濱翔 Remix-",
+      "artist": "石濱翔",
+      "isrc": "JPCO02519610",
+      "releaseDate": "2025-11-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b2118c2a-ad15-4718-b16d-59f408cff901",
+      "title": "エラーソング",
+      "artist": "花譜",
+      "isrc": "JPB602600999",
+      "releaseDate": "2026-04-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8d228d0c-4a20-41ff-b770-9d01485cc639",
+      "title": "Unstoppable Generation",
+      "artist": "TAKU INOUE",
+      "isrc": "JPVI02502157",
+      "releaseDate": "2025-09-24",
+      "spotifyUrl": "https://open.spotify.com/track/0hZ9v79u0k2mfWBRDaNwV2"
+    },
+    {
+      "id": "2b8993ca-3284-4dfd-a701-c899832b424a",
+      "title": "404",
+      "artist": "Midnight Grand Orchestra",
+      "isrc": "",
+      "releaseDate": "2026-08-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "764cb04e-5cee-4b78-a203-c06660397a3d",
+      "title": "Nonsense",
+      "artist": "Midnight Grand Orchestra",
+      "isrc": "",
+      "releaseDate": "2026-08-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "38a90cf8-6df0-44ee-8315-9e777988b247",
+      "title": "PON‐DERFUL!!!",
+      "artist": "さくらみこ",
+      "isrc": "JPA3C2600238",
+      "releaseDate": "2026-10-14",
+      "spotifyUrl": "https://open.spotify.com/track/4ZHAJbOZR23mv3e94J1KIU"
+    },
+    {
+      "id": "58f58bd2-2585-4a10-a535-e5f655345a37",
+      "title": "Hyper Vip",
+      "artist": "Midnight Grand Orchestra",
+      "isrc": "",
+      "releaseDate": "2026-08-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "79c49f3a-667d-43d8-96be-7f4c30928d1c",
+      "title": "閃光",
+      "artist": "Midnight Grand Orchestra",
+      "isrc": "",
+      "releaseDate": "2026-08-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "20501f69-b7a6-4dab-bce5-84d6eb7d1de1",
+      "title": "だって僕は",
+      "artist": "星街すいせい",
+      "isrc": "JPU902604278",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
     }
   ]
 }

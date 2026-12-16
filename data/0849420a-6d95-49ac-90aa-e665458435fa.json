@@ -1065,6 +1065,30 @@
       "isrc": "JPPC02412759",
       "releaseDate": "2024-10-23",
       "spotifyUrl": ""
+    },
+    {
+      "id": "fb796bfc-b215-4699-a3fa-12e2b471097f",
+      "title": "ハラヘリハラハ ヘリハラヘリヘ",
+      "artist": "チームY",
+      "isrc": "JPZ922508508",
+      "releaseDate": "2026-01-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "44cf1de0-1a18-4299-9d2f-c15220d90267",
+      "title": "コトノハメロディー",
+      "artist": "アイカツアカデミー!配信部",
+      "isrc": "JPI102403930",
+      "releaseDate": "2025-03-02",
+      "spotifyUrl": "https://open.spotify.com/track/0NJAmPLc0LxDYfFtfYacqQ"
+    },
+    {
+      "id": "3ad53382-da66-4831-8fca-4ae3b34e2c6b",
+      "title": "きらー☆ちゅーん",
+      "artist": "アイカツアカデミー!配信部",
+      "isrc": "JPI102402724",
+      "releaseDate": "2024-11-24",
+      "spotifyUrl": "https://open.spotify.com/track/39PJF92egT4CMMJUYqSC5U"
     }
   ]
 }

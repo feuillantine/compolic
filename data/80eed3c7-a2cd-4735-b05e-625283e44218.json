@@ -1257,6 +1257,54 @@
       "isrc": "JPA841500103",
       "releaseDate": "2015-07-22",
       "spotifyUrl": ""
+    },
+    {
+      "id": "8b9e1bfe-65ec-46a8-8807-980363a7beef",
+      "title": "100てん☆ナンバーワン！",
+      "artist": "中谷育",
+      "isrc": "JPI102601093",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "aa9f5248-1a38-484d-b898-fa70fa0719e1",
+      "title": "上がる下がる",
+      "artist": "ヒゲドライバー",
+      "isrc": "",
+      "releaseDate": "2024-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "045ecc0b-62b8-4d38-a516-ac2f897e603b",
+      "title": "Everything Goes On",
+      "artist": "Porter Robinson",
+      "isrc": "QZH6S1900628",
+      "releaseDate": "2022-07-14",
+      "spotifyUrl": "https://open.spotify.com/track/3WBRfkOozHEsG0hbrBzwlm"
+    },
+    {
+      "id": "8e064520-e907-414f-b8fe-1463b8dea1cf",
+      "title": "YELLOW",
+      "artist": "Le☆S☆Ca",
+      "isrc": "JPVI01535520",
+      "releaseDate": "2015-12-09",
+      "spotifyUrl": "https://open.spotify.com/track/2tjYxicU0J7R2KuL0Kzw2O"
+    },
+    {
+      "id": "b0f80474-0650-4444-82c8-285e75e0a209",
+      "title": "Radio is a Friend!",
+      "artist": "AiRBLUE",
+      "isrc": "JPPC02100869",
+      "releaseDate": "2021-04-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f26d39c6-0719-4389-aafe-852eebced62e",
+      "title": "ポヤポノポ!",
+      "artist": "矢野妃菜喜",
+      "isrc": "JPM902400003",
+      "releaseDate": "2024-03-02",
+      "spotifyUrl": ""
     }
   ]
 }

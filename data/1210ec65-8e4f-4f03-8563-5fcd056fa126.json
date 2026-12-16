@@ -481,6 +481,46 @@
       "isrc": "JPPO01904543",
       "releaseDate": "2019-12-20",
       "spotifyUrl": ""
+    },
+    {
+      "id": "882b996f-fbe3-465a-b40f-dd2f1d94f5c3",
+      "title": "Melty Kiss",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN901900040",
+      "releaseDate": "2019-02-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0a6726e4-ef30-4ced-acd9-2458e04b8f93",
+      "title": "めろめろーりんぐ",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN902302730",
+      "releaseDate": "2023-08-30",
+      "spotifyUrl": "https://open.spotify.com/track/2tvrjHHrlVwfGVZKEXe0gy"
+    },
+    {
+      "id": "00ee520b-e730-4756-a43d-34b6e7ea314a",
+      "title": "カルミア",
+      "artist": "マジカル・パンチライン",
+      "isrc": "JPN902102960",
+      "releaseDate": "2021-11-10",
+      "spotifyUrl": "https://open.spotify.com/track/0iIR9ijUf1iEOGKnBq7nkY"
+    },
+    {
+      "id": "681a28dc-0153-41c8-87ac-f770f8c40b93",
+      "title": "ぞっこんLOVE",
+      "artist": "チームY",
+      "isrc": "JPZ922508502",
+      "releaseDate": "2026-01-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f40371d2-ddd3-44ce-a639-90371d13d263",
+      "title": "Princess Girls♡",
+      "artist": "CANDY TUNE",
+      "isrc": "JPR842600136",
+      "releaseDate": "2026-08-14",
+      "spotifyUrl": "https://open.spotify.com/track/0jehGEbV2xAjcfJFRtkmDu"
     }
   ]
 }

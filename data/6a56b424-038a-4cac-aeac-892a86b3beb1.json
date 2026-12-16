@@ -417,6 +417,38 @@
       "isrc": "JPKI02114250",
       "releaseDate": "2021-10-16",
       "spotifyUrl": "https://open.spotify.com/track/2LYq0NMzKRN7jKsK3NHx0C"
+    },
+    {
+      "id": "09ff9373-87ff-4c86-8680-427c30a750e1",
+      "title": "Lazy Daily",
+      "artist": "フィンセラ・ロラセフ",
+      "isrc": "",
+      "releaseDate": "2021-05-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a2f9a5f7-b81d-4d03-9463-d4021a75c6be",
+      "title": "Future jewel 〜みえる Ver.〜",
+      "artist": "姫乃みえる",
+      "isrc": "JPI102601860",
+      "releaseDate": "2026-07-15",
+      "spotifyUrl": "https://open.spotify.com/track/6ByL0kigROa4lSppXaYbkD"
+    },
+    {
+      "id": "1f1d3f54-ed37-4ecc-8c95-3fccd1ab439a",
+      "title": "It's so beautiful",
+      "artist": "松岡ななせ",
+      "isrc": "",
+      "releaseDate": "2021-05-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d8e463c8-3aa0-44a4-8539-871bef0a73f1",
+      "title": "Colorful World",
+      "artist": "ユーキリ・竜胆",
+      "isrc": "",
+      "releaseDate": "2021-05-12",
+      "spotifyUrl": ""
     }
   ]
 }

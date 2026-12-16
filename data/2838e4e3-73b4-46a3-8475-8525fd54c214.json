@@ -617,6 +617,30 @@
       "isrc": "",
       "releaseDate": "2026-06-12",
       "spotifyUrl": ""
+    },
+    {
+      "id": "94f196fd-38ab-48cc-b9be-3f5fbf399ae9",
+      "title": "となりあわせ",
+      "artist": "和田",
+      "isrc": "JPD732500247",
+      "releaseDate": "2025-07-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2b385474-af81-4c10-9c09-208805294a40",
+      "title": "Sweet Boozy",
+      "artist": "桑山千雪",
+      "isrc": "JPI102602344",
+      "releaseDate": "2026-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0984b77e-3c08-48cb-b7b7-af23feb8ddb4",
+      "title": "Summer Night Paradise",
+      "artist": "櫻木真乃",
+      "isrc": "JPI102501543",
+      "releaseDate": "2025-08-08",
+      "spotifyUrl": ""
     }
   ]
 }

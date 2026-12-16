@@ -177,6 +177,38 @@
       "isrc": "",
       "releaseDate": "2026-03-28",
       "spotifyUrl": ""
+    },
+    {
+      "id": "e304f532-e0e6-423d-8af9-fe14537ddbbc",
+      "title": "シンデレラ・ストーリー",
+      "artist": "さくらみこ",
+      "isrc": "JPA3C2600233",
+      "releaseDate": "2026-10-14",
+      "spotifyUrl": "https://open.spotify.com/track/5LNzuadnzsTqreK43Nc9fS"
+    },
+    {
+      "id": "2782c255-6b14-4078-8f4e-b30fcc387598",
+      "title": "うららか",
+      "artist": "Da‐iCE",
+      "isrc": "JPB602602429",
+      "releaseDate": "2026-10-16",
+      "spotifyUrl": "https://open.spotify.com/track/1DDzoKgiAZQQLqIo35mwi9"
+    },
+    {
+      "id": "2a357290-690f-4c71-927c-4c67ad999dfa",
+      "title": "VOICE",
+      "artist": "博衣こより",
+      "isrc": "JPA3C2600339",
+      "releaseDate": "2026-12-02",
+      "spotifyUrl": "https://open.spotify.com/track/74bjbvJEtsl4hgQ0xYxBgY"
+    },
+    {
+      "id": "4897928e-2335-48cc-ad5e-673c876e9bfd",
+      "title": "キミ色Brand new day!!",
+      "artist": "前橋ウィッチーズ",
+      "isrc": "JPI102602441",
+      "releaseDate": "2026-09-30",
+      "spotifyUrl": "https://open.spotify.com/track/6ecxd2byzq3spSbeTuUgdf"
     }
   ]
 }

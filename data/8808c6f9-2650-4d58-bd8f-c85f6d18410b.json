@@ -921,6 +921,22 @@
       "isrc": "JPI102600608",
       "releaseDate": "2026-04-08",
       "spotifyUrl": "https://open.spotify.com/track/6AaAWVexF1BzR0mUrr655w"
+    },
+    {
+      "id": "e8cf12fc-4b90-45e9-a3ef-bd18e465e6c0",
+      "title": "A Quiet Flame",
+      "artist": "伊藤美来",
+      "isrc": "JPCO02618690",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8194145b-0c37-428d-a483-8c8a6a8cf0d3",
+      "title": "Tictac",
+      "artist": "岡咲美保",
+      "isrc": "JPKI02519360",
+      "releaseDate": "2026-02-25",
+      "spotifyUrl": "https://open.spotify.com/track/12ZgptnFsZs1YducTBeUxL"
     }
   ]
 }

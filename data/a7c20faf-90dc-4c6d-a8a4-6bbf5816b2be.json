@@ -409,6 +409,38 @@
       "isrc": "JPA841300402",
       "releaseDate": "2013-11-02",
       "spotifyUrl": ""
+    },
+    {
+      "id": "536b773c-6b10-4fa1-b358-a9a1a7028c5d",
+      "title": "Previous",
+      "artist": "fu_mou",
+      "isrc": "",
+      "releaseDate": "2022-10-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "08424dfa-b7ee-4c27-84f8-ac764b37b7e8",
+      "title": "Flicker",
+      "artist": "fu_mou",
+      "isrc": "",
+      "releaseDate": "2022-10-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4f83ed03-4811-4f9d-a5b6-d727bd7ca3e2",
+      "title": "Night Chat",
+      "artist": "fu_mou",
+      "isrc": "",
+      "releaseDate": "2016-10-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "dee13004-92b9-41b8-b783-6b48c7f772ce",
+      "title": "妙なる星と",
+      "artist": "Photon Maiden",
+      "isrc": "JPR562300129",
+      "releaseDate": "2023-03-15",
+      "spotifyUrl": "https://open.spotify.com/track/6x5AbHPxLATZILG7k879Ql"
     }
   ]
 }

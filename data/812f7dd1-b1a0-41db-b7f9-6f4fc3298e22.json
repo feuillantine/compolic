@@ -1812,6 +1812,70 @@
       "isrc": "JPI102601682",
       "releaseDate": "2026-07-06",
       "spotifyUrl": "https://open.spotify.com/track/3BrdIKZbTuz1AZHTGzCCcL"
+    },
+    {
+      "id": "743c5421-6361-4c06-a708-e3c1223693bf",
+      "title": "∀NSWER -AJURIKA Remix-",
+      "artist": "AJURIKA",
+      "isrc": "JPCO02519590",
+      "releaseDate": "2025-11-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9fc49f23-d3f9-4fb4-864b-e2f582889159",
+      "title": "Overture 〜Songs Begin to Turn〜",
+      "artist": "伊藤美来",
+      "isrc": "JPCO02618630",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7f227082-d95a-4759-95dc-19299ee16b3b",
+      "title": "Unlock",
+      "artist": "ROUGE",
+      "isrc": "JPVI01617210",
+      "releaseDate": "2016-08-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "814c7522-0140-479f-b43f-9770c4651c2f",
+      "title": "リヒト",
+      "artist": "WAKAZO",
+      "isrc": "",
+      "releaseDate": "2023-12-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4a60aed2-7857-4c2f-8d69-96ccf1b9b8ff",
+      "title": "rotate",
+      "artist": "伊藤美来",
+      "isrc": "JPCO02618640",
+      "releaseDate": "2026-10-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "084ba6c2-1fd6-4043-a0a8-dfc76047daf0",
+      "title": "夜を超えた証",
+      "artist": "WAKAZO",
+      "isrc": "",
+      "releaseDate": "2024-03-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e2699f94-9631-46cd-9e80-e7bf021588f3",
+      "title": "きらめきのみぞ知る行方",
+      "artist": "青山ブルーマウンテン",
+      "isrc": "",
+      "releaseDate": "2021-02-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "61aff6c2-033b-467e-ae58-403e37c98820",
+      "title": "希望のSIGNAL",
+      "artist": "ヘスティア",
+      "isrc": "JPR502302957",
+      "releaseDate": "2023-08-17",
+      "spotifyUrl": ""
     }
   ]
 }

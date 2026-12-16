@@ -49,6 +49,110 @@
       "isrc": "",
       "releaseDate": "2026-07-09",
       "spotifyUrl": ""
+    },
+    {
+      "id": "eb3d7b80-015b-48d5-b621-2ef042bac3f9",
+      "title": "おいしいごはん",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602157",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f9c753da-c06c-4697-82a5-c8af39cee80a",
+      "title": "ごー!ごー!エリー",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602159",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1bdb2436-6996-4f68-b864-5f5d6b8b6a8f",
+      "title": "愛は衝動",
+      "artist": "夢限大みゅーたいぷ",
+      "isrc": "JPR562600108",
+      "releaseDate": "2026-09-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "77dfc89e-6606-48a7-9902-48bc1a6b8233",
+      "title": "TearJerker",
+      "artist": "夢限大みゅーたいぷ",
+      "isrc": "JPR562600107",
+      "releaseDate": "2026-07-31",
+      "spotifyUrl": "https://open.spotify.com/track/28i1SlYE9nNAStruMnG0bO"
+    },
+    {
+      "id": "79b56662-4d64-4512-804a-cea8bedb7113",
+      "title": "うちゅうのふしぎ",
+      "artist": "夢限大みゅーたいぷ",
+      "isrc": "JPR562600135",
+      "releaseDate": "2026-08-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "76fac7f1-23a2-43bc-8283-864d8146a5b9",
+      "title": "HOME",
+      "artist": "明透",
+      "isrc": "JPY392503369",
+      "releaseDate": "2025-09-03",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "07901505-0cc7-4209-b635-abdfda96a77e",
+      "title": "アネモネ",
+      "artist": "神成きゅぴ",
+      "isrc": "QT66P2601773",
+      "releaseDate": "2026-07-11",
+      "spotifyUrl": "https://open.spotify.com/track/0Vru9IBmS2GR2rhCbeCe8o"
+    },
+    {
+      "id": "bb01663d-244b-4567-b7e8-b365354b864d",
+      "title": "うちゅうせんそう",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602167",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "84cbd4d6-e2d9-4973-8bd1-d2a6d1c8c643",
+      "title": "風、光る。",
+      "artist": "三月のパンタシア",
+      "isrc": "JPU902601248",
+      "releaseDate": "2026-04-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0679781c-936e-48dd-8197-c072aef60c9f",
+      "title": "Speed Race:TOKYO",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602164",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "80eb0bf7-8de6-4296-8358-304c2835d65d",
+      "title": "おともだち作戦",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602162",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5f2a30a7-7012-44d8-9bd6-14208dd1f091",
+      "title": "しんりゃくしゃ",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602168",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a55d8d57-baa4-4434-9ae7-f810e196bd71",
+      "title": "“つながる”",
+      "artist": "sabio/高村風太",
+      "isrc": "JPU902602169",
+      "releaseDate": "2026-11-06",
+      "spotifyUrl": ""
     }
   ]
 }

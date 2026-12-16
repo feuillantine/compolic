@@ -1148,6 +1148,86 @@
       "isrc": "",
       "releaseDate": "2025-10-08",
       "spotifyUrl": ""
+    },
+    {
+      "id": "c4376c97-7d35-453d-a05f-bf907728a37b",
+      "title": "えんぴつ",
+      "artist": "CooRie",
+      "isrc": "JPA450400004",
+      "releaseDate": "2004-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4f12a79c-4aa9-4adf-9426-b51c2a95c57f",
+      "title": "Dream〜My precious note〜",
+      "artist": "青木陽菜",
+      "isrc": "",
+      "releaseDate": "2025-11-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "64de0f8e-2a48-410f-b7ac-0b77f74f1179",
+      "title": "SWEET SHINY DAY",
+      "artist": "坂井和奏",
+      "isrc": "JPI101202504",
+      "releaseDate": "2012-11-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d1d07c85-d513-40c5-bf53-ba094b633cbc",
+      "title": "はじめに",
+      "artist": "CooRie",
+      "isrc": "JPA450400001",
+      "releaseDate": "2004-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a4bbbeb2-ee47-471d-8b71-3ef2ba5805a7",
+      "title": "一つの未来",
+      "artist": "CooRie",
+      "isrc": "",
+      "releaseDate": "2020-05-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5a732801-1e2a-4bb9-8487-b2171044ba61",
+      "title": "ホワイトデコレーション☆",
+      "artist": "宮本来夏",
+      "isrc": "JPI101202503",
+      "releaseDate": "2012-11-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6111d4a2-522a-48f5-b107-f94f33aad2e3",
+      "title": "優しいさよなら",
+      "artist": "CooRie",
+      "isrc": "",
+      "releaseDate": "2020-05-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "90fd31fc-f033-4c1c-94dc-ac53de479800",
+      "title": "想い出トランク",
+      "artist": "CooRie",
+      "isrc": "JPA450400003",
+      "releaseDate": "2004-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "31590f65-1a54-4651-a76b-070aa33b22d1",
+      "title": "小さな手紙",
+      "artist": "CooRie",
+      "isrc": "JPI100400765",
+      "releaseDate": "2004-09-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "dcc02044-475a-44e0-a9a3-cdd8a6dd1b2c",
+      "title": "秋やすみ",
+      "artist": "CooRie",
+      "isrc": "JPA450400002",
+      "releaseDate": "2004-09-29",
+      "spotifyUrl": ""
     }
   ]
 }

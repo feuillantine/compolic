@@ -665,6 +665,38 @@
       "isrc": "JPR502513235",
       "releaseDate": "2025-12-15",
       "spotifyUrl": "https://open.spotify.com/track/4Y6a9ap1e3TsvcKHT3780L"
+    },
+    {
+      "id": "067022f0-0e3b-4342-a06f-f9da8cdfd843",
+      "title": "NAZO‐NAZE Jumping!",
+      "artist": "AiRBLUE Wind",
+      "isrc": "JPPC02001152",
+      "releaseDate": "2020-09-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7c68b431-bd62-4a79-a7f7-2c035bece71e",
+      "title": "見えない君の探し方",
+      "artist": "加治木ゆみ",
+      "isrc": "JPI100901485",
+      "releaseDate": "2009-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0aa849fd-8b0f-4407-863e-1eba57fc14de",
+      "title": "逃がしません…ですわ！",
+      "artist": "龍門渕 透華",
+      "isrc": "JPI100901487",
+      "releaseDate": "2009-07-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "29279145-74a6-4329-bd8e-f84164c80f71",
+      "title": "予感、咲きました！",
+      "artist": "宮永咲",
+      "isrc": "JPI100901482",
+      "releaseDate": "2009-07-29",
+      "spotifyUrl": ""
     }
   ]
 }

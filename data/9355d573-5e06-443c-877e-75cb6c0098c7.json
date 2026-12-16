@@ -1012,6 +1012,22 @@
       "isrc": "",
       "releaseDate": "2015-04-26",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2a1c5b1a-4574-42e9-9258-811b39b8cceb",
+      "title": "ROSE ～禁じられた愛～",
+      "artist": "桐生つかさ",
+      "isrc": "JPCO02610430",
+      "releaseDate": "2026-07-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b6e01a4b-32d1-4d08-8b07-0269b8bebc67",
+      "title": "爆夏!! トロピカバケーション",
+      "artist": "大空スバル",
+      "isrc": "JPA3C2600223",
+      "releaseDate": "2026-08-17",
+      "spotifyUrl": "https://open.spotify.com/track/1BSg7Wl28qdihNQRRGlGJu"
     }
   ]
 }

@@ -673,6 +673,14 @@
       "isrc": "TCJPK2051623",
       "releaseDate": "2019-04-28",
       "spotifyUrl": ""
+    },
+    {
+      "id": "ea7f1a44-3d15-4860-abc8-4b5196c35e4d",
+      "title": "your petal",
+      "artist": "さくらみこ",
+      "isrc": "JPA3C2600240",
+      "releaseDate": "2026-10-14",
+      "spotifyUrl": "https://open.spotify.com/track/4ZAcAzyoQDZtsck8TVvvZB"
     }
   ]
 }

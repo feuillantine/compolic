@@ -593,6 +593,46 @@
       "isrc": "TCJPK2052286",
       "releaseDate": "2018-12-30",
       "spotifyUrl": ""
+    },
+    {
+      "id": "a3cb014b-c61f-4156-a1e5-aaa408cee8e7",
+      "title": "画面の中と向こうの君へ",
+      "artist": "AZKi",
+      "isrc": "JPA3C2600367",
+      "releaseDate": "2026-11-16",
+      "spotifyUrl": "https://open.spotify.com/track/59rddOw7lbayEU47DmfbuU"
+    },
+    {
+      "id": "45793758-cc39-42f2-9f8a-08f3fae192ba",
+      "title": "My Starry Story",
+      "artist": "サレン",
+      "isrc": "JPCO02619370",
+      "releaseDate": "2026-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9262c0d6-f8d4-4a21-a9e7-c596b4f0518f",
+      "title": "セイクラベ",
+      "artist": "瀬名航",
+      "isrc": "",
+      "releaseDate": "2016-04-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "46a8c82e-ca5f-4c50-81f8-8106e815709b",
+      "title": "秘密",
+      "artist": "めありー",
+      "isrc": "",
+      "releaseDate": "2016-08-14",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5dc6f6db-50cd-42d2-9f4f-ba8e132a255a",
+      "title": "きみのおと",
+      "artist": "瀬名航",
+      "isrc": "JP92Q2600919",
+      "releaseDate": "2026-07-01",
+      "spotifyUrl": "https://open.spotify.com/track/1ALyiOqzRse9i7jLONgYzO"
     }
   ]
 }

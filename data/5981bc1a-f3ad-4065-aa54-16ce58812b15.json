@@ -361,6 +361,22 @@
       "isrc": "JPR502602430",
       "releaseDate": "2026-05-29",
       "spotifyUrl": ""
+    },
+    {
+      "id": "25ce8c4f-bd03-4402-a2d4-dd33de9dc946",
+      "title": "Banger!!!",
+      "artist": "KMNZ",
+      "isrc": "QT66J2623239",
+      "releaseDate": "2026-01-11",
+      "spotifyUrl": "https://open.spotify.com/track/2mJpzV2w3KcL286mzoUKDZ"
+    },
+    {
+      "id": "005973c7-d677-41cc-bf91-c452c4104287",
+      "title": "Around and Around",
+      "artist": "山手響子",
+      "isrc": "JPR562200485",
+      "releaseDate": "2023-01-14",
+      "spotifyUrl": "https://open.spotify.com/track/4AIfSDdULGgcidKebHntsJ"
     }
   ]
 }

@@ -97,6 +97,54 @@
       "isrc": "",
       "releaseDate": "2026-04-26",
       "spotifyUrl": ""
+    },
+    {
+      "id": "903619d8-7f71-4164-913e-3cfb9746b891",
+      "title": "おそろいの秘密 -Hansel＆Gretel-",
+      "artist": "La Bella Luna",
+      "isrc": "",
+      "releaseDate": "2024-10-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "27ecd1bc-957a-45a8-9f81-4069df9634a5",
+      "title": "キノコ談義 ～Myco-monologue～",
+      "artist": "まめこ",
+      "isrc": "",
+      "releaseDate": "2015-04-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3f0337af-4ef9-4ef5-8bd4-26eb95c4a081",
+      "title": "僕のチェルシー",
+      "artist": "ちょこ",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "83f707eb-370c-4b74-8811-346afae469e0",
+      "title": "Ice★Sweets",
+      "artist": "まめこ",
+      "isrc": "",
+      "releaseDate": "2014-08-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "794f88f7-942e-4327-aa17-4f930d73ba0d",
+      "title": "Secret Evergreen",
+      "artist": "ちょこ",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8d399354-2cc4-4701-8b2c-c2255715e23c",
+      "title": "Ribbon bow",
+      "artist": "まめこ",
+      "isrc": "",
+      "releaseDate": "2011-12-31",
+      "spotifyUrl": ""
     }
   ]
 }

@@ -113,6 +113,22 @@
       "isrc": "JPCO02400860",
       "releaseDate": "2024-02-29",
       "spotifyUrl": "https://open.spotify.com/track/35PMaAr8uJjhSUB7m3F4jt"
+    },
+    {
+      "id": "2b40264f-68a8-4a9a-b47d-2f160fa379e9",
+      "title": "サザンクロス",
+      "artist": "Blue Journey",
+      "isrc": "JPPO02302240",
+      "releaseDate": "2023-09-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2711da78-6f0a-4979-afe4-80f7a1a58572",
+      "title": "泡沫",
+      "artist": "Blue Journey",
+      "isrc": "JPPO02302238",
+      "releaseDate": "2023-09-06",
+      "spotifyUrl": ""
     }
   ]
 }

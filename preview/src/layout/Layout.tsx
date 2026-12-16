@@ -1,5 +1,5 @@
 import type React from 'react';
-import { Link, Outlet } from 'react-router-dom';
+import { Link, Outlet } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { withBasePath } from '@/lib/base-path';
 import { ThemeProvider } from '@/providers/theme-provider';

@@ -5,26 +5,26 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig, loadEnv } from 'vite';
 
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, __dirname, '');
+  const env = loadEnv(mode, import.meta.dirname, '');
   const basePath = env.VITE_BASE_PATH ?? '/';
   return {
     base: basePath,
-    root: path.resolve(__dirname, 'src'),
-    publicDir: path.resolve(__dirname, 'public'),
+    root: path.resolve(import.meta.dirname, 'src'),
+    publicDir: path.resolve(import.meta.dirname, 'public'),
     build: {
-      outDir: path.resolve(__dirname, 'dist'),
+      outDir: path.resolve(import.meta.dirname, 'dist'),
       emptyOutDir: true,
     },
     resolve: {
       alias: {
-        "@": path.resolve(__dirname, 'src'),
+        "@": path.resolve(import.meta.dirname, 'src'),
       },
     },
     server: {
       fs: {
         allow: [
           // ルート直上の data ディレクトリ参照を許可
-          path.resolve(__dirname, '..'),
+          path.resolve(import.meta.dirname, '..'),
         ],
       },
       // /data をワークスペース直下から配信する簡易ミドルウェア
@@ -37,7 +37,7 @@ export default defineConfig(({ mode }) => {
       {
         name: 'compolic-data-middleware',
         configureServer(server) {
-          const repoRoot = path.resolve(__dirname, '..');
+          const repoRoot = path.resolve(import.meta.dirname, '..');
           const dataDir = path.join(repoRoot, 'data');
           server.middlewares.use('/data/files.json', async (_req, res) => {
             try {

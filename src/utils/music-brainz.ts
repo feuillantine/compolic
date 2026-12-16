@@ -1,6 +1,6 @@
 import { sleep } from './sleep';
 
-const USER_AGENT = 'compolic/1.0.0 (https://feuillantine.github.io/compolic/)';
+const USER_AGENT = 'compolic/1.0.0 (https://hshsk.hsk.sk/)';
 const MAX_LIMIT = 100;
 const FETCH_INTERVAL_MS = 1_000;
 

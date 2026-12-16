@@ -3,7 +3,7 @@
 // それ以外はクライアント状態で保持
 
 import * as React from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import type { SortState } from '@/types';
 
 /**

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { StatusBar } from '@/components/StatusBar';
 import { useData, useRows } from '@/hooks/useData';
 import { useHomeQuery } from '@/hooks/useHomeQuery';

@@ -19,7 +19,7 @@ src/utils/           機能別ユーティリティ
 ```
 
 ## 必要要件
-- Node.js 22+
+- Node.js 22.12+
 - Spotify開発者アプリのクレデンシャル(Client ID/Secret)
 - 同期用Spotifyプレイリスト（2つ）
 

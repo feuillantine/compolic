@@ -11,5 +11,6 @@ export interface ComposerData {
   name: string;
   sortName?: string;
   otherNames?: string[];
+  artistIds?: string[];
   tracks: ComposerTrack[];
 }

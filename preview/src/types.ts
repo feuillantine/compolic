@@ -14,6 +14,7 @@ export type ComposerFile = {
   name?: string;
   sortName?: string;
   otherNames?: string[];
+  artistIds?: string[];
   tracks?: Track[];
 };
 

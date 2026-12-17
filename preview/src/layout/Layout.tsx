@@ -20,15 +20,6 @@ export const Layout: React.FC = () => (
           </h1>
         </div>
         <div className="flex items-center gap-2 md:gap-3">
-          <a
-            href="https://open.spotify.com/playlist/1XVlOnS3KOSJt16BfQuYz0?si=b91f2a56a7d54516"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <Button variant="outline" size="sm">
-              playlist
-            </Button>
-          </a>
           <Link to="/?modal=about">
             <Button variant="outline" size="sm">
               about

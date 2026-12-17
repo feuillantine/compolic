@@ -1,0 +1,22 @@
+{
+  "name": "カシラテ",
+  "sortName": "カッシァッテ",
+  "tracks": [
+    {
+      "id": "bb4ade02-9877-4333-9188-363a8b07e723",
+      "title": "あの坂道もあの夕焼けも",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "16a83436-8444-4b5b-aad3-6c57c0f2c069",
+      "title": "レインボウメイカー",
+      "artist": "AugMates",
+      "isrc": "",
+      "releaseDate": "2026-10-25",
+      "spotifyUrl": ""
+    }
+  ]
+}

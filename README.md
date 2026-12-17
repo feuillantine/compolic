@@ -92,5 +92,7 @@ pnpm run start get-multiple-tracks --artists "ArtistA,ArtistB"
 }
 ```
 
+同じ作曲者の別名義が別のMusicBrainzアーティストIDを持つ場合は、JSONに`artistIds`を追加し、取得対象のIDをすべて記載します。`artistIds`を省略した場合は、ファイル名のアーティストIDのみを取得します。
+
 ## ライセンス
 MIT

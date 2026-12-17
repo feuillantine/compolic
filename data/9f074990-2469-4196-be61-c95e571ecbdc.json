@@ -1,0 +1,1822 @@
+{
+  "name": "前山田健一",
+  "sortName": "マエヤマダケンイチ",
+  "tracks": [
+    {
+      "id": "7793b0cc-7d7d-4140-b13a-b80f4cd9a8a6",
+      "title": "きのこたけのこ大戦記",
+      "artist": "BEYOOOOONDS",
+      "isrc": "JPA601900374",
+      "releaseDate": "2019-11-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7cf509d9-f0b2-44e2-bb6a-b289709e0faa",
+      "title": "エビ中一週間",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212937",
+      "releaseDate": "2011-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6523f275-f3e4-4f34-9197-15bbd4c00ba1",
+      "title": "FUTURE IS MINE",
+      "artist": "三森すずこ",
+      "isrc": "JPPC01601557",
+      "releaseDate": "2016-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c7e6367a-a32a-4eb4-ad72-5ba36affba13",
+      "title": "Dream into action!",
+      "artist": "麻生夏子",
+      "isrc": "JPI100903481",
+      "releaseDate": "2010-01-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2e249809-791e-4c19-ba56-640b2369ecba",
+      "title": "カツ丼 in da house",
+      "artist": "高橋みなみ",
+      "isrc": "JPPO01619942",
+      "releaseDate": "2016-10-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "623fca66-2341-41f8-9526-f9d408768f3b",
+      "title": "MONONOFU NIPPON",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI02312982",
+      "releaseDate": "2023-08-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f83f1ff9-2439-4c10-a0a5-6b16b70f725f",
+      "title": "アンタ",
+      "artist": "スナックのママと流し",
+      "isrc": "JPN101300082",
+      "releaseDate": "2013-03-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3230e59a-2920-4a79-847c-3f2c4cfb2b0b",
+      "title": "Movement of magic",
+      "artist": "麻生夏子",
+      "isrc": "JPI101001087",
+      "releaseDate": "2010-08-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a5445cad-ce8e-450b-bb92-98d9561e56e3",
+      "title": "Perfect‐area complete!",
+      "artist": "麻生夏子",
+      "isrc": "JPI100903480",
+      "releaseDate": "2010-01-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a6116aae-af87-45a4-b9fc-130d8fe7a28b",
+      "title": "30 STREET!!!",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02612702",
+      "releaseDate": "2026-06-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "49e9a452-5af4-4809-aa5c-a339aaf11020",
+      "title": "beatdown",
+      "artist": "Unknown Number!!!",
+      "isrc": "JPD601600164",
+      "releaseDate": "2016-05-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "357bc8ed-c4cd-45e2-91db-6d46f7d39c8f",
+      "title": "No Day But Today!",
+      "artist": "NU-KO",
+      "isrc": "JPM202102789",
+      "releaseDate": "2022-03-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c15398c8-a067-49e5-80eb-d606c5db6a4f",
+      "title": "PizzzzzzzA!!!!!!!",
+      "artist": "平野綾",
+      "isrc": "JPPO01207030",
+      "releaseDate": "2012-05-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "076fd3a8-579d-473f-a733-150ef0567d4e",
+      "title": "We are UFI!!!",
+      "artist": "UFI(ももいろクローバーZ)",
+      "isrc": "JPKI01119346",
+      "releaseDate": "2011-12-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fe3485b0-1ba3-4fb0-bb0b-d161e979a45b",
+      "title": "W.W.D",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF01215701",
+      "releaseDate": "2013-01-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "632c25d8-c346-4899-8e93-36780a45670d",
+      "title": "KEEP ON 上昇志向!!",
+      "artist": "Juice=Juice",
+      "isrc": "JPA601600159",
+      "releaseDate": "2016-10-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9ec95ec1-f8b6-4929-9a79-32be80c85205",
+      "title": "W.W.D ENDING",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF02434001",
+      "releaseDate": "2025-01-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3d1cf391-2d1c-4b52-8a93-340ad67cc7b9",
+      "title": "PUPPY LOVE!!",
+      "artist": "ゆいかおり",
+      "isrc": "JPKI01115416",
+      "releaseDate": "2011-09-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "75ed3946-3ac8-4165-8060-51a580cbff5b",
+      "title": "いれサマ！！！！！！！",
+      "artist": "いれいす",
+      "isrc": "",
+      "releaseDate": "2025-07-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d0694f9c-16b3-4cab-a3d7-cc5e39b55566",
+      "title": "あかりんへ贈る歌",
+      "artist": "ももいろクローバー",
+      "isrc": "",
+      "releaseDate": "2011-06-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "967a873b-c871-4d7c-ad14-844eb6710487",
+      "title": "2020",
+      "artist": "Appare!",
+      "isrc": "JPS752100136",
+      "releaseDate": "2021-03-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9350a806-8765-479c-b81d-ded69cbfe128",
+      "title": "KISS! KISS! KISS!",
+      "artist": "飯田里穂",
+      "isrc": "JPTK01514990",
+      "releaseDate": "2016-01-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a8eff6eb-66e3-43cb-a4e4-f0c6be083d8b",
+      "title": "おはよう",
+      "artist": "SMAP",
+      "isrc": "JPVI01215990",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "95a0c056-6c7a-4038-9770-68a03fb3f04d",
+      "title": "Gotcha!!",
+      "artist": "浦島坂田船",
+      "isrc": "",
+      "releaseDate": "2019-12-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9cc0bc6a-a949-4a64-9be3-45b1887d152b",
+      "title": "エビ中出席番号の歌 その3",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU902203178",
+      "releaseDate": "2022-09-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d2f9db12-d115-4932-b869-b25f38500b9d",
+      "title": "アツあつ!? 夏フェス☆!!",
+      "artist": "塚田僚一",
+      "isrc": "JPPC01700982",
+      "releaseDate": "2017-06-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4d373038-6006-461d-b630-32089c3b4cd1",
+      "title": "エビ中出席番号の歌 その1",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212950",
+      "releaseDate": "2012-11-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "64b50393-7789-4e93-bd41-c6f6d8984cd7",
+      "title": "ABCよりDEFっス!!",
+      "artist": "丸井ふたば",
+      "isrc": "JPI101001143",
+      "releaseDate": "2010-08-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d191d58d-3463-4b61-b07a-5e3c377cb6f8",
+      "title": "Million Ways=One Destination",
+      "artist": "水樹奈々",
+      "isrc": "JPKI01412188",
+      "releaseDate": "2014-04-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a51a858c-0fbe-46bb-9ddf-060df98016be",
+      "title": "Happy! Happier! Happiest!",
+      "artist": "ハロー、ハッピーワールド！",
+      "isrc": "JPR562200178",
+      "releaseDate": "2022-07-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "db24721f-9ee7-484f-be81-8a5d7bce6980",
+      "title": "Choose me",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101100684",
+      "releaseDate": "2011-04-27",
+      "spotifyUrl": "https://open.spotify.com/track/1Hw1011LomqKrWZ1SDLXdF"
+    },
+    {
+      "id": "82ea142e-0697-44a0-a2ca-24d253279ef7",
+      "title": "W.W.D II",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF01310801",
+      "releaseDate": "2013-10-02",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cb7456a0-516c-4d6a-9349-6ba8604b1096",
+      "title": "More-more LOVERS!!",
+      "artist": "麻生夏子",
+      "isrc": "JPI101001703",
+      "releaseDate": "2010-11-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "83309ea1-6f3a-4269-ae8f-6e114b183188",
+      "title": "SHUT YOUR MOUTH!!!!!!",
+      "artist": "横山ルリカ",
+      "isrc": "JPVI01535390",
+      "releaseDate": "2015-12-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1b07e92f-58d1-4e19-9ce7-30efd5bb8c66",
+      "title": "Favorite Lover -七海麻美 ソロver.-",
+      "artist": "七海麻美",
+      "isrc": "",
+      "releaseDate": "2020-11-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "05315229-6b36-4644-b656-1a257707df69",
+      "title": "Merry Hurry Berry",
+      "artist": "LiSA",
+      "isrc": "JPE301601126",
+      "releaseDate": "2017-02-15",
+      "spotifyUrl": "https://open.spotify.com/track/548WgAhiP6BvAqju93WeBc"
+    },
+    {
+      "id": "b345b8ab-d830-4275-ae4f-dd60b2b17a13",
+      "title": "あーりんはあーりん♡",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02013514",
+      "releaseDate": "2016-09-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6f2bb355-1e1e-46a8-8d80-3f8cc055b99b",
+      "title": "あーりんちゅあ",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02012984",
+      "releaseDate": "2020-07-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4278ddfd-b61f-4316-b190-98736644506c",
+      "title": "あっぱれ!馬鹿騒ぎ",
+      "artist": "i☆Ris",
+      "isrc": "JPT552300303",
+      "releaseDate": "2023-08-23",
+      "spotifyUrl": "https://open.spotify.com/track/4QxEFXzo9xXrsGZJ1hWM7o"
+    },
+    {
+      "id": "6dbd265e-1057-495a-98c7-4fdf8b2007b1",
+      "title": "Hanabi",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01616070",
+      "releaseDate": "2016-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b2bfde36-8550-4bf7-8945-eaf61922f591",
+      "title": "あいのうた",
+      "artist": "寺島拓篤",
+      "isrc": "JPI101200757",
+      "releaseDate": "2022-05-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9b88d0e0-d38d-4f72-8483-fc752d509685",
+      "title": "Million of Bravery",
+      "artist": "ChouCho",
+      "isrc": "JPI101200310",
+      "releaseDate": "2012-03-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a1a9f799-f7ef-4b23-adb5-f73671687184",
+      "title": "AMPTAKxレインボーロード中77%",
+      "artist": "AMPTAKxCOLORS",
+      "isrc": "",
+      "releaseDate": "2025-04-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "89c26af3-426b-4a5d-a81c-68fa6eec5f9e",
+      "title": "JOY",
+      "artist": "Little Glee Monster",
+      "isrc": "JPU901601036",
+      "releaseDate": "2016-05-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "21566fd2-0793-4c3b-a50f-042b6478716c",
+      "title": "ebiture",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212949",
+      "releaseDate": "2012-11-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "834ffd8c-b6b8-4da7-8440-81acd01c8397",
+      "title": "ガッコーガッコーLIFE!!",
+      "artist": "佐咲紗花",
+      "isrc": "JPI101100780",
+      "releaseDate": "2011-05-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0f4f1ee2-91ff-482a-87ce-503174169609",
+      "title": "LISTEN!!",
+      "artist": "小松未可子",
+      "isrc": "JPKI01313800",
+      "releaseDate": "2013-07-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cbb389ff-399e-416a-a525-76de110d417b",
+      "title": "Ride On IDOROCK",
+      "artist": "ベイビーレイズ JAPAN",
+      "isrc": "JPPC01601735",
+      "releaseDate": "2016-09-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9cb3aad2-b5fd-49e1-bcfe-06a5ddcd4ea3",
+      "title": "It’s all Love!",
+      "artist": "倖田來未",
+      "isrc": "JPB600904501",
+      "releaseDate": "2009-03-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "307f1a99-b56f-4c67-9add-4c9fced1d4be",
+      "title": "ERO -2012 version-",
+      "artist": "山下智久",
+      "isrc": "JPWP01270874",
+      "releaseDate": "2012-07-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f5e8f1e1-1c6f-4e3d-94af-88487fd3c053",
+      "title": "Start it right away",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101200606",
+      "releaseDate": "2012-05-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e13ef6ce-35a6-413f-a3f9-233fdc0902d0",
+      "title": "Zzz",
+      "artist": "佐咲紗花",
+      "isrc": "JPI101100779",
+      "releaseDate": "2011-05-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d4d2ec13-f169-4508-8720-68f333c42402",
+      "title": "えびぞりダイアモンド!!",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212940",
+      "releaseDate": "2010-08-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f70e3343-5ec0-46fb-9849-163059192238",
+      "title": "CUE the Future 〜「Q」のテーマ〜",
+      "artist": "ゆいかおり",
+      "isrc": "JPKI01111320",
+      "releaseDate": "2011-04-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "161f98ae-8222-4fc8-845a-a8e48ccc87a2",
+      "title": "あーりんは反抗期！",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02013513",
+      "releaseDate": "2020-07-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ab55499a-885b-4fc7-b6f9-b831be4dbba3",
+      "title": "エウレカベイビー",
+      "artist": "麻生夏子",
+      "isrc": "JPI101101161",
+      "releaseDate": "2011-07-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8054b4ab-dd0d-4760-a15e-2065e10c4f8f",
+      "title": "えびチリ、はじめました",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU902602351",
+      "releaseDate": "2026-07-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "df49adc6-0d69-490f-a50e-448c6ff2498e",
+      "title": "Ride on Music!",
+      "artist": "halca",
+      "isrc": "JPU902000054",
+      "releaseDate": "2020-02-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e8189796-e503-4c5c-9513-ce6b8bfa68b4",
+      "title": "3three",
+      "artist": "9nine",
+      "isrc": "JPU901300207",
+      "releaseDate": "2013-03-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8028d47f-9acb-42ce-bd60-979690452b15",
+      "title": "MAKEGUMI",
+      "artist": "宮河ひかげ",
+      "isrc": "",
+      "releaseDate": "2013-06-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "21336443-6f7d-41bc-a535-b3eb44d9b288",
+      "title": "REASON",
+      "artist": "ゆず",
+      "isrc": "JPTF01218801",
+      "releaseDate": "2013-01-09",
+      "spotifyUrl": "https://open.spotify.com/track/2QrawoE4RuALjIzb5dakfP"
+    },
+    {
+      "id": "a81268a2-069f-4601-804c-e0589aab07d7",
+      "title": "☆に願いを",
+      "artist": "宮河ひかげ",
+      "isrc": "",
+      "releaseDate": "2013-06-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0ebbc877-b154-436a-922b-74698824def4",
+      "title": "オーマイゴースト？〜わたしが悪霊になっても〜",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212946",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "616a252a-3618-4b93-af9f-29ad54b82d13",
+      "title": "Z伝説 〜終わりなき革命〜",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01114088",
+      "releaseDate": "2011-07-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "280bd340-cd61-42fd-b36a-c76967c8ada4",
+      "title": "continue",
+      "artist": "やなぎなぎ",
+      "isrc": "JPPI01803140",
+      "releaseDate": "2019-01-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "07a1aeb2-68b2-4afb-9e98-e2b29a14762c",
+      "title": "おつかれサマー！",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF01508101",
+      "releaseDate": "2015-05-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "03d20069-fc56-4d8c-98d7-7fcb84dc2a7e",
+      "title": "Z伝説 〜ファンファーレは止まらない〜",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01814067",
+      "releaseDate": "2018-05-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4ecefe20-21e1-450d-a348-bc7a7beb40e4",
+      "title": "My Cherry Pie(小粋なチェリーパイ)",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI01714801",
+      "releaseDate": "2017-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c9918dd3-4c3a-4813-91da-23327074084f",
+      "title": "Appear on the stage",
+      "artist": "Appare!",
+      "isrc": "JPS752100135",
+      "releaseDate": "2021-03-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "498c5beb-1f8f-4b64-bca7-76f06532f90d",
+      "title": "カズン",
+      "artist": "渡辺麻友",
+      "isrc": "JPSR01300966",
+      "releaseDate": "2013-07-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6d9d3589-fc98-4ff9-891c-154132dd1941",
+      "title": "ガヴリールドロップキック",
+      "artist": "ガヴリール",
+      "isrc": "JPD731700011",
+      "releaseDate": "2017-02-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7a13590a-466e-430e-90f9-dcbb4f6c19db",
+      "title": "Share The World",
+      "artist": "Tohoshinki",
+      "isrc": "JPB600916501",
+      "releaseDate": "2009-04-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "02b2578c-e7a4-458a-9fbe-3134f0415737",
+      "title": "MY STYLE! OUR STYLE!!!!",
+      "artist": "周防桃子",
+      "isrc": "JPI101402316",
+      "releaseDate": "2014-11-26",
+      "spotifyUrl": "https://open.spotify.com/track/4FIG9LUiAMrKYEAGYJbZ5T"
+    },
+    {
+      "id": "3b9de10b-5148-4168-b386-ee652c248387",
+      "title": "Go!Go!Here We Go!ロック・リー",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPN101200801",
+      "releaseDate": "2012-08-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "817be388-ebc6-45ba-8efd-8d0226a4f299",
+      "title": "YEAH!×3 No? YEAH!!!",
+      "artist": "ヒャダイン",
+      "isrc": "",
+      "releaseDate": "2012-11-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "69e69170-460c-4d33-be49-ce718f345fac",
+      "title": "ぁぃぁぃといく日本全国鉄道の旅",
+      "artist": "廣田あいか",
+      "isrc": "JPU901503424",
+      "releaseDate": "2015-12-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2a71087c-a415-484c-a771-22e32ce5ca34",
+      "title": "Rebellion",
+      "artist": "我那覇響",
+      "isrc": "JPI101301339",
+      "releaseDate": "2013-06-26",
+      "spotifyUrl": "https://open.spotify.com/track/0eSnPMln0L2taBufLZhbuA"
+    },
+    {
+      "id": "cccf2e85-ad24-4a61-8455-05cdd4b01a75",
+      "title": "キボウノヒカリ",
+      "artist": "Unknown Number!!!",
+      "isrc": "JPD601600012",
+      "releaseDate": "2016-05-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8b1e9c21-7968-4060-bab7-e3633ba152b9",
+      "title": "いれいす海賊団の冒険譚-出航の巻-",
+      "artist": "いれいす",
+      "isrc": "",
+      "releaseDate": "2024-06-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "5ee26fc2-1ace-4419-8075-7ff9d06d8503",
+      "title": "RAINBOW〜私は私やねんから〜",
+      "artist": "たこやきレインボー",
+      "isrc": "JPB601701531",
+      "releaseDate": "2017-05-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ca688907-b1dc-4fc5-ac00-afe2dfa06e36",
+      "title": "I'm your MANAGER!!!",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPN101300872",
+      "releaseDate": "2013-11-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "24761908-1136-405c-99b7-171cd551ec2e",
+      "title": "KACHIGUMI",
+      "artist": "泉こなた",
+      "isrc": "JPI101301608",
+      "releaseDate": "2013-07-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "393842f4-7497-4e64-84d1-fd8722a54edd",
+      "title": "Ding! Dong! Ding! Dong!",
+      "artist": "スフィア",
+      "isrc": "JPI101401292",
+      "releaseDate": "2014-06-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "96f062cb-5d63-4579-ae7c-b78dc7604b42",
+      "title": "My Hamburger Boy(浮気なハンバーガーボーイ)",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI01714802",
+      "releaseDate": "2017-08-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cfc5d622-9b18-43f4-bbdc-26894a4f1122",
+      "title": "DATE",
+      "artist": "水原千鶴",
+      "isrc": "",
+      "releaseDate": "2020-10-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "03ede355-8a80-4880-afd6-02dba1191ff0",
+      "title": "Sweet of Sweet 〜君に届くまで〜",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU902001853",
+      "releaseDate": "2020-08-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d35a9f78-15a7-4062-9635-bc0e7f2ead43",
+      "title": "overture 〜ももいろクローバーZ参上！！〜",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI02110194",
+      "releaseDate": "2021-02-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2a1749e3-4314-4d3e-aced-34b76e3e28c3",
+      "title": "Yum‐Yum!",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01714010",
+      "releaseDate": "2017-08-02",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "95741954-a370-48a1-9540-c07835c79e7e",
+      "title": "Welcome!! DISCOけもけもけ",
+      "artist": "コックリさん",
+      "isrc": "JPD731401084",
+      "releaseDate": "2014-10-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "262bb152-17dd-4335-ac18-9bc918209d8d",
+      "title": "PUNCH LINE!",
+      "artist": "しょこたん",
+      "isrc": "JPU901501115",
+      "releaseDate": "2015-04-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7195d07c-cfea-4798-b534-0f1af7b1ec6f",
+      "title": "エビ中出席番号の歌 その2",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPR651600016",
+      "releaseDate": "2016-04-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "64b7d2b6-52de-4646-a7c0-1bc6147cfb49",
+      "title": "BUTTOBI!",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI02118195",
+      "releaseDate": "2021-12-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a9925432-2bf3-496d-ae68-24ef520f002d",
+      "title": "大人になったら",
+      "artist": "丸井ふたば",
+      "isrc": "",
+      "releaseDate": "2010-08-25",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1e407eab-b115-4dc0-b13c-c6db5ed8a393",
+      "title": "はすっぱ",
+      "artist": "氣志團",
+      "isrc": "JPB601702162",
+      "releaseDate": "2017-08-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a595609f-cd56-4f5f-b73a-d7f86612c021",
+      "title": "みさとの教えてフェっちゃんウェボシー",
+      "artist": "立花みさと",
+      "isrc": "",
+      "releaseDate": "2011-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "99065b11-a19c-4eec-bd67-8ecec3dc6a69",
+      "title": "なんでだったっけアイドル?",
+      "artist": "泉こなた",
+      "isrc": "JPI100903375",
+      "releaseDate": "2010-01-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "21975ebb-3bf1-49fd-81c8-3bc67c303788",
+      "title": "タデ食う虫もLike it!",
+      "artist": "アンジュルム",
+      "isrc": "JPA601800202",
+      "releaseDate": "2018-10-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b3b7f4f3-b448-47f7-85db-666472746a70",
+      "title": "チョット愚直に!猪突猛進",
+      "artist": "こぶしファクトリー",
+      "isrc": "JPA601600034",
+      "releaseDate": "2016-02-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a0997e18-8f77-4167-8c89-2f537c926fed",
+      "title": "クラムチャウダーが冷めちゃう月曜日",
+      "artist": "SUPER☆GiRLS",
+      "isrc": "JPB601601051",
+      "releaseDate": "2016-03-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9b40c3a7-369e-4524-a0ef-787325aa2d69",
+      "title": "ヒャダインのじょーじょーゆーじょー",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101101265",
+      "releaseDate": "2011-08-03",
+      "spotifyUrl": "https://open.spotify.com/track/4o6lx73KC3AmKI73fDV6ZU"
+    },
+    {
+      "id": "44f38af3-9ba7-48c1-962f-a4c9ac9bad33",
+      "title": "はみがき",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101201377",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a77d3906-a789-4c70-a696-26a1e80ab68e",
+      "title": "な・り・あ・が・り☆",
+      "artist": "泉こなた",
+      "isrc": "JPI100903374",
+      "releaseDate": "2010-01-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4d7fcda4-abb8-4059-804c-674c20050113",
+      "title": "告白バンジージャンプ",
+      "artist": "halca",
+      "isrc": "JPU902001600",
+      "releaseDate": "2020-07-17",
+      "spotifyUrl": "https://open.spotify.com/track/2OipxqKyc8rGXu7WA8G3Zo"
+    },
+    {
+      "id": "1e7b5914-93d6-4f14-bae8-c602b4d9926a",
+      "title": "元祖バラドルなんだもん！",
+      "artist": "森口博子",
+      "isrc": "JPKI02517810",
+      "releaseDate": "2025-12-03",
+      "spotifyUrl": "https://open.spotify.com/track/1ssTD8kDNR5EkIvyMaW2KJ"
+    },
+    {
+      "id": "52833dd2-9a48-4be0-886b-2a849cb2ea73",
+      "title": "もっと走れっ!!",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212943",
+      "releaseDate": "2011-10-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4a0bba83-5181-4930-8634-fc7b048b06ad",
+      "title": "ザ・ティッシュ〜とまらない青春〜",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212936",
+      "releaseDate": "2011-04-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7a258abb-2049-4d6f-9acd-8188c0506908",
+      "title": "だって あーりんなんだもーん☆",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI01114528",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4dfd19bd-7160-4124-a635-1eb301c38b97",
+      "title": "はてはてな",
+      "artist": "花咲こべに",
+      "isrc": "JPA600900108",
+      "releaseDate": "2009-03-18",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ce611f0b-1a46-49c7-a88a-60460be51b64",
+      "title": "サンタさん",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01117319",
+      "releaseDate": "2011-11-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f2b9a8a2-0e48-4fa2-a5a8-105040b624df",
+      "title": "ご存知！エビ中音頭",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212947",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1c3dcadb-543a-4b04-9990-a00352ea6cc8",
+      "title": "つよいするどいしょうがくせい",
+      "artist": "丸井みつば",
+      "isrc": "JPI101001103",
+      "releaseDate": "2010-08-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2bf050ec-ed51-4ed6-a54f-54e27803839e",
+      "title": "どうせ推されない",
+      "artist": "バクステ外神田一丁目",
+      "isrc": "JPWP01371998",
+      "releaseDate": "2014-01-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1f036138-8bd2-438d-9875-f32b01a2a525",
+      "title": "ミルキィ100ワールド",
+      "artist": "ミルキィホームズ",
+      "isrc": "JPR561500112",
+      "releaseDate": "2016-04-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f73808c7-abfd-47d9-92f8-7b7096e4a406",
+      "title": "君のまんまが いいんだよ",
+      "artist": "中川翔子",
+      "isrc": "JPU902200144",
+      "releaseDate": "2022-03-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1caabe3c-d0b9-42b5-97c3-3d8429dbe7f8",
+      "title": "サンバ de トリコ!!!",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101201375",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cf798559-243a-4a6d-b746-ed8710c31273",
+      "title": "ジャーーーーンプ アッッッップ！！！！",
+      "artist": "久保ユリカ",
+      "isrc": "JPPC01700797",
+      "releaseDate": "2017-05-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ecc060ab-cbef-4327-aff7-89d17355db11",
+      "title": "大還元祭！夢のフレアチャンネル！",
+      "artist": "不知火フレア",
+      "isrc": "JPV752307637",
+      "releaseDate": "2023-09-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e77634e6-887d-4861-8ac1-29ac762a33c3",
+      "title": "僕空 ～足跡のない未来～",
+      "artist": "なにわ男子",
+      "isrc": "JPQ402201290",
+      "releaseDate": "2022-07-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bf164c27-e187-436f-a70f-f3f754529db9",
+      "title": "中目黒の冬風・・・NAMIDA",
+      "artist": "安本",
+      "isrc": "JPU901900363",
+      "releaseDate": "2019-03-13",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e61bd5d4-98de-4c94-8cc2-612bcfdab8a5",
+      "title": "夕焼けといっしょに",
+      "artist": "STARTails☆",
+      "isrc": "JPE301701525",
+      "releaseDate": "2018-01-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "88b6d948-2bed-4da8-9401-2c1597e480b1",
+      "title": "コードネーム：O.N.I.O.N",
+      "artist": "Appare!",
+      "isrc": "TCJPE2592934",
+      "releaseDate": "2025-03-18",
+      "spotifyUrl": "https://open.spotify.com/track/32H6NhU3S8huCuwnpeGRbS"
+    },
+    {
+      "id": "ea3af0e5-32a8-4750-b6ca-62985f077ec2",
+      "title": "君が世界で世界は君で",
+      "artist": "ゆいかおり",
+      "isrc": "JPKI01315575",
+      "releaseDate": "2013-10-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8aa35d9a-25de-4784-bd04-04f8e8312fb3",
+      "title": "にゃんこ is L♥VE!",
+      "artist": "every♥ing!",
+      "isrc": "",
+      "releaseDate": "2017-01-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0216cc56-4372-4ecd-b889-296447187bfb",
+      "title": "もリフだョ！全員集合",
+      "artist": "もリフ",
+      "isrc": "JPKI01214620",
+      "releaseDate": "2012-09-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a528faaf-7935-4167-909a-533e2c3b87ef",
+      "title": "わーいわいわい わいわいわい!",
+      "artist": "わいわいわい",
+      "isrc": "JPI102202459",
+      "releaseDate": "2022-11-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b3f37504-f805-4748-8263-b37fac526da5",
+      "title": "全人類 兎化計画!",
+      "artist": "兎田ぺこら",
+      "isrc": "JPV752206818",
+      "releaseDate": "2023-01-02",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2c54cc3b-6de0-4297-b860-2e9ce661019a",
+      "title": "ももクロの令和ニッポン万歳!",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01912252",
+      "releaseDate": "2019-05-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fac8e9b7-fcea-4a11-bb3d-50094187283e",
+      "title": "どどっと優勝!大感謝祭!!!",
+      "artist": "スペシャルウィーク",
+      "isrc": "JPZ252400317",
+      "releaseDate": "2024-08-30",
+      "spotifyUrl": "https://open.spotify.com/track/69sziaoyqoi5ghM3ePIQWP"
+    },
+    {
+      "id": "b3a89a19-da69-4f16-8798-2d410c7650c2",
+      "title": "ハロー！ヒストリー",
+      "artist": "ハロプロ・オールスターズ",
+      "isrc": "JPA601800150",
+      "releaseDate": "2018-09-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "617af18f-50fc-4fb5-a772-4031cf65addd",
+      "title": "ももクロのニッポン万歳!",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01114564",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ce4c3ab0-5501-415e-9fd5-6a57a21a9b53",
+      "title": "デコまゆ 炎の最終決戦",
+      "artist": "デコまゆ",
+      "isrc": "",
+      "releaseDate": "2011-06-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a45c247b-5cb2-43ac-9fcc-64b94ff69b29",
+      "title": "よっ！夏大将！LOVE紫外線",
+      "artist": "いれいす",
+      "isrc": "",
+      "releaseDate": "2024-01-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1b9ea571-2915-476e-8432-975772c6452f",
+      "title": "ココ☆ナツ",
+      "artist": "ももいろクローバー",
+      "isrc": "JPKI01015793",
+      "releaseDate": "2010-11-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0982c43c-a1d5-40ea-a0ce-c51f37eede29",
+      "title": "初恋よ こんにちは",
+      "artist": "AKB48",
+      "isrc": "",
+      "releaseDate": "2010-08-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6c645f3c-d1c9-4493-992b-e593bedad90f",
+      "title": "どしゃぶりリグレット",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212939",
+      "releaseDate": "2011-01-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0eca6aea-2137-4d37-9864-cf9909d2a7d8",
+      "title": "ピカピカブ～!",
+      "artist": "ワンワン",
+      "isrc": "JPCO02340850",
+      "releaseDate": "2024-02-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6480939a-871e-439f-8489-65237a43a337",
+      "title": "わが名はチェリーボーイ",
+      "artist": "矢部智",
+      "isrc": "JPI101002606",
+      "releaseDate": "2011-01-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d03e1075-7b05-4ea9-b1ab-3a7bcf9b9c87",
+      "title": "一生 一緒 いいっしょ？",
+      "artist": "トリオ・ザ・インフルエンザ",
+      "isrc": "JPN101300084",
+      "releaseDate": "2013-03-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9a88c0c6-9b26-44f0-9738-12f26a83223d",
+      "title": "どっち？こっち？どうすっぺ！",
+      "artist": "いぎなり東北産",
+      "isrc": "JPX952300006",
+      "releaseDate": "2023-08-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1116af5a-30a8-496a-9715-e7685f8da865",
+      "title": "マツケンサンバII×行くぜっ！怪盗少女 –TeddyLoid ULTRA MASHUP ver.–",
+      "artist": "松平健",
+      "isrc": "JPKI02315271",
+      "releaseDate": "2023-12-24",
+      "spotifyUrl": "https://open.spotify.com/track/1M2hb61cix3ZhM17zM83h9"
+    },
+    {
+      "id": "3cdbcd32-1dca-4504-823a-53981c348c61",
+      "title": "スポーツ!スポーツ!スポーツ!",
+      "artist": "高坂海美",
+      "isrc": "JPI101702428",
+      "releaseDate": "2017-12-06",
+      "spotifyUrl": "https://open.spotify.com/track/3xc9R5epG7pZqZhrBo1IKd"
+    },
+    {
+      "id": "96aae8d8-68f6-495b-a715-8d6a1f82f6c5",
+      "title": "みさとの学校生活は爆発だっ!!",
+      "artist": "立花みさと",
+      "isrc": "",
+      "releaseDate": "2011-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ba5fc15c-6d10-4e46-b66b-308316b9f4c4",
+      "title": "ハッピー♡スイート♡バースデー！",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02012985",
+      "releaseDate": "2020-06-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c1afceb6-9963-4b41-9b3d-11617bd3d4ea",
+      "title": "フォーエバー中坊",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU901701430",
+      "releaseDate": "2017-05-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "580cf96e-85ab-4ea4-b6c3-31846bfd2191",
+      "title": "半パン魂",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101400043",
+      "releaseDate": "2014-02-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8ef47338-f0b1-4d3d-9fd5-4a89b31b37d8",
+      "title": "プリンセスでんぱパワー!シャインオン!",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF02107501",
+      "releaseDate": "2021-05-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7db99aff-69c8-4676-b854-17cf02294452",
+      "title": "五色のShooting☆Star!!!!!",
+      "artist": "流星隊",
+      "isrc": "",
+      "releaseDate": "2016-11-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cd1e60f5-746a-4408-b6f4-f83403ec5750",
+      "title": "はぴ☆はぴ サンデー!",
+      "artist": "月島きらり",
+      "isrc": "JPA600900053",
+      "releaseDate": "2009-02-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "502dce79-3932-49f4-8dc1-076597eeb1c1",
+      "title": "レトルト〜華麗なる愛〜",
+      "artist": "虹のコンキスタドール",
+      "isrc": "JPKI01719283",
+      "releaseDate": "2017-01-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6fcaaa3a-febc-4aaf-9edc-9d72283bf5a8",
+      "title": "となりのバナナ",
+      "artist": "AKB48",
+      "isrc": "JPK221200199",
+      "releaseDate": "2013-01-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "296529c7-a1ab-4c25-bbc1-2fcae8e26034",
+      "title": "四十路峠",
+      "artist": "小神あきら",
+      "isrc": "JPI101301609",
+      "releaseDate": "2013-07-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d24e3a84-72e1-4066-a379-8a2a1d56ba49",
+      "title": "そろそろくるぞ",
+      "artist": "トリオ・ザ・インフルエンザ",
+      "isrc": "JPN101300086",
+      "releaseDate": "2013-03-31",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c5096d76-5cf3-4200-a6a7-37dd41b96655",
+      "title": "ミライボウル",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01114576",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4c7504e7-cacd-455c-ad20-85c31f9c8206",
+      "title": "ユーアノッアロン",
+      "artist": "永野と高城。",
+      "isrc": "JPKI01916020",
+      "releaseDate": "2019-10-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ebab40a7-703d-4a20-b2ac-cd011fe239f1",
+      "title": "キュッ!キュッ!CURIOSITY!!",
+      "artist": "ゆいかおり",
+      "isrc": "JPKI01115417",
+      "releaseDate": "2011-09-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "897c5fb5-cb70-4d53-8925-2f2f0f24132d",
+      "title": "ワニとシャンプー",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01114557",
+      "releaseDate": "2011-07-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "212ead52-e538-476a-add3-b4e81f9f341d",
+      "title": "わーきゃーいわれない",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101400045",
+      "releaseDate": "2014-02-12",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b6a5916d-f441-4218-b921-a0419800ec8f",
+      "title": "六畳間から、世界へ",
+      "artist": "中川翔子",
+      "isrc": "JPU901902980",
+      "releaseDate": "2019-12-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6f9e66ec-876e-4e6f-8121-f4cdc12d4c01",
+      "title": "ハジマリ。〜WORLD WIDE DEMPA〜",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF01317201",
+      "releaseDate": "2013-12-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "efad4664-994f-447d-b6e6-39ba3fcec308",
+      "title": "事務所にもっと推され隊",
+      "artist": "事務所に推され隊",
+      "isrc": "",
+      "releaseDate": "2012-04-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f0d96b0d-80f7-4f98-8e31-aceecb82ad5a",
+      "title": "どどどどどりーまー",
+      "artist": "ときめき♡宣伝部",
+      "isrc": "JPPO01801308",
+      "releaseDate": "2018-03-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "fbb2298c-b276-4418-8102-16b58c3bb6db",
+      "title": "仕事しろ",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI02012988",
+      "releaseDate": "2020-07-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b8bb57f0-0a57-4a39-8084-93112004864b",
+      "title": "参枚目のタフガキ",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU901600803",
+      "releaseDate": "2016-04-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d72fa1cf-b034-41d5-b8e4-009d16383be0",
+      "title": "佐藤くんが好きでしょうがない隊",
+      "artist": "佐藤が好きでしょうがない隊",
+      "isrc": "JPI101001692",
+      "releaseDate": "2010-11-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e3259b23-1962-4c94-916d-297c4273079c",
+      "title": "ちゅるりちゅるりら",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF01409101",
+      "releaseDate": "2014-07-30",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0c7272a5-de18-439c-836e-2deb53546c9d",
+      "title": "タンタンターン!",
+      "artist": "MilkyWay",
+      "isrc": "JPA600800267",
+      "releaseDate": "2008-10-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c94cc8a3-accc-4038-84a7-530646e71da5",
+      "title": "にゃんぱいあ体操",
+      "artist": "ヒャダイン",
+      "isrc": "",
+      "releaseDate": "2012-11-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4b580e72-5b50-45a0-9467-cc1e08f8f6f0",
+      "title": "人生、すなわちパンタ・レイ",
+      "artist": "アンジュルム",
+      "isrc": "JPA601900111",
+      "releaseDate": "2019-05-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "70f7649a-4cd9-4007-8bda-60c3fa511760",
+      "title": "シングルベッドはせまいのです",
+      "artist": "ももたまい",
+      "isrc": "",
+      "releaseDate": "2012-04-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "6bf22aea-5640-4d55-a618-4eb6cd324e5d",
+      "title": "めんどーい! やっほーい! ともだち!",
+      "artist": "7EVENDAYS⇔HOLIDAYS",
+      "isrc": "JPD731900179",
+      "releaseDate": "2019-06-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "19e4d5ce-0db3-45b4-863c-53fab0d72f19",
+      "title": "わが名は小学生",
+      "artist": "丸井みつば",
+      "isrc": "JPI101002605",
+      "releaseDate": "2011-01-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8b36116c-7a2f-4f32-af70-59eb44f380d9",
+      "title": "ぐるぐるDJ TURN!!",
+      "artist": "Happy Around!",
+      "isrc": "JPR562100003",
+      "releaseDate": "2021-02-24",
+      "spotifyUrl": "https://open.spotify.com/track/7AS8yNCtXuFtTFJX0NJKOf"
+    },
+    {
+      "id": "b1fc1d31-fd8d-476b-8f46-4441ab0eb44c",
+      "title": "メンドクサイ愛情",
+      "artist": "大島麻衣",
+      "isrc": "",
+      "releaseDate": "2010-05-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "878a51c6-a44b-4e13-aad8-1e21bc595c7d",
+      "title": "キミと中古車とラジオショウ",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101201376",
+      "releaseDate": "2012-08-08",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "080a9470-1b59-49a1-bc4a-922264de2407",
+      "title": "君しか",
+      "artist": "ノースリーブス",
+      "isrc": "JPES01002321",
+      "releaseDate": "2010-08-04",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d3f9ef97-876e-41cf-8ae7-ddd9ed24c58e",
+      "title": "ベター is the Best",
+      "artist": "未確認少女隊UFI",
+      "isrc": "JPKI01214621",
+      "releaseDate": "2012-09-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0a6b8344-7072-475e-8ea4-a76660b16f7d",
+      "title": "ニッポン笑顔百景",
+      "artist": "桃黒亭一門",
+      "isrc": "JPKI01214619",
+      "releaseDate": "2012-08-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "32d7a34b-f0f2-48dd-bdb3-bd0813e38974",
+      "title": "僕がカワイくて君がカワイくて",
+      "artist": "なにわ男子",
+      "isrc": "JPQ402601040",
+      "releaseDate": "2026-06-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "df307eca-e500-4f4b-8a7e-b59e4324659a",
+      "title": "ハリネズミとジェリービー",
+      "artist": "バクステ外神田一丁目",
+      "isrc": "JPWP01470917",
+      "releaseDate": "2014-08-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e60d43a2-dee7-42a9-82f0-3c7e97989c85",
+      "title": "一輪の薔薇",
+      "artist": "ルナ(人間の姿)",
+      "isrc": "",
+      "releaseDate": "2023-04-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b7070412-88d2-47d3-b709-2692556f36e6",
+      "title": "みっつ数えて大集合!",
+      "artist": "丸井みつば",
+      "isrc": "JPI101001102",
+      "releaseDate": "2010-08-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "8dba2201-9c56-40dc-98d6-f7dfc175d882",
+      "title": "ヒャダル子のカカカタ☆カタオモイ-F",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101100683",
+      "releaseDate": "2011-04-27",
+      "spotifyUrl": "https://open.spotify.com/track/56SXy6pZ4oejrBJwXgbDPI"
+    },
+    {
+      "id": "5e8b2717-7897-4de7-98e8-fae4df113fca",
+      "title": "大爆走！しゅばどかーん！",
+      "artist": "Appare!",
+      "isrc": "JPVI02501227",
+      "releaseDate": "2025-06-11",
+      "spotifyUrl": "https://open.spotify.com/track/2rsjV8uUFCRek9MdMb1bu5"
+    },
+    {
+      "id": "e4a3075a-6321-4dc3-b4c8-1f1ec531be0b",
+      "title": "ヒャダインのカカカタ☆カタオモイ-C",
+      "artist": "ヒャダイン",
+      "isrc": "JPI101100682",
+      "releaseDate": "2011-04-27",
+      "spotifyUrl": "https://open.spotify.com/track/03LNdNAUE2xGFZpAsBmXhJ"
+    },
+    {
+      "id": "4ef22c4e-c939-4a25-b787-05ace02606b1",
+      "title": "ほくとのけん 言えちゃうかな",
+      "artist": "吉木りさ",
+      "isrc": "JPCO01305500",
+      "releaseDate": "2013-05-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "42771b22-fd15-4b91-8069-413124f1a034",
+      "title": "真冬のサンサンサマータイム",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01620531",
+      "releaseDate": "2016-12-23",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7c2df419-353d-4fb0-be69-5a70b150af59",
+      "title": "灰とダイヤモンド",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01311192",
+      "releaseDate": "2013-04-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "076bdcb4-ae9f-4d9e-87c1-955d6b97464a",
+      "title": "愛ってナンダホー",
+      "artist": "大島麻衣",
+      "isrc": "JPB601041101",
+      "releaseDate": "2010-08-11",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "0a4e31c8-0498-442a-aa43-c2558569a51b",
+      "title": "魔法アラ・ドーモ！",
+      "artist": "キュアミラクル",
+      "isrc": "JPD601600168",
+      "releaseDate": "2016-08-10",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e201f46e-0776-494e-92db-5201046be380",
+      "title": "虎視タンタ・ターン",
+      "artist": "BEYOOOOONDS",
+      "isrc": "JPA602200163",
+      "releaseDate": "2022-09-28",
+      "spotifyUrl": "https://open.spotify.com/track/2v4U0hMHKuGmcDUveIqFiB"
+    },
+    {
+      "id": "91fff08d-a33f-458b-89d3-aae5f81f1fcf",
+      "title": "金八DANCE MUSIC",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPU901402571",
+      "releaseDate": "2015-01-21",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f55268f6-855f-4253-926e-4ba67f8e5059",
+      "title": "樹愛羅、助けに来たぞ",
+      "artist": "=LOVE",
+      "isrc": "JPU901801212",
+      "releaseDate": "2018-05-16",
+      "spotifyUrl": "https://open.spotify.com/track/0a9703vA2qok2MbpWU46M0"
+    },
+    {
+      "id": "6e5f3ebc-3f7c-4929-a6dd-6e7ca79b742b",
+      "title": "行くぜっ!怪盗少女",
+      "artist": "ももいろクローバー",
+      "isrc": "JPPO01031520",
+      "releaseDate": "2010-05-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ba140e4f-675f-4af5-a98d-96ac9ddd4f17",
+      "title": "私を選んで!花輪くん",
+      "artist": "佐々木彩夏",
+      "isrc": "JPKI01914470",
+      "releaseDate": "2019-08-28",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "65fc649a-6611-4e35-a554-4e07a853e77f",
+      "title": "武陵桃源なかよし物語",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01610281",
+      "releaseDate": "2016-02-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "7bc3505b-5d7e-4a94-9f9b-21a2fb9e0b9d",
+      "title": "関口ユリアの先輩と囲碁サッカー部",
+      "artist": "関口ユリア",
+      "isrc": "JPI101102092",
+      "releaseDate": "2011-10-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1b1d0a64-b977-41c1-85d3-750b2c6cbdef",
+      "title": "表裏一体",
+      "artist": "ゆず",
+      "isrc": "JPTF01318201",
+      "releaseDate": "2013-12-25",
+      "spotifyUrl": "https://open.spotify.com/track/0QQqEexLipQzqbXVUN5sVQ"
+    },
+    {
+      "id": "e714ab69-f3d6-45c5-aee8-c924df115efc",
+      "title": "蜘蛛男のダンス",
+      "artist": "はやぶさ",
+      "isrc": "",
+      "releaseDate": "2017-11-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "4af6447d-251a-4678-b024-dbef61e17f91",
+      "title": "放課後ゲタ箱ロッケンロールMX",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPN101200044",
+      "releaseDate": "2012-05-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "3430ba66-0aa5-4bf5-9d89-a7ad22235e85",
+      "title": "神次元！ふぉーちゅん・まてりある",
+      "artist": "nao",
+      "isrc": "JPK631204301",
+      "releaseDate": "2012-10-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c0741aa4-1837-4f5b-ae27-15bc62efe7d5",
+      "title": "立ち位置ゼロ番！順位は一番！",
+      "artist": "スマートファルコン",
+      "isrc": "JPZ922209312",
+      "releaseDate": "2022-09-28",
+      "spotifyUrl": "https://open.spotify.com/track/4uNVlg408DZ8P3Y4aCAdc6"
+    },
+    {
+      "id": "10241355-0c54-4c9a-990b-7f30d6dfcfbd",
+      "title": "負けん気! 強気! 元気! 前向き!",
+      "artist": "雪野のえる",
+      "isrc": "JPA600900107",
+      "releaseDate": "2009-03-18",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f1147400-4a90-4f02-93a7-bf65a557b611",
+      "title": "玉虫色ホモサピエンス",
+      "artist": "でんぱ組.inc",
+      "isrc": "JPTF02120402",
+      "releaseDate": "2021-09-22",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "766f021b-99ff-43af-a7ea-7147313de633",
+      "title": "推しクラまんじゅう",
+      "artist": "太陽と踊れ",
+      "isrc": "JPPC02312269",
+      "releaseDate": "2023-12-06",
+      "spotifyUrl": "https://open.spotify.com/track/6QOEgrgWl0KCPl7Fx0B0S4"
+    },
+    {
+      "id": "63e04237-3006-409a-a587-3a6ee70d75f2",
+      "title": "終わらない歌",
+      "artist": "ゆず",
+      "isrc": "JPTF01503701",
+      "releaseDate": "2015-08-12",
+      "spotifyUrl": "https://open.spotify.com/track/5q2k4ZcQxv0B8lnb8G4B6g"
+    },
+    {
+      "id": "f5e25097-8c54-46d9-81d6-09961faaab8b",
+      "title": "美味いものファンクラブ",
+      "artist": "虹のコンキスタドール",
+      "isrc": "JPKI02112341",
+      "releaseDate": "2021-07-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "21562c4d-105c-4bff-a4da-8ca91709b432",
+      "title": "手を繋ごう",
+      "artist": "SMAP",
+      "isrc": "JPVI01215490",
+      "releaseDate": "2012-08-01",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e41229b6-5f85-4e20-8b14-52c13dee70f9",
+      "title": "書いては消しての “I Love You”",
+      "artist": "カントリー・ガールズ",
+      "isrc": "JPA601700393",
+      "releaseDate": "2017-12-24",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d57eb9e0-f624-4c97-ab7d-185693d271b2",
+      "title": "無限∞ブランノワール",
+      "artist": "しょこたん",
+      "isrc": "JPU901502787",
+      "releaseDate": "2015-10-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "27b262ad-2d64-4828-9080-6435b4f24027",
+      "title": "恋愛向上committee",
+      "artist": "麻生夏子",
+      "isrc": "JPI101100199",
+      "releaseDate": "2011-03-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bce3b687-aae2-4cc7-8cd5-31e437cf3ac0",
+      "title": "続・PUNCH LINE!",
+      "artist": "でんぱ組",
+      "isrc": "JPTF01506701",
+      "releaseDate": "2015-04-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "c90ebecf-2d35-43f6-9fbc-e4bffd36eff8",
+      "title": "浸透圧シンフォニー",
+      "artist": "月読鎖々美",
+      "isrc": "",
+      "releaseDate": "2013-03-27",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "11428215-8d62-4bc8-9a7b-8a3b8d10b6e0",
+      "title": "生活こんきゅーダメディネロ",
+      "artist": "上坂すみれ",
+      "isrc": "JPKI02115311",
+      "releaseDate": "2021-10-03",
+      "spotifyUrl": "https://open.spotify.com/track/2UwMmXbt8FZ8LnDV6xVonS"
+    },
+    {
+      "id": "277ce281-665c-4d6a-be95-5fb4ee0f602d",
+      "title": "気持ちはWhite Xmas",
+      "artist": "SPR5",
+      "isrc": "",
+      "releaseDate": "2019-01-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "b7d1c865-1e1f-4a33-b31c-6aa060cf7627",
+      "title": "職業:あみた",
+      "artist": "前島亜美",
+      "isrc": "JPKI02414881",
+      "releaseDate": "2024-11-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "df5e5ed8-1048-441a-a64a-ffaec7484784",
+      "title": "阪本さんのニャーとでもいうと思ったか",
+      "artist": "ヒャダイン",
+      "isrc": "",
+      "releaseDate": "2011-08-26",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "d6d13c56-a4b6-4ca5-92c3-be839679ada4",
+      "title": "猛烈宇宙交響曲・第七楽章「無限の愛」",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01119496",
+      "releaseDate": "2012-03-07",
+      "spotifyUrl": "https://open.spotify.com/track/5ipdKJKoH1OFZysw3sy6hE"
+    },
+    {
+      "id": "7a97263b-f6bb-48a0-95cf-db861233aac7",
+      "title": "愛を継ぐもの",
+      "artist": "ももいろクローバーZ",
+      "isrc": "JPKI01610276",
+      "releaseDate": "2016-02-17",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "87e98aa0-f3bc-4bd9-868e-f66efceec88b",
+      "title": "梅",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPN101201781",
+      "releaseDate": "2013-01-16",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "cdc8ce9d-ae56-4318-ae7d-ddf02ba50c4d",
+      "title": "メドレー（Music of the Spheres～私たちセーラーガーディアンズ～The Starry Heavens）",
+      "artist": "セーラー10戦士",
+      "isrc": "",
+      "releaseDate": "2023-04-19",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "76deb9e5-a6ba-43ed-8ceb-e00d9d34a382",
+      "title": "笹原の桜舞う時定",
+      "artist": "笹原幸治郎",
+      "isrc": "",
+      "releaseDate": "2011-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "44e3d80b-a793-4bf8-86e3-03c2aa03311f",
+      "title": "総天然色フルパワー",
+      "artist": "ミルキィホームズ",
+      "isrc": "JPR561500209",
+      "releaseDate": "2016-04-20",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "42012234-32bb-43b8-bfa1-be31ee0af217",
+      "title": "異世界ガールズ♡トーク",
+      "artist": "アルベド",
+      "isrc": "JPD731900170",
+      "releaseDate": "2019-05-29",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "20ebb068-31c0-4662-a98a-8d5a6ff323f9",
+      "title": "笹原のコジロウポルカ",
+      "artist": "笹原幸治郎",
+      "isrc": "",
+      "releaseDate": "2011-09-07",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "1947cc19-ac15-41a6-b27e-4eec38da0d80",
+      "title": "永遠に中学生",
+      "artist": "私立恵比寿中学",
+      "isrc": "JPZ921212944",
+      "releaseDate": "2011-10-05",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "a523fe3d-1e4f-45e9-9cb6-4146e691e695",
+      "title": "宇宙でプロポーズル",
+      "artist": "中川翔子",
+      "isrc": "JPSR01202181",
+      "releaseDate": "2012-08-15",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "e5b02d88-6ca1-49d0-9c00-efc00305165c",
+      "title": "星より先に見つけてあげる",
+      "artist": "森口博子",
+      "isrc": "JPI101501952",
+      "releaseDate": "2015-11-18",
+      "spotifyUrl": ""
+    }
+  ]
+}

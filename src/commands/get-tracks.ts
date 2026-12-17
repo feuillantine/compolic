@@ -12,14 +12,40 @@ import {
 import { convertRomajiToKatakana } from '@/utils/string';
 import type { ComposerData, ComposerTrack } from '../types/composer-data';
 
+const DATA_DIR = 'data';
+
+const loadSavedData = async (
+  artistId: string,
+): Promise<{ fileArtistId: string; data: ComposerData } | undefined> => {
+  const exactFile = path.join(DATA_DIR, `${artistId}.json`);
+  let exactContent: string | undefined;
+  try {
+    exactContent = await fs.readFile(exactFile, 'utf-8');
+  } catch {}
+  if (exactContent) {
+    return { fileArtistId: artistId, data: JSON.parse(exactContent) };
+  }
+
+  const entries = await fs.readdir(DATA_DIR);
+  for (const entry of entries) {
+    if (!entry.endsWith('.json') || entry === 'files.json') {
+      continue;
+    }
+    const content = await fs.readFile(path.join(DATA_DIR, entry), 'utf-8');
+    const data: ComposerData = JSON.parse(content);
+    if (data.artistIds?.includes(artistId)) {
+      return { fileArtistId: path.basename(entry, '.json'), data };
+    }
+  }
+  return undefined;
+};
+
 export const getTracksCommand = new Command('get-tracks')
   .description('指定したアーティストの楽曲リストを取得します')
   .option('-a, --artist <artist>', 'アーティスト名')
   .option('--arid <arid>', 'アーティストID')
   .option('--update-missing', 'spotifyUrlが空の既存トラックを更新します')
   .action(async (options) => {
-    const DATA_DIR = 'data';
-
     // ------------------------------------------------------------
     // オプション相関チェック
     // ------------------------------------------------------------
@@ -60,15 +86,16 @@ export const getTracksCommand = new Command('get-tracks')
     // ------------------------------------------------------------
     // 保存済トラックデータをロード
     // ------------------------------------------------------------
-    const savedTracksFile = path.join(DATA_DIR, `${artistId}.json`);
-    let data: string | undefined;
-    try {
-      data = await fs.readFile(savedTracksFile, 'utf-8');
-    } catch {}
-    const parsedData: ComposerData = data
-      ? JSON.parse(data)
-      : { name: artistName, sortName: artistSortName, tracks: [] };
+    const saved = await loadSavedData(artistId);
+    const fileArtistId = saved?.fileArtistId ?? artistId;
+    const savedTracksFile = path.join(DATA_DIR, `${fileArtistId}.json`);
+    const parsedData: ComposerData = saved?.data ?? {
+      name: artistName,
+      sortName: artistSortName,
+      tracks: [],
+    };
     const savedTracks: ComposerTrack[] = parsedData.tracks;
+    const targetArtistIds = [...new Set([fileArtistId, ...(parsedData.artistIds ?? []), artistId])];
 
     console.log(`${savedTracks.length}個のトラックが保存されています`);
     const savedTrackIds = new Set(savedTracks.map((r) => r.id));
@@ -76,14 +103,20 @@ export const getTracksCommand = new Command('get-tracks')
     // ------------------------------------------------------------
     // アーティストの全Worksを取得
     // ------------------------------------------------------------
-    const works = (await getAllWorks(artistId))
-      // composerとして参加しているWorksに限定する
-      .filter((work) => {
-        return work.relations.find(
-          (relation) =>
-            'artist' in relation && relation.type === 'composer' && relation.artist.id === artistId,
-        );
-      });
+    const works = [];
+    for (const targetArtistId of targetArtistIds) {
+      const artistWorks = (await getAllWorks(targetArtistId))
+        // composerとして参加しているWorksに限定する
+        .filter((work) => {
+          return work.relations.find(
+            (relation) =>
+              'artist' in relation &&
+              relation.type === 'composer' &&
+              relation.artist.id === targetArtistId,
+          );
+        });
+      works.push(...artistWorks);
+    }
     console.log(`${works.length}個のWorksが見つかりました`);
 
     // ------------------------------------------------------------
@@ -196,5 +229,5 @@ export const getTracksCommand = new Command('get-tracks')
     // ------------------------------------------------------------
     const output = { ...parsedData, tracks: savedTracks };
     await fs.writeFile(savedTracksFile, `${JSON.stringify(output, null, 2)}\n`, 'utf-8');
-    console.log(`${artistName}の楽曲取得が完了しました`);
+    console.log(`${parsedData.name || artistName}の楽曲取得が完了しました`);
   });

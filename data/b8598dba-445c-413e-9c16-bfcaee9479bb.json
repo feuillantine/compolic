@@ -1,6 +1,13 @@
 {
   "name": "山本真央樹",
   "sortName": "ヤマモトマオキ",
+  "otherNames": [
+    "winddrums"
+  ],
+  "artistIds": [
+    "b8598dba-445c-413e-9c16-bfcaee9479bb",
+    "a7f2ef1a-e27d-41a1-a5ad-b034ea3bdcc4"
+  ],
   "tracks": [
     {
       "id": "bd7d7aae-a8e8-4da7-86af-47ef76264c5b",
@@ -281,6 +288,38 @@
       "isrc": "JPI102601779",
       "releaseDate": "2026-07-27",
       "spotifyUrl": "https://open.spotify.com/track/1RVGFi8zH1dk72UHJFctLA"
+    },
+    {
+      "id": "0eb815b5-de49-4f78-849f-7656fc140f0b",
+      "title": "ハッピーアフタヌーンティータイム♪",
+      "artist": "うぐ",
+      "isrc": "TCAHG2395252",
+      "releaseDate": "2019-10-27",
+      "spotifyUrl": "https://open.spotify.com/track/1lZMT5p8MbAum7n8HplyTR"
+    },
+    {
+      "id": "7ab3461c-be53-4816-90e5-12941007bb78",
+      "title": "オオカミ姫は夢を見る",
+      "artist": "ななひら",
+      "isrc": "TCJPI1806877",
+      "releaseDate": "2018-10-28",
+      "spotifyUrl": "https://open.spotify.com/track/04iW7usEI6YDNxaG9eaS11"
+    },
+    {
+      "id": "e6e656c2-52d0-43d6-b885-3fc6609b474d",
+      "title": "海風エキュモーション",
+      "artist": "ななひら",
+      "isrc": "TCJPO2168585",
+      "releaseDate": "2016",
+      "spotifyUrl": "https://open.spotify.com/track/0v2n2K7HMAOisKTyEEW61W"
+    },
+    {
+      "id": "3fc582df-cc5e-4c0a-9fde-3f70abe9fdb6",
+      "title": "ひみつのジュテーム♪",
+      "artist": "ななひら",
+      "isrc": "TCJPI1995935",
+      "releaseDate": "2019-04-28",
+      "spotifyUrl": "https://open.spotify.com/track/6ywAA6OpCsqrEcencXSop4"
     }
   ]
 }

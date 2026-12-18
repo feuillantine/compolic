@@ -457,6 +457,14 @@
       "isrc": "",
       "releaseDate": "",
       "spotifyUrl": ""
+    },
+    {
+      "id": "12ba1ebc-9185-4ecf-8d93-031443349b4f",
+      "title": "Butterfly Melody",
+      "artist": "livetune",
+      "isrc": "JPJ222603795",
+      "releaseDate": "2026-12-14",
+      "spotifyUrl": "https://open.spotify.com/track/2JFAS6odpBYlV7KchtvGB1"
     }
   ]
 }

@@ -97,6 +97,14 @@
       "isrc": "",
       "releaseDate": "2022-04-24",
       "spotifyUrl": ""
+    },
+    {
+      "id": "44f67475-10a7-4da7-8599-948411cda725",
+      "title": "J-POP",
+      "artist": "kamome sano",
+      "isrc": "QT66W2655906",
+      "releaseDate": "2026-12-14",
+      "spotifyUrl": "https://open.spotify.com/track/386Q2fkYPCM2zNOJG18pl6"
     }
   ]
 }

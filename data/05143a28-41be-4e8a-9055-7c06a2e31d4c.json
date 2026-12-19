@@ -697,6 +697,22 @@
       "isrc": "JPI100901482",
       "releaseDate": "2009-07-29",
       "spotifyUrl": ""
+    },
+    {
+      "id": "5ac727bd-cf78-4a5a-b7a3-82fdf63f80ee",
+      "title": "無敵的ハピネス！",
+      "artist": "Quartet from 神戸市室内管弦楽団",
+      "isrc": "JPI102604004",
+      "releaseDate": "2026-12-18",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "2e9bc1df-7ffa-4d52-8932-612780c7b2ca",
+      "title": "ハレ晴レユカイ",
+      "artist": "Quartet from 神戸市室内管弦楽団",
+      "isrc": "JPI102604005",
+      "releaseDate": "2026-12-18",
+      "spotifyUrl": ""
     }
   ]
 }

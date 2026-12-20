@@ -1749,6 +1749,38 @@
       "isrc": "",
       "releaseDate": "2006-09-29",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2b7dd4ca-87d6-441c-a90b-4edac47f631b",
+      "title": "Endless Trip",
+      "artist": "まい",
+      "isrc": "JPI100301837",
+      "releaseDate": "2003-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "9a231b67-fe0c-4927-b250-5c9fb2ba7ebe",
+      "title": "あいのせかい",
+      "artist": "あい",
+      "isrc": "JPI100301836",
+      "releaseDate": "2003-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "ea8bd6f5-e296-45fd-8e79-1fb00363ad06",
+      "title": "まほーしょーじょ☆みいタン参上!!",
+      "artist": "みい",
+      "isrc": "JPI100301838",
+      "releaseDate": "2003-11-06",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "bbd4970d-9761-4f83-930b-fae052bb57db",
+      "title": "ぽぽらじのうた",
+      "artist": "大原さやか",
+      "isrc": "JPI100301840",
+      "releaseDate": "2003-06-27",
+      "spotifyUrl": ""
     }
   ]
 }

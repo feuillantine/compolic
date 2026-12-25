@@ -773,6 +773,22 @@
       "isrc": "JPU902604278",
       "releaseDate": "2026-12-09",
       "spotifyUrl": ""
+    },
+    {
+      "id": "2f05faf9-6179-45b4-ade4-872c1f301aae",
+      "title": "Stellar Stellar",
+      "artist": "星街すいせい",
+      "isrc": "",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
+    },
+    {
+      "id": "f58330b3-f773-450a-bd60-c4dc161888d9",
+      "title": "夜を待つよ",
+      "artist": "Midnight Grand Orchestra",
+      "isrc": "",
+      "releaseDate": "2026-12-09",
+      "spotifyUrl": ""
     }
   ]
 }
